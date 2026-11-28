@@ -25,7 +25,16 @@ test('aligned duplicate timestamps are valid, altered text or word order is dete
     assert.equal(auditFrozenCaptionIntegrity(changed,words).status,'FAIL');
   }
   assert.equal(auditFrozenCaptionIntegrity(cues,words.slice(1)).status,'FAIL');
-  assert.equal(auditStableLayoutAndJitter({sourceCode:'const noop = 0;',frameWindows:[]}).status,'NO_DATA');
+  assert.equal(auditFrozenCaptionIntegrity(cues,[words[1],words[0],...words.slice(2)]).status,'FAIL');
+  assert.equal(auditFrozenCaptionIntegrity(cues,[]).status,'NO_DATA');
+});
+
+test('stable layout can scan source without measuring frame windows',()=>{
+  const sourceOnly=auditStableLayoutAndJitter({sourceCode:'const noop = 0;',frameWindows:[]});
+  assert.equal(sourceOnly.status,'PASS');
+  assert.equal(sourceOnly.sourceChecked,true);
+  assert.equal(sourceOnly.checkedWindows,0);
+  assert.equal(auditStableLayoutAndJitter({sourceCode:'',frameWindows:[]}).status,'NO_DATA');
 });
 
 test('real Chromium karaoke stays exact across duplicate timestamps and custom SVG reports distortion',async()=>{
@@ -58,6 +67,10 @@ test('real Chromium karaoke stays exact across duplicate timestamps and custom S
     assert.equal(snapshot.ok,true,snapshot.reason);
     assert.equal(snapshot.frames[3].captionText,'phần quan trọng');
     assert.equal(snapshot.frames[3].cueIds.length,1);
+    const highlightedWords=snapshot.frames.map(frame=>frame.textObjects
+      .filter(word=>word.role==='subtitle' && word.color==='rgb(23, 102, 93)')
+      .map(word=>word.text));
+    assert.deepEqual(highlightedWords,[['đo','phụ'],['đo','phụ'],['phụ'],['phần'],['phần'],['quan'],['trọng']]);
     const report=auditRenderedTypography(snapshot.frames,{captions:cues,fontEvidence:snapshot.fontEvidence});
     assert.equal(report.status,negative?'FAIL':'PASS',JSON.stringify(report.findings));
     assert.ok(report.faces.some(f=>/Arial/.test(f)));

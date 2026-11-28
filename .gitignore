@@ -61,3 +61,6 @@ __MACOSX/
 # Keep bundled template sources in this repository
 !load-templates/*/
 !load-templates/**
+
+# Optional local render toolchain
+.toolchain/

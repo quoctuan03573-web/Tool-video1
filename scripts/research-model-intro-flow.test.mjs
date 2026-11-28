@@ -15,10 +15,15 @@ import {compileMotionBehaviors} from '../src/motion/behaviors.mjs';
 import {validateFinalCapCutDraft} from './shared-template-contract.mjs';
 import {evaluateReadyGates} from './template-factory.mjs';
 import {runSyncCheck} from './sync-check.mjs';
+import {createResearchBehaviorFixture} from './research-model-test-fixture.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SPSS_SLUG = '2026-11-22-rmif-spss-y-dinh-mua-hang';
 const PLS_SLUG = '2026-11-22-rmif-smartpls-pls-sem';
+const scratch = path.join(ROOT, '.test-work');
+fs.mkdirSync(scratch, {recursive:true});
+const workspace = fs.mkdtempSync(path.join(scratch, 'research-specialized-'));
+console.log('Research specialized evidence:', workspace);
 
 // Load TypeScript modelSchema.ts cleanly via ts.transpileModule so tests execute the REAL schema & layout engine
 function loadModelSchema() {
@@ -80,7 +85,8 @@ test('Tests 1–12: IV/DV, Mediation, Moderation, Multi-IV, Large Model, Long Vi
   const vMed = schema.validateResearchModelPlan({scenes: [{id: 's-med', kind: 'model-build', duration: 10, model: medModel}]});
   assert.equal(vMed.valid, true, JSON.stringify(vMed.errors));
   const medBoxes = schema.computeModelLayout(medModel);
-  assert.ok(medBoxes.get('x').cx < medBoxes.get('m').cx && medBoxes.get('m').cx < medBoxes.get('y').cx);
+  for (const id of ['x', 'm', 'y']) assert.equal(medBoxes.get(id).orientation, 'vertical');
+  assert.ok(medBoxes.get('x').cy < medBoxes.get('m').cy && medBoxes.get('m').cy < medBoxes.get('y').cy);
 
   // Test 3: Moderation model (Mod -> edge H1) & rejection of mediator/moderator confusion
   const modModel = {
@@ -194,69 +200,104 @@ test('Tests 13–30: Shared Motion Behaviors, SPSS vs SmartPLS auto selection, P
 
 // ─── REAL CHROMIUM ACTUAL_DOM & VISUAL QA TESTS (TESTS 31–40) ────────────────
 
-test('Tests 31–40: Real Chromium ACTUAL_DOM extraction on BOTH SPSS & SmartPLS videos + strict evidence classification', async () => {
-  // Synthetic geometry MUST NEVER masquerade as ACTUAL_DOM
-  const strictFail = evaluateDomLayoutFrames(
+test('Tests 31–40: Reject synthetic geometry when ACTUAL_DOM is required', () => {
+  const result = evaluateDomLayoutFrames(
     buildContractDomSnapshots({scenes: [{id: 's1', duration: 8}]}),
     {evidenceSource: 'SYNTHETIC_GEOMETRY', requireActualDom: true},
   );
-  assert.equal(strictFail.status, 'FAIL');
-  assert.equal(strictFail.actualDomVerified, false);
-
-  for (const slug of [SPSS_SLUG, PLS_SLUG]) {
-    const base = path.join(ROOT, 'videos', slug);
-    const plan = JSON.parse(fs.readFileSync(path.join(base, 'config/pilot-plan.json'), 'utf8'));
-    const modelCheck = schema.validateResearchModelPlan(plan);
-    assert.equal(modelCheck.valid, true, `${slug}: ${JSON.stringify(modelCheck.errors)}`);
-
-    const extracted = await extractActualDomSnapshotsFromChromium({projectRoot: ROOT, base, plan});
-    assert.equal(extracted.ok, true, `${slug} Chromium DOM failed: ${extracted.reason}`);
-    assert.equal(extracted.evidenceSource, 'ACTUAL_DOM');
-    assert.ok(extracted.frames.length >= 25, `Expected >=25 frames for 5-scene video, got ${extracted.frames.length}`);
-
-    const audit = evaluateDomLayoutFrames(extracted.frames, {evidenceSource: 'ACTUAL_DOM', requireActualDom: true});
-    assert.equal(audit.status, 'PASS', `${slug} ACTUAL_DOM failed: ${JSON.stringify(audit.findings)}`);
-    assert.equal(audit.actualDomVerified, true);
-  }
+  assert.equal(result.status, 'FAIL');
+  assert.equal(result.actualDomVerified, false);
 });
 
-// ─── CACHE, CAPCUT & REGRESSION TESTS (TESTS 41–64) ──────────────────────────
+for (const method of ['spss', 'smartpls']) {
+  test('Tests 31–40: Chromium ACTUAL_DOM on representative ' + method + ' scenes', async () => {
+    const {base, plan, table} = createResearchBehaviorFixture(ROOT, workspace, method);
+    const modelCheck = schema.validateResearchModelPlan(plan);
+    assert.equal(modelCheck.valid, true, JSON.stringify(modelCheck.errors));
 
-test('Tests 41–64: Scoped 1-Scene Cache, SPSS & SmartPLS CapCut Drafts, /gen-video Discovery, Lifecycle READY Gate & Sync-Check', async () => {
-  // Test 60: /gen-video discovers research-model-intro-flow via registry.ts
-  const regText = fs.readFileSync(path.join(ROOT, 'src/templates/registry.ts'), 'utf8');
-  assert.ok(regText.includes('"creative/research-model-intro-flow"'));
+    const extracted = await extractActualDomSnapshotsFromChromium({projectRoot: ROOT, base, plan, textEvidence: true});
+    assert.equal(extracted.ok, true, method + ' Chromium DOM failed: ' + extracted.reason);
+    assert.equal(extracted.evidenceSource, 'ACTUAL_DOM');
+    assert.ok(extracted.frames.length >= 25, 'Expected >=25 frames for a five-scene fixture');
+    for (const scene of plan.scenes) {
+      const frames = extracted.frames.filter(frame => frame.sceneId === scene.id);
+      assert.ok(frames.length >= 5, scene.id);
+      assert.ok(frames.every(frame => frame.elements.some(element => element.id === scene.id + '-headline')), scene.id);
+    }
+    const finalFrame = extracted.frames.at(-1);
+    const observed = finalFrame.textObjects.map(object => object.text?.trim());
+    for (const row of table.rows) {
+      for (const value of Object.values(row.cells)) assert.ok(observed.includes(value), method + ' table missing ' + value);
+    }
 
-  // Test 43 & 44: Scene-level cache scopes 1-scene edit & tracks shared components
-  const spssBase = path.join(ROOT, 'videos', SPSS_SLUG);
-  const spssPlan = JSON.parse(fs.readFileSync(path.join(spssBase, 'config/pilot-plan.json'), 'utf8'));
-  const spssCapcut = JSON.parse(fs.readFileSync(path.join(spssBase, 'config/capcut.json'), 'utf8'));
-  const d0Before = sceneDependencies({project: ROOT, base: spssBase, plan: spssPlan, sceneId: spssPlan.scenes[0].id, job: spssCapcut.renders[0]});
-  const d4Before = sceneDependencies({project: ROOT, base: spssBase, plan: spssPlan, sceneId: spssPlan.scenes[4].id, job: spssCapcut.renders[4]});
+    const audit = evaluateDomLayoutFrames(extracted.frames, {evidenceSource: 'ACTUAL_DOM', requireActualDom: true});
+    fs.writeFileSync(path.join(base, 'dom-evidence.json'), JSON.stringify({extracted, audit}, null, 2));
+    assert.equal(audit.status, 'PASS', method + ' ACTUAL_DOM failed: ' + JSON.stringify(audit.findings));
+    assert.equal(audit.actualDomVerified, true);
+    console.log(method + ': ACTUAL_DOM ' + extracted.frames.length + ' frames, 5 scenes and method-specific table');
+  });
+}
+
+test('Tests 43–44: Scoped scene cache and renderer dependencies', () => {
+  const {base, plan, renders} = createResearchBehaviorFixture(ROOT, path.join(workspace, 'cache'), 'spss');
+  const dependency = (input, index) => sceneDependencies({
+    project: ROOT, base, plan: input, sceneId: input.scenes[index].id, job: renders[index],
+  });
+  const d0Before = dependency(plan, 0);
+  const d4Before = dependency(plan, 4);
   assert.equal(d0Before.payload.context.opaquePlan, false);
   assert.ok(d0Before.payload.renderer.some(r => r.path.includes('DynamicResearchModel.tsx')));
 
-  const edited = structuredClone(spssPlan);
+  const edited = structuredClone(plan);
   edited.scenes[4].title = 'KẾT QUẢ KIỂM ĐỊNH GIẢ THUYẾT (ĐÃ CẬP NHẬT)';
-  const d0After = sceneDependencies({project: ROOT, base: spssBase, plan: edited, sceneId: edited.scenes[0].id, job: spssCapcut.renders[0]});
-  const d4After = sceneDependencies({project: ROOT, base: spssBase, plan: edited, sceneId: edited.scenes[4].id, job: spssCapcut.renders[4]});
+  const d0After = dependency(edited, 0);
+  const d4After = dependency(edited, 4);
   assert.equal(d0Before.key, d0After.key);
   assert.notEqual(d4Before.key, d4After.key);
+  fs.writeFileSync(path.join(base, 'cache-evidence.json'), JSON.stringify({
+    opaquePlan: d0Before.payload.context.opaquePlan,
+    renderer: d0Before.payload.renderer,
+    firstScene: {before: d0Before.key, after: d0After.key},
+    editedScene: {before: d4Before.key, after: d4After.key},
+  }, null, 2));
+});
 
-  // Tests 49–56: Both SPSS & SmartPLS CapCut drafts pass Contract Verify (ACTUAL_DOM) & Final Draft Validation
-  for (const slug of [SPSS_SLUG, PLS_SLUG]) {
-    const vRes = await runContractVerify(ROOT, slug, {profile: 'standard', qaCacheMode: 'on', domMode: 'actual', requireActualDom: true});
-    assert.equal(vRes.passed, true, `${slug}: ${JSON.stringify(vRes.errors)}`);
+for (const slug of [SPSS_SLUG, PLS_SLUG]) {
+  test('Tests 49–56: Historical CapCut draft ' + slug, async () => {
+    // Check original locations by default. Invoke the write-producing verifier only
+    // for an explicitly supplied project already staged beneath .test-work.
+    const staged = process.env.RMIF_HISTORICAL_PROJECT;
+    const project = staged ? fs.realpathSync(path.resolve(ROOT, staged)) : ROOT;
+    if (staged) {
+      assert.ok(project.startsWith(fs.realpathSync(scratch) + path.sep), 'Set RMIF_HISTORICAL_PROJECT to an isolated project under .test-work');
+    }
+    const base = path.join(project, 'videos', slug);
+    const required = ['config/pilot-plan.json', 'config/capcut.json', 'public/voice.mp3',
+      'public/timeline.json', 'draft_content.json', 'draft_meta_info.json'];
+    const missing = required.map(file => path.join(base, file)).filter(file => !fs.existsSync(file));
+    assert.deepEqual(missing, [], 'Historical draft inputs missing:\n' + missing.join('\n'));
+    assert.ok(staged, 'Stage the historical project under .test-work before running CapCut verification');
+    assert.ok(fs.realpathSync(base).startsWith(project + path.sep), 'Draft workspace must be inside the staged project');
+
+    const vRes = await runContractVerify(project, slug, {profile: 'standard', qaCacheMode: 'on', domMode: 'actual', requireActualDom: true});
+    assert.equal(vRes.passed, true, slug + ': ' + JSON.stringify(vRes.errors));
     assert.equal(vRes.checks.domLayoutAudit.actualDomVerified, true);
     assert.equal(vRes.checks.audioTimeline.status, 'PASS');
     assert.equal(vRes.checks.finalDraftValidation.status, 'PASS');
 
-    const draft = validateFinalCapCutDraft(path.join(ROOT, 'videos', slug));
+    const draft = validateFinalCapCutDraft(base);
     assert.equal(draft.valid, true, JSON.stringify(draft.issues));
     assert.ok(draft.metrics.videoSegCount >= 5);
     assert.equal(draft.metrics.audioSegCount, 1);
-  }
+  });
+}
 
+test('Test 60: /gen-video discovery through the template registry', () => {
+  const regText = fs.readFileSync(path.join(ROOT, 'src/templates/registry.ts'), 'utf8');
+  assert.ok(regText.includes('"creative/research-model-intro-flow"'));
+});
+
+test('Test 62: Lifecycle READY gate distinguishes technical and user readiness', () => {
   // Test 62: Lifecycle READY gate separates TECHNICALLY_READY from PENDING_USER_VALIDATION
   const gateEval = evaluateReadyGates(ROOT, 'research-model-intro-flow', {
     specValid: true,
@@ -276,7 +317,9 @@ test('Tests 41–64: Scoped 1-Scene Cache, SPSS & SmartPLS CapCut Drafts, /gen-v
   assert.equal(gateEval.lifecycleState, 'PENDING_USER_VALIDATION');
   assert.equal(gateEval.userAccepted, false);
 
-  // Test 61: Sync check passes with 0 drift
+});
+
+test('Test 61: Sync check', () => {
   assert.equal(runSyncCheck(ROOT).ok, true);
 });
 

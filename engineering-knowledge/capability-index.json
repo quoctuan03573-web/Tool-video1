@@ -2,6 +2,315 @@
   "schemaVersion": "1.0.0",
   "shared": {
     "motionBehaviors": ["filter-reflow", "compare-transform", "group-classify", "reveal-connect", "object-to-data", "focus-explain"],
+    "components": [
+      {
+        "id": "web-region-capture",
+        "kind": "tool",
+        "status": "local-runtime",
+        "purpose": "Chụp bảng hoặc vùng của trang web và lưu tọa độ từng cột, ô đích",
+        "matchGroups": [
+          ["chụp", "minh họa", "demo", "phóng vào", "zoom vào", "phóng to"],
+          ["trang web", "trang kết quả", "giao diện web", "bảng kết quả", "cột sig"]
+        ],
+        "module": "scripts/capture-web.mjs",
+        "exportName": "captureWeb",
+        "command": "node scripts/capture-web.mjs <slug> <capture-id>",
+        "aspectRatios": ["9:16"],
+        "props": {"config": "config/capture-<id>.json: URL, viewport, deviceScaleFactor, scope và tên vùng -> CSS selector."},
+        "timing": "Chụp trước khi chốt Spec. Coder dùng layout.json và cue đã căn.",
+        "audio": "silent",
+        "layout": "Vùng đích phải nằm trong crop. Dùng CSS pixel để dựng; PNG có thể có mật độ 2x.",
+        "assets": [],
+        "guide": "docs/gen-video/web-capture-camera.md"
+      },
+      {
+        "id": "web-capture-camera",
+        "status": "local-runtime",
+        "purpose": "Phóng từ toàn bảng vào cột hoặc ô đích trong ảnh chụp web",
+        "matchGroups": [
+          ["camera phóng vào", "phóng vào", "phóng to", "zoom vào", "chuyển tiêu điểm", "pan zoom"],
+          ["cột", "ô", "bảng", "giao diện web", "trang kết quả"]
+        ],
+        "module": "src/motion/WebCaptureCamera.tsx",
+        "exportName": "WebCaptureCamera",
+        "aspectRatios": ["9:16"],
+        "props": {
+          "src/source/target": "image.src, kích thước capture CSS và regions.<key>.capture trong layout đã lưu.",
+          "viewport": "Khung camera đặt phía trên caption.",
+          "frame/startFrame/endFrame": "Frame hiện tại và cue bắt đầu/kết thúc zoom.",
+          "children": "Overlay cùng hệ tọa độ ảnh; đặt theo vùng capture-relative."
+        },
+        "timing": "Giữ toàn cảnh trước cue, zoom đến đúng vùng, giữ ổn định khi từ được giải thích.",
+        "audio": "silent",
+        "layout": "Không nghiêng mặt phẳng; viền, ảnh và mục tiêu dùng chung phép biến đổi, caption đứng độc lập.",
+        "assets": [],
+        "guide": "docs/gen-video/web-capture-camera.md"
+      },
+      {
+        "id": "sweeping-spotlight",
+        "status": "local-runtime",
+        "purpose": "Quét vùng sáng giữa hai điểm và hạ sáng phần còn lại của một bảng giao diện",
+        "matchGroups": [
+          ["quét vùng sáng", "quét vùng", "dùng vệt sáng", "vệt sáng", "rọi sáng", "chiếu sáng", "nhấn vùng"],
+          ["giao diện", "bảng", "thẻ", "vùng", "ô"]
+        ],
+        "module": "src/motion/shotcraft/VisualAnnotations.tsx",
+        "exportName": "SweepingSpotlight",
+        "aspectRatios": ["9:16"],
+        "props": {
+          "frame/startFrame/sweepFrames/holdFrames/releaseFrames": "Số frame cùng hệ quy chiếu; giữ hình rồi bỏ lớp tối khi kết thúc.",
+          "from/to": "Mỗi điểm gồm x, y, radiusX, radiusY theo pixel trong bảng.",
+          "dim": "Cường độ hạ sáng vùng ngoài, từ 0 đến 1."
+        },
+        "timing": "Lấy startFrame và độ dài từ cue lời đọc hoặc kế hoạch frame.",
+        "audio": "silent",
+        "layout": "Đặt trong parent position:relative có giới hạn kích thước, phía trên vùng caption. Không bọc phụ đề với bảng.",
+        "assets": [],
+        "guide": "docs/gen-video/sweeping-spotlight.md"
+      },
+      {
+        "id": "rounded-outline-trace",
+        "status": "local-runtime",
+        "purpose": "Vẽ đường viền bo góc chạy quanh một thẻ hoặc ô, giữ viền sau khi vẽ xong",
+        "matchGroups": [
+          ["vẽ đường viền", "vẽ viền", "chạy nét viền", "vẽ khung bo góc", "khoanh viền", "nhấn vùng"],
+          ["thẻ", "ô", "giao diện", "bảng", "khung", "vùng"]
+        ],
+        "module": "src/motion/shotcraft/VisualAnnotations.tsx",
+        "exportName": "RoundedOutlineTrace",
+        "aspectRatios": ["9:16"],
+        "props": {
+          "frame/startFrame/drawFrames": "Số frame cùng hệ quy chiếu; trước cue không vẽ, sau cue giữ đường hoàn chỉnh.",
+          "width/height/radius/strokeWidth": "Kích thước vùng vẽ, bo góc và bề dày theo pixel.",
+          "color": "Màu viền phù hợp độ tương phản."
+        },
+        "timing": "Đổi timestamp từ cần nhấn sang startFrame ở fps của composition.",
+        "audio": "silent",
+        "layout": "Đặt trong parent position:relative; viền và đầu nét nằm thụt vào panel. Không đặt trên caption hoặc nhãn sát mép.",
+        "assets": [],
+        "guide": "docs/gen-video/rounded-outline-trace.md"
+      },
+      {
+        "id": "continuous-karaoke-captions",
+        "status": "local-runtime",
+        "purpose": "Giữ phụ đề tiếng Việt trong vùng ổn định và tô sáng từ theo lời đọc",
+        "matchGroups": [
+          ["phụ đề", "chữ chạy theo lời"],
+          ["tô sáng từng từ", "tô sáng theo lời", "đổi màu theo lời", "karaoke"]
+        ],
+        "module": "src/motion/ContinuousCaptions.tsx",
+        "exportName": "ContinuousCaptions",
+        "aspectRatios": ["9:16"],
+        "props": {
+          "groups": "Cue với start/end, lines và words có word/start/end/lineIndex từ timeline đã căn.",
+          "time/ink/accent/font": "Giây hiện tại và màu nền chữ, màu accent, họ font theo template."
+        },
+        "timing": "Dùng thời gian giây và mốc từ đã căn.",
+        "audio": "silent",
+        "layout": "Vùng phụ đề cố định trên khung 1080x1920. Giữ renderer AcademicKaraokeSubtitle khi template Research yêu cầu hợp đồng riêng.",
+        "assets": [],
+        "guide": "docs/gen-video/local-karaoke-captions.md"
+      },
+      {
+        "id": "gsap-path-motion",
+        "status": "local-runtime",
+        "purpose": "Hoạt ảnh theo một đường Bézier bằng timeline GSAP có thể tua theo frame",
+        "example": "Cho một mẫu chạy theo đường dẫn cong",
+        "matchGroups": [
+          [
+            "đường dẫn cong",
+            "chạy theo đường dẫn",
+            "di chuyển theo đường dẫn",
+            "trượt theo đường dẫn"
+          ],
+          [
+            "vật thể",
+            "mẫu",
+            "điểm",
+            "chữ",
+            "svg"
+          ]
+        ],
+        "module": "src/motion/toolchain/GsapPathMotion.tsx",
+        "exportName": "GsapPathMotion",
+        "aspectRatios": [
+          "9:16"
+        ],
+        "props": {
+          "sequence": "Component trong Sequence theo cue, không cần asset. Đường mẫu có sẵn trong component."
+        },
+        "timing": "Dùng frame hoặc khoảng frame lấy từ cue căn lời đọc.",
+        "audio": "silent",
+        "layout": "Dành riêng vùng phụ đề ngoài khung cảnh minh họa.",
+        "assets": [],
+        "guide": "docs/gen-video/scene-toolchain.md"
+      },
+      {
+        "id": "three-model-rotation",
+        "status": "local-runtime",
+        "purpose": "Xoay và chiếu mô hình 3D dạng khối lên SVG bằng camera Three.js",
+        "example": "Cho mô hình xoay nhẹ khi nhắc đến biến này",
+        "matchGroups": [
+          [
+            "xoay nhẹ",
+            "xoay mô hình",
+            "xoay khối",
+            "đổi góc nhìn 3d"
+          ],
+          [
+            "3d",
+            "ba chiều",
+            "mô hình",
+            "khối"
+          ]
+        ],
+        "module": "src/motion/toolchain/ThreeModelRotation.tsx",
+        "exportName": "ThreeModelRotation",
+        "aspectRatios": [
+          "9:16"
+        ],
+        "props": {
+          "sequence": "Component trong Sequence theo cue. Hỗ trợ mô hình hộp lồi minh họa."
+        },
+        "timing": "Dùng frame hoặc khoảng frame lấy từ cue căn lời đọc.",
+        "audio": "silent",
+        "layout": "Dành riêng vùng phụ đề ngoài khung cảnh minh họa.",
+        "assets": [],
+        "guide": "docs/gen-video/scene-toolchain.md"
+      },
+      {
+        "id": "hyperframes-html-scene",
+        "status": "local-runtime",
+        "kind": "tool",
+        "purpose": "Render cảnh HTML có timeline pause thành clip MP4 im lặng",
+        "example": "Dựng cảnh hoạt ảnh từ HTML",
+        "matchGroups": [
+          [
+            "từ html",
+            "cảnh html",
+            "html"
+          ],
+          [
+            "hoạt ảnh",
+            "dựng cảnh",
+            "giao diện",
+            "clip"
+          ]
+        ],
+        "module": "scripts/toolchain-scene.mjs",
+        "exportName": "renderHyperframesScene",
+        "command": "node scripts/toolchain-scene.mjs <slug> hyperframes",
+        "aspectRatios": [
+          "9:16"
+        ],
+        "props": {
+          "slug": "HTML cục bộ và asset theo slug. CLI node scripts/toolchain-scene.mjs <slug> hyperframes."
+        },
+        "timing": "Dùng frame hoặc khoảng frame lấy từ cue căn lời đọc.",
+        "audio": "silent",
+        "layout": "Dành riêng vùng phụ đề ngoài khung cảnh minh họa.",
+        "assets": [
+          "public/toolchain/hyperframes.mp4"
+        ],
+        "guide": "docs/gen-video/scene-toolchain.md"
+      },
+      {
+        "id": "manim-math-scene",
+        "status": "local-runtime",
+        "kind": "tool",
+        "purpose": "Dựng hoạt ảnh giải thích công thức hoặc hình học bằng Manim",
+        "example": "Cho công thức chuyển động theo từng bước",
+        "matchGroups": [
+          [
+            "công thức",
+            "hình học"
+          ],
+          [
+            "chuyển động theo từng bước",
+            "hoạt ảnh",
+            "biến đổi",
+            "từng bước"
+          ]
+        ],
+        "module": "scripts/toolchain-scene.mjs",
+        "exportName": "renderManimScene",
+        "command": "node scripts/toolchain-scene.mjs <slug> manim",
+        "aspectRatios": [
+          "9:16"
+        ],
+        "props": {
+          "slug": "VideoScene trong Python, Manim Cairo. CLI node scripts/toolchain-scene.mjs <slug> manim."
+        },
+        "timing": "Dùng frame hoặc khoảng frame lấy từ cue căn lời đọc.",
+        "audio": "silent",
+        "layout": "Dành riêng vùng phụ đề ngoài khung cảnh minh họa.",
+        "assets": [
+          "public/toolchain/manim.mp4"
+        ],
+        "guide": "docs/gen-video/scene-toolchain.md"
+      },
+      {
+        "id": "blender-model-scene",
+        "status": "local-runtime",
+        "kind": "tool",
+        "purpose": "Dựng và lưu cảnh 3D qua Blender MCP, kết xuất clip im lặng",
+        "example": "Kết xuất mô hình khối cầu có ánh sáng và lưu vật thể",
+        "matchGroups": [
+          [
+            "kết xuất mô hình",
+            "chỉnh vật thể",
+            "dựng vật thể",
+            "dựng mô hình blender"
+          ],
+          [
+            "khối cầu",
+            "ánh sáng",
+            "3d",
+            "vật thể",
+            "blender"
+          ]
+        ],
+        "module": "scripts/toolchain-scene.mjs",
+        "exportName": "renderBlenderScene",
+        "command": "node scripts/toolchain-scene.mjs <slug> blender",
+        "aspectRatios": [
+          "9:16"
+        ],
+        "props": {
+          "slug": "Mã Python dựng cảnh theo slug, Blender Windows có desktop và add-on MCP. CLI node scripts/toolchain-scene.mjs <slug> blender."
+        },
+        "timing": "Dùng frame hoặc khoảng frame lấy từ cue căn lời đọc.",
+        "audio": "silent",
+        "layout": "Dành riêng vùng phụ đề ngoài khung cảnh minh họa.",
+        "assets": [
+          "public/toolchain/blender.mp4"
+        ],
+        "guide": "docs/gen-video/scene-toolchain.md"
+      },
+      {
+        "id": "synthetic-number-visual",
+        "status": "local-runtime",
+        "purpose": "Hiện số liệu theo cue lời đọc trên một vùng hình ổn định",
+        "matchGroups": [
+          ["số liệu", "con số", "giá trị", "số mẫu", "chỉ số", "kpi"],
+          ["hiện dần", "xuất hiện", "tăng dần", "đếm lên", "lộ ra", "hé lộ", "hiện lên", "hé mở", "hiện lần lượt"]
+        ],
+        "module": "src/templates/creative/synthetic/Charts.tsx",
+        "exportName": "NumberVisual",
+        "aspectRatios": ["9:16"],
+        "props": {
+          "visual": "Visual có type number, id, at và items; mỗi item có id, label, value, at và duration; unit, decimals, maxValue và numberMotion tùy dữ liệu.",
+          "time": "Giây hiện tại, cùng hệ quy chiếu với item.at. Với cue toàn video dùng useCurrentFrame()/fps.",
+          "width": "Bề rộng khung SVG tính theo pixel.",
+          "height": "Chiều cao khung SVG tính theo pixel."
+        },
+        "timing": "Lấy item.at và duration từ cue đã căn với lời. Cùng frame cho cùng trạng thái. Component tự ẩn item trước at.",
+        "audio": "silent",
+        "layout": "Tối đa bốn hàng và cần đủ chiều cao cho nhãn. Đặt SVG phía trên vùng phụ đề. Kế thừa typography/bảng màu của Synthetic.",
+        "assets": [],
+        "guide": "docs/gen-video/local-component-discovery.md"
+      }
+    ],
     "guards": {
       "runtimePipeline": "scripts/production-quality-gates.mjs",
       "runtimePolicy": "scripts/runtime-policy.mjs",

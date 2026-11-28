@@ -14,6 +14,15 @@ command. Each package folder must contain `template-package.json`.
 
 ## Package Contract
 
+When editing an existing template, search by the requested visual change before
+writing renderer code. Run `node scripts/ai-context.mjs --find-components "<visual intent>"`
+and load only the selected ID with `--component`. Record the ID, props and cue in
+the edit spec and wire the local export in the template package. Verify on a test
+copy before syncing the versioned package. Use the existing conflict rules for
+the destination. See [local component discovery](gen-video/local-component-discovery.md).
+For a reusable web demo edit, include the renderer and
+[web demo binding](gen-video/template-web-demo-binding.md) in the package.
+
 Every importable package is self-describing:
 
 ```text

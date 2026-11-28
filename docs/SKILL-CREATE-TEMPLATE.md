@@ -33,6 +33,11 @@ Never force the user to write Capability Manifest JSON or adapters manually. Ask
 ## Step-by-Step Execution Workflow
 
 ### Step 1: Natural Language → Spec + Dry-Run (Zero Writes)
+Review `spec.localComponentCandidates` from the original request before designing a new effect.
+Load only the chosen component with `node scripts/ai-context.mjs --component <id>`.
+Record its ID, props and timing source in the authored spec and use its local export in Step 3.
+See [local component discovery](gen-video/local-component-discovery.md). An empty shortlist leaves the existing design workflow available.
+
 Convert the user request to a versioned Template Specification (`specVersion: "1.0.0"`), validate capabilities truthfully, check visual differentiation against existing templates, and run `--dry-run`:
 
 ```powershell
@@ -51,6 +56,9 @@ node scripts/create-template.mjs --from-text "<user-prompt>" --create
 - Automatic rollback restores clean state on registration failure.
 
 ### Step 3: AI Creative Visual Implementation (Mandatory — Do NOT Stop After Bootstrap!)
+If the design calls for reusable web demos, store scene roles and the renderer
+in the [web demo binding](gen-video/template-web-demo-binding.md).
+
 Author an independent visual component under `src/templates/creative/<slug>/` with:
 - Distinct visual identity (palette, background treatment, typography hierarchy, scene grammar, motion language, transitions)
 - Custom SVG / React compositions and Motion Behavior Engine integration (`src/motion/behaviors.mjs`)

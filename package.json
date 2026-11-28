@@ -11,6 +11,7 @@
     "test:python": "python scripts/test_capcut_cache_validation.py",
     "test:watch": "vitest",
     "studio": "node scripts/studio-video.mjs",
+    "workbench": "node scripts/motion-workbench.mjs",
     "render": "node scripts/video.mjs",
     "record-demo": "node scripts/record-demo.mjs",
     "article-video": "node scripts/article-video.mjs",
@@ -34,18 +35,23 @@
     "@remotion/google-fonts": "4.0.451",
     "@remotion/media": "4.0.451",
     "@remotion/media-utils": "4.0.451",
+    "@remotion/player": "4.0.451",
     "@remotion/transitions": "4.0.451",
     "dotenv": "^17.0.0",
+    "esbuild": "0.25.0",
+    "gsap": "3.14.2",
     "lucide-react": "^0.511.0",
     "playwright": "^1.57.0",
     "react": "^18.0.0",
     "react-dom": "^18.0.0",
     "react-icons": "^5.5.0",
-    "remotion": "4.0.451"
+    "remotion": "4.0.451",
+    "three": "0.185.1"
   },
   "devDependencies": {
     "@types/react": "^18.0.0",
     "@types/react-dom": "^18.0.0",
+    "@types/three": "0.185.0",
     "fast-check": "^3.0.0",
     "typescript": "^5.0.0",
     "vitest": "^2.0.0"

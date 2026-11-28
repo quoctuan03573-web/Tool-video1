@@ -3,9 +3,10 @@ import os from 'node:os';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {spawnSync} from 'node:child_process';
-import {copySharedAssets, videoWorkspace} from './video-workspace.mjs';
+import {copySharedAssets, isolatedVideoSharedSources, resolveIsolatedVideoImport, videoWorkspace} from './video-workspace.mjs';
 import {verifyDocumentImageMap} from './import-document.mjs';
 import {runProductionQualityGates} from './production-quality-gates.mjs';
+import {loadWorkbenchProject, workbenchRenderProps} from './workbench-state.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const rawArgs = process.argv.slice(2);
@@ -16,6 +17,7 @@ const defaultConcurrency = Math.max(2, Math.min(6, Math.floor((os.cpus()?.length
 const renderConcurrency = Number.isInteger(requestedConcurrency) && requestedConcurrency >= 1 ? requestedConcurrency : defaultConcurrency;
 if (!slug || !['--render', '--still', '--check', '--studio', '--frames'].includes(mode)) throw new Error('Usage: node scripts/video.mjs <slug> [--render | --still <frame> | --frames <start-end> | --check | --studio] [--concurrency <n>]');
 const ws = videoWorkspace(root, slug);
+const sharedSources = isolatedVideoSharedSources(root, ws.base);
 verifyDocumentImageMap(root, slug);
 let entry = path.join(ws.sourceDir, 'Root.tsx');
 if (!fs.existsSync(entry)) throw new Error(`Missing video entry: ${entry}. Generate this video inside its folder; do not use shared src/Root.tsx.`);
@@ -32,7 +34,9 @@ copySharedAssets(root, slug, config.sharedAssets);
 const temp = path.join(ws.workDir, 'temp');
 fs.mkdirSync(temp, {recursive: true});
 process.env.TMP = temp; process.env.TEMP = temp; process.env.TMPDIR = temp;
-const inputProps = {slug, ...(config.inputProps ?? {})};
+const workbench = loadWorkbenchProject(ws, config);
+const inputProps = {slug, ...(config.inputProps ?? {}),
+  ...workbenchRenderProps(workbench)};
 const templateFile = path.join(ws.base, 'template.txt');
 const resolvedTemplateId = config.templateId ?? (fs.existsSync(templateFile) ? fs.readFileSync(templateFile, 'utf8').replace(/^\uFEFF/, '').trim() : 'creative/synthetic');
 const manifestPath = path.join(root,'config/template-capabilities',resolvedTemplateId.split('/').pop()+'.json');
@@ -109,7 +113,18 @@ export function validateFinalMp4(mp4Path, expected = {}) {
 if (mode === '--check') {
   const t0 = performance.now();
   const tsconfig = path.join(ws.base, 'tsconfig.json');
-  fs.writeFileSync(tsconfig, JSON.stringify({extends: '../../tsconfig.json', compilerOptions: {rootDir: '../..', noEmit: true, allowImportingTsExtensions: true}, include: ['src/**/*'], exclude: ['.work', 'output', 'public']}, null, 2));
+  const relativeRoot = path.relative(ws.base, root).split(path.sep).join('/');
+  fs.writeFileSync(tsconfig, JSON.stringify({
+    extends: relativeRoot + '/tsconfig.json',
+    compilerOptions: {
+      rootDir: relativeRoot,
+      ...(sharedSources && {rootDirs: [sharedSources.virtual, sharedSources.actual]}),
+      noEmit: true,
+      allowImportingTsExtensions: true,
+    },
+    include: ['src/**/*'],
+    exclude: ['.work', 'output', 'public'],
+  }, null, 2));
   const result = spawnSync(process.execPath, [path.join(root, 'node_modules/typescript/bin/tsc'), '--project', tsconfig, '--noEmit'], {cwd: root, stdio: 'inherit', env: process.env});
   logStage('PRECHECK', `tsc ${result.status === 0 ? 'PASS' : 'FAIL'} in ${((performance.now() - t0) / 1000).toFixed(2)}s`);
   if ((result.status ?? 1) !== 0) process.exit(result.status ?? 1);
@@ -127,12 +142,41 @@ if (mode === '--render') {
 }
 const {bundle} = await import('@remotion/bundler');
 const {selectComposition, renderMedia, renderStill} = await import('@remotion/renderer');
+const browser = spawnSync(process.execPath, [path.join(root, 'scripts/render-browser.mjs')], {
+  cwd: root, stdio: ['ignore', 'pipe', 'inherit'], encoding: 'utf8', timeout: 300_000,
+});
+if (browser.error || browser.status !== 0 || !browser.stdout.trim()) {
+  throw Error(`Could not prepare the Remotion browser: ${browser.error?.code ?? browser.status}`);
+}
+const browserExecutable = browser.stdout.trim();
 const bundleDir = path.join(ws.workDir, 'bundle');
 
 logStage('BUNDLE', `Bundling ${slug} (${config.compositionId ?? 'Video'})...`);
 const tBundleStart = performance.now();
-const serveUrl = await bundle({entryPoint: entry, outDir: bundleDir, publicDir: ws.publicDir, enableCaching: false});
-const composition = await selectComposition({serveUrl, id: config.compositionId ?? 'Video', inputProps});
+const serveUrl = await bundle({
+  entryPoint: entry,
+  outDir: bundleDir,
+  publicDir: ws.publicDir,
+  enableCaching: false,
+  ...(sharedSources && {webpackOverride: config => ({
+    ...config,
+    plugins: [...(config.plugins ?? []), {
+      apply(compiler) {
+        compiler.hooks.normalModuleFactory.tap('IsolatedVideoSharedSources', factory => {
+          factory.hooks.beforeResolve.tap('IsolatedVideoSharedSources', data => {
+            const mapped = resolveIsolatedVideoImport(sharedSources, ws.sourceDir, data.context, data.request);
+            if (mapped) data.request = mapped;
+          });
+        });
+      },
+    }],
+  })}),
+});
+const composition = await selectComposition({serveUrl, id: config.compositionId ?? 'Video', inputProps, browserExecutable});
+if (workbench && (composition.width !== workbench.width || composition.height !== workbench.height ||
+    composition.fps !== workbench.fps || composition.durationInFrames !== workbench.frames)) {
+  throw Error('Workbench and composition dimensions or timing do not match');
+}
 const bundleSec = Number(((performance.now() - tBundleStart) / 1000).toFixed(2));
 logStage('BUNDLE', `Ready in ${bundleSec}s (${composition.width}x${composition.height} @ ${composition.fps}fps, ${composition.durationInFrames} frames)`);
 
@@ -149,7 +193,7 @@ if (mode === '--still') {
   if (!Number.isInteger(frame) || frame < 0 || frame >= composition.durationInFrames) throw new Error('Invalid still frame');
   fs.mkdirSync(qaDir, {recursive: true});
   const output = path.join(qaDir, `review-${frame}.png`);
-  await renderStill({serveUrl, composition, inputProps, frame, output, imageFormat: 'png'});
+  await renderStill({serveUrl, composition, inputProps, browserExecutable, frame, output, imageFormat: 'png'});
   console.log(output);
 } else {
   let frameRange;
@@ -180,6 +224,7 @@ if (mode === '--still') {
 
   await renderMedia({
     serveUrl,
+    browserExecutable,
     composition,
     inputProps,
     outputLocation: mainOnly ? silentVisual : outputLocation,

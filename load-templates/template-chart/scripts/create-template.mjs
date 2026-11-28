@@ -11,6 +11,7 @@ import {
   updateFactoryLifecycleState,
 } from './template-factory.mjs';
 import {listRegisteredBehaviors} from './shared-template-contract.mjs';
+import {findLocalComponents} from './component-discovery.mjs';
 
 const DEFAULT_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -134,7 +135,7 @@ function inferCapabilitiesFromText(text) {
  */
 export function parseNaturalLanguageToSpec(rawInput, overrides = {}) {
   const t0 = performance.now();
-  const text = String(rawInput ?? '').trim();
+  const text = String(rawInput ?? '').replace(/\r\n/g, '\n').trim();
 
   const rawName =
     overrides.slug ??
@@ -326,6 +327,8 @@ export async function runCreateTemplateWorkflow(options = {}) {
     const parsed = parseNaturalLanguageToSpec(options.promptText, options.overrides ?? {});
     spec = parsed.spec;
     parseDurationMs = parsed.parseDurationMs;
+    const candidates = findLocalComponents(projectRoot, options.promptText);
+    if (candidates.length) spec.localComponentCandidates = candidates;
   }
 
   const validation = validateTemplateSpec(spec);

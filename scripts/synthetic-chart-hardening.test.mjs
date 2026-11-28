@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
+import {execFileSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
 import {
   computeVisualFingerprint,
@@ -23,6 +24,8 @@ import {
 import {resolveTemplateCapabilities} from './capability-resolver.mjs';
 import {auditSecondaryMotionDensity} from './secondary-motion-director.mjs';
 import {runTemplateFactory} from './template-factory.mjs';
+import {probeAudioTimeline} from './audio-timeline.mjs';
+import {videoWorkspace} from './video-workspace.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -556,17 +559,47 @@ test('P13', 'MP4 progress reporting caps render stage at 90% and reports 100% on
 });
 
 test('P14', 'Rendered Synthetic & Chart acceptance MP4s exist, decode, and match audio-derived duration', () => {
-  for (const slug of ['2026-11-24-synthetic-hardening-acceptance', '2026-11-24-chart-hardening-acceptance']) {
-    const mp4 = path.join(ROOT, 'videos', slug, 'output', 'video.mp4');
-    const timing = path.join(ROOT, 'videos', slug, '.work', 'mp4-render-timing.json');
+  const fixtures = [
+    {slug:process.env.P14_SYNTHETIC_FIXTURE ?? '2026-11-24-synthetic-hardening-acceptance', template:'creative/synthetic'},
+    {slug:process.env.P14_CHART_FIXTURE ?? '2026-11-24-chart-hardening-acceptance', template:'creative/template-chart'},
+  ];
+  assert.notEqual(fixtures[0].slug, fixtures[1].slug, 'P14 requires distinct Synthetic and Chart slugs');
+  for (const {slug, template} of fixtures) {
+    const {base, outputDir, workDir, publicDir} = videoWorkspace(ROOT, slug);
+    const mp4 = path.join(outputDir, 'video.mp4');
+    const timing = path.join(workDir, 'mp4-render-timing.json');
+    const voice = path.join(publicDir, 'voice.mp3');
+    const spec = path.join(base, 'spec.json');
     assert.ok(fs.existsSync(mp4), `Missing MP4: ${mp4}`);
     assert.ok(fs.statSync(mp4).size > 100_000, `MP4 too small: ${slug}`);
-    assert.ok(fs.existsSync(timing), `Missing render timing report: ${slug}`);
+    assert.ok(fs.existsSync(timing), `Missing render timing report: ${timing}`);
+    assert.ok(fs.existsSync(voice), `Missing source narration: ${voice}`);
+    assert.ok(fs.existsSync(spec), `Missing video spec: ${spec}`);
     const meta = JSON.parse(fs.readFileSync(timing, 'utf8'));
     assert.equal(meta.validation.ok, true);
     assert.equal(meta.validation.width, 1080);
     assert.equal(meta.validation.height, 1920);
     assert.equal(meta.validation.audioCodec, 'aac');
+    const media = JSON.parse(execFileSync('ffprobe', [
+      '-v', 'error', '-show_entries', 'format=duration:stream=codec_type,codec_name,width,height,r_frame_rate,duration',
+      '-of', 'json', mp4,
+    ], {encoding: 'utf8'}));
+    const video = media.streams.find(stream => stream.codec_type === 'video');
+    assert.deepEqual([video?.width, video?.height], [1080, 1920], mp4);
+    assert.deepEqual(media.streams.filter(stream => stream.codec_type === 'audio').map(stream => stream.codec_name), ['aac'], mp4);
+    execFileSync('ffmpeg', ['-v', 'error', '-xerror', '-i', mp4, '-map', '0:v:0', '-map', '0:a:0', '-f', 'null', '-']);
+    const [frames, seconds] = video.r_frame_rate.split('/').map(Number);
+    const fps = frames / seconds;
+    assert.ok(Number.isFinite(fps) && fps > 0, `Invalid frame rate: ${mp4}`);
+    const voiceSec = probeAudioTimeline(voice, {fps}).canonicalDurationSec;
+    const plan = JSON.parse(fs.readFileSync(spec, 'utf8').replace(/^\uFEFF/, ''));
+    assert.equal((plan.template ?? plan.templateId), template, spec);
+    const durationSec = Number(media.format.duration);
+    const videoSec = Number(video.duration);
+    const duration = resolveUnifiedDurationContract({duration: voiceSec}, {...plan, fps, scenes: [], duration: videoSec});
+    assert.ok(duration.passed && Number.isFinite(videoSec) && videoSec > 0, `${mp4}: ${JSON.stringify(duration.errors)}`);
+    assert.ok(Math.abs(durationSec - videoSec) <= 1 / fps, `Container duration differs from video stream: ${mp4}`);
+    console.log(`[P14 media] ${JSON.stringify({slug, mp4, voice, voiceSec, durationSec, videoSec, fps, targetSec: duration.targetDurationSec})}`);
   }
 });
 

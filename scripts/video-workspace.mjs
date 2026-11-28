@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-function assertLocal(base, target) {
+export function assertLocal(base, target) {
   if (target !== base && !path.resolve(target).startsWith(base + path.sep)) throw new Error('Path outside video folder');
   let cursor = target;
   while (cursor !== base) {
@@ -20,6 +20,21 @@ export function videoWorkspace(root, slug) {
     if (fs.existsSync(folder) && fs.lstatSync(folder).isSymbolicLink()) throw new Error('Video folders must not be junctions/symlinks');
   }
   return {base, publicDir: path.join(base, 'public'), sourceDir: path.join(base, 'src'), outputDir: path.join(base, 'output'), workDir: path.join(base, '.work')};
+}
+
+export function isolatedVideoSharedSources(root, base) {
+  const testRoot = path.join(root, '.test-work');
+  if (path.dirname(base) !== path.join(testRoot, 'videos')) return null;
+  // A copied video's production-relative shared imports land one level too deep.
+  return {virtual: path.join(testRoot, 'src'), actual: path.join(root, 'src')};
+}
+
+export function resolveIsolatedVideoImport(sharedSources, sourceDir, importerDir, request) {
+  if (!sharedSources || !importerDir || !request.startsWith('../')) return;
+  if (importerDir !== sourceDir && !importerDir.startsWith(sourceDir + path.sep)) return;
+  const candidate = path.resolve(importerDir, request);
+  if (!candidate.startsWith(sharedSources.virtual + path.sep)) return;
+  return path.join(sharedSources.actual, path.relative(sharedSources.virtual, candidate));
 }
 
 export function initializeVideo(root, slug) {

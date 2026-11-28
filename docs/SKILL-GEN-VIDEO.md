@@ -199,6 +199,12 @@ Do not load every template document or every Remotion rule.
 
 ### Steps 1-5: Content And Audio
 
+Before Planner chooses a visual effect, query
+`node scripts/ai-context.mjs --find-components "<visual intent in the user's words>"`.
+Load details only for the chosen ID with `node scripts/ai-context.mjs --component <id>`.
+Chart and Synthetic also include `localComponentCandidates` in their compact brief.
+See [local component discovery](gen-video/local-component-discovery.md) for the existing creative fallback.
+
 Follow `docs/gen-video/common-pipeline.md`:
 
 1. Setup generation directories and choose the template.
@@ -216,6 +222,17 @@ Follow `docs/gen-video/common-pipeline.md`:
 5. Generate `timeline.json`.
 
 ### Step 6: Spec
+
+If the selected intent needs a screenshot and measured regions, follow
+[web capture and camera](gen-video/web-capture-camera.md) before finalizing the Spec.
+Keep the capture and its layout in the same slug. Coder must use the saved
+capture-relative coordinates with the selected camera.
+For a template with an opt-in web demo binding, resolve its slug-specific
+configuration and cues with the [template binding workflow](gen-video/template-web-demo-binding.md).
+
+Carry the selected ID, props and aligned cue into the Spec. At Coder, import the
+local export and check the frames before, during and after the cue. If no candidate
+fits, use the template's usual creative path.
 
 Inputs:
 

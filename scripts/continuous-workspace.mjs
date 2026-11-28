@@ -1,14 +1,14 @@
 import fs from 'node:fs';import path from 'node:path';import {fileURLToPath} from 'node:url';import {spawnSync} from 'node:child_process';
 import {compilePersistentWorkspace,workspaceCheckpoint} from '../src/motion/continuous-quality.mjs';
 import {resolveTemplateCapabilities} from './capability-resolver.mjs';
-import {configureVideoTemp} from './video-workspace.mjs';
+import {configureVideoTemp,videoWorkspace} from './video-workspace.mjs';
 import {SceneAssetCache,sceneDependencies,digest,checksum,atomicJson} from './scene-asset-cache.mjs';
 import {verifyCaptionBand,probeSceneClip} from './capcut-clip-validation.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const read=p=>JSON.parse(fs.readFileSync(p,'utf8').replace(/^\uFEFF/,''));
 export async function routeContinuousWorkspace(operation,args){
  const slug=args.find(a=>!a.startsWith('--'));if(!slug||!/^[a-z0-9-]+$/.test(slug))return false;
- const base=path.join(root,'videos',slug),planFile=path.join(base,'config/chart-plan.json');if(!fs.existsSync(planFile))return false;
+ const {base,sourceDir}=videoWorkspace(root,slug),planFile=path.join(base,'config/chart-plan.json');if(!fs.existsSync(planFile))return false;
  const plan=read(planFile);if(plan.orchestrationMode!=='continuous-canvas')return false;
  configureVideoTemp(root,slug);const caps=resolveTemplateCapabilities(plan.template,{projectRoot:root,orchestrationMode:'continuous-canvas'});
  if(!caps.managed||!caps.manifest.continuousWorkspace?.enabled)throw Error('Continuous workspace unavailable: '+caps.unsupportedReasons.join(';'));
@@ -23,10 +23,9 @@ export async function routeContinuousWorkspace(operation,args){
   atomicJson(path.join(base,'config/chart-resolved.json'),plan);
   const module=caps.manifest.continuousWorkspace.compositionModule;
   if(!module||!fs.existsSync(path.join(root,module)))throw Error('Missing continuous composition implementation');
-  const rootSource=`import React from 'react';\nimport {Composition,registerRoot} from 'remotion';\nimport {ChartComposition} from '../../../${module.replace(/\.tsx$/,'')}';\nimport plan from '../config/chart-resolved.json';\nimport subtitles from '../config/chart-subtitles.json';\nconst Root=()=> <><Composition id="ContinuousVideo" component={ChartComposition as any} durationInFrames={Math.round(plan.duration*plan.fps)} fps={plan.fps} width={plan.width} height={plan.height} defaultProps={{plan,subtitles,showSubtitles:true}}/>{plan.scenes.map(s=><Composition key={s.id} id={s.id} component={ChartComposition as any} durationInFrames={Math.round(s.duration*plan.fps)} fps={plan.fps} width={plan.width} height={plan.height} defaultProps={{plan,sceneId:s.id,subtitles:[],showSubtitles:false}}/>)}</>;registerRoot(Root);\n`;
+  const compositionImport=path.relative(sourceDir,path.join(root,module.replace(/\.tsx$/,''))).split(path.sep).join('/');
+  const rootSource=`import React from 'react';\nimport {Composition,registerRoot} from 'remotion';\nimport {ChartComposition} from '${compositionImport}';\nimport plan from '../config/chart-resolved.json';\nimport subtitles from '../config/chart-subtitles.json';\nconst Root=()=> <><Composition id="ContinuousVideo" component={ChartComposition as any} durationInFrames={Math.round(plan.duration*plan.fps)} fps={plan.fps} width={plan.width} height={plan.height} defaultProps={{plan,subtitles,showSubtitles:true}}/>{plan.scenes.map(s=><Composition key={s.id} id={s.id} component={ChartComposition as any} durationInFrames={Math.round(s.duration*plan.fps)} fps={plan.fps} width={plan.width} height={plan.height} defaultProps={{plan,sceneId:s.id,subtitles:[],showSubtitles:false}}/>)}</>;registerRoot(Root);\n`;
   fs.writeFileSync(path.join(base,'src/ContinuousRoot.tsx'),rootSource);
-  // Canonical per-template dispatcher proves that cache slicing cannot expose unrelated scenes.
-  const canonical=path.join(root,'docs/templates/creative',plan.template.split('/').pop()+'-examples/ContinuousRoot.tsx');fs.mkdirSync(path.dirname(canonical),{recursive:true});fs.writeFileSync(canonical,rootSource);
   atomicJson(path.join(base,'video.json'),{storageVersion:2,compositionId:'ContinuousVideo',sharedAssets:[]});
   const renders=plan.scenes.map(s=>({entry:'src/ContinuousRoot.tsx',compositionId:s.id,inputProps:{sceneId:s.id},output:`public/rendered/${s.id}.mp4`}));
   atomicJson(path.join(base,'config/capcut.json'),{continuousWorkspace:true,scenes:plan.scenes.map((s,i)=>({start:s.start,media:renders[i].output,renderMode:'remotion'})),renders,audio:[],nativeCaptionTrack:'config/native-caption-track.json',captionTheme:caps.manifest.continuousWorkspace.captionStyle,sceneAssetCache:{mode:'on',jobs:renders}});

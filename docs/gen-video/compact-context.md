@@ -8,6 +8,12 @@ and QA contracts still apply. This does not change template selection or models.
 
 ## Production sequence
 
+Before choosing an effect, query `node scripts/ai-context.mjs --find-components "<visual intent>"`.
+The compact brief also uses `context.txt` to return `localComponentCandidates`.
+Load the selected entry with `node scripts/ai-context.mjs --component <id>` and
+carry its ID, props and aligned cue into the visual spec. Read
+[local component discovery](local-component-discovery.md) for the source and fallback.
+
 1. Set up videos/<slug>; import supplied document text AND images if applicable.
    Write approved script, generate narration and verify aligned words using the
    existing common pipeline. **AUDIO: NARRATION ONLY. SFX AND BGM ARE NOT SUPPORTED BY THE PRODUCTION PIPELINE.** Never generate `audioDesign` SFX cues, `pencil-cues.wav`, or `narration-with-sfx.wav`. Recover

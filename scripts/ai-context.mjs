@@ -3,6 +3,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {createHash} from 'node:crypto';
 import {fileURLToPath} from 'node:url';
+import {COMPONENT_INDEX, findLocalComponents, loadLocalComponent, localComponentSources} from './component-discovery.mjs';
+import {videoWorkspace} from './video-workspace.mjs';
 
 const clone = value => structuredClone(value);
 const hash = value => createHash('sha256').update(typeof value === 'string' ? value : JSON.stringify(value)).digest('hex');
@@ -14,7 +16,11 @@ function briefInputKey(base,project) {
   for(const rel of ['script/script.json','public/timeline.json','config/source-facts.json','public/assets/generated/registry.json','context.txt','plan.json']) {
     const p=path.join(base,rel);entries.push([rel,fs.existsSync(p)?hash(fs.readFileSync(p).toString('base64')):null]);
   }
+  for(const rel of [COMPONENT_INDEX,'scripts/component-discovery.mjs']) {
+    const p=path.join(project,rel);entries.push([rel,fs.existsSync(p)?hash(fs.readFileSync(p)):null]);
+  }
   const walk=p=>{if(!fs.existsSync(p))return;const stat=fs.lstatSync(p);if(stat.isSymbolicLink())throw Error('Linked brief input');if(stat.isDirectory())for(const n of fs.readdirSync(p).sort())walk(path.join(p,n));else entries.push([path.relative(project,p),hash(fs.readFileSync(p).toString('base64'))]);};
+  for(const source of localComponentSources(project)) walk(source);
   for(const rel of ['src/motion/continuous-quality.mjs','docs/gen-video/continuous-workspace.md','src/motion/behaviors.mjs','docs/gen-video/motion-behaviors.md','src/motion/filter-reflow.mjs','docs/gen-video/filter-reflow.md','scripts/ai-context.mjs','scripts/synthetic-direct.mjs','scripts/template-chart-direct.mjs','scripts/synthetic-assets.mjs','src/templates/creative/synthetic','src/templates/creative/template-chart','docs/gen-video/compact-context.md','docs/templates/creative/synthetic.md','docs/templates/creative/synthetic-visual-director.md','docs/templates/creative/template-chart.md','docs/templates/creative/template-chart-visual-director.md','public/assets/synthetic/registry.json'])walk(path.join(project,rel));
   return hash(entries);
 }
@@ -132,6 +138,8 @@ export function writeCompactBrief(base, project, legacy) {
     availableAssets:(legacy.inputs.availableDynamicAssets??[]).map(a=>({id:a.id,name:a.name,kind:a.kind})),
     assetNeeds:fs.existsSync(path.join(base,'config/asset-needs.json')) ? {path:'config/asset-needs.json'} : {path:'.work/context/full-brief.json',field:'directorAnalysis.missingAssets'},
     capabilities:capabilities(template),references:refs,
+    localComponentCandidates:findLocalComponents(project, fs.existsSync(path.join(base,'context.txt'))
+      ? fs.readFileSync(path.join(base,'context.txt'),'utf8') : ''),
     contextTool:'scripts/ai-context.mjs',
     deliverables:legacy.deliverables,
   };
@@ -227,10 +235,21 @@ export async function cachedTaskContext(base,project,options) {
 }
 
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)) {
-  const [slug,...flags]=process.argv.slice(2);if(!/^[a-z0-9][a-z0-9-]*$/.test(slug??''))throw Error('Expected video slug');
+  const project=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+  const [slug,...flags]=process.argv.slice(2);
+  if(slug==='--find-components' || slug==='--component') {
+    const [value, option, aspectRatio, ...extra] = flags;
+    if(!value || extra.length || (option && (slug!=='--find-components' || option!=='--aspect' || !aspectRatio))) {
+      throw Error('Usage: ai-context.mjs --find-components "<visual intent>" [--aspect <ratio>] | --component <id>');
+    }
+    const result = slug==='--find-components' ? {candidates:findLocalComponents(project,value,aspectRatio)} : loadLocalComponent(project,value);
+    console.log(JSON.stringify(result,null,2));
+    process.exit(0);
+  }
+  if(!/^[a-z0-9][a-z0-9-]*$/.test(slug??''))throw Error('Expected video slug');
   const options={};for(let i=0;i<flags.length;i++){if(flags[i]==='--full')options.full=true;else if(['--scene','--block','--asset','--capability'].includes(flags[i])){if(!flags[i+1]||flags[i+1].startsWith('--'))throw Error('Missing flag value');options[flags[i].slice(2)]=flags[++i];}else throw Error('Unknown context flag');}
   if(Object.keys(options).length>1)throw Error('Choose one context task per call');
-  const project=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');const base=path.join(project,'videos',slug);
+  const {base}=videoWorkspace(project,slug);
   if(fs.lstatSync(base).isSymbolicLink())throw Error('Video must not be a symlink');
   const result=await cachedTaskContext(base,project,options);
   const output=path.join(base,'.work/context/task-context.json');write(output,result.context);

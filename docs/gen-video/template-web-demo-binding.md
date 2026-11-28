@@ -1,0 +1,9 @@
+# Cảnh demo web dùng lại trong template
+
+Sau tra cứu capability, template có hỗ trợ demo web có thể đi kèm `src/templates/<template-id>/web-demo.json`. Dùng cùng thư mục với renderer của template. Khai báo `version: 1`, `renderer` là tên tệp TSX có export cảnh, `focusRole` và `highlightRole` là tên vùng ngữ nghĩa, `cueStrategy: "aligned-phrase"` và `capabilities` gồm `capture`, `camera`, `highlight` lấy từ chỉ mục chung. Đường tạo dùng Factory rồi thêm binding ở bước viết renderer. Đường sửa đóng gói cả hai tệp theo cơ chế đồng bộ có sẵn và giữ entry registry của template.
+
+Agent chọn cảnh này khi người dùng muốn demo web. Trong slug, tạo `config/capture-<id>.json` theo [hợp đồng chụp web](web-capture-camera.md), dùng selector của trang mới ứng với hai role. Tạo `config/web-demo.json` với `captureId`, `fps`, `zoomFrames` và `cues` gồm `focus` và `highlight`. Mỗi cue có `phrase` trích nguyên từ lời đọc đã căn và có thể chỉ rõ `occurrence` khi cụm lặp. Cấu hình công việc này là tín hiệu kích hoạt tường minh.
+
+Sau bước căn lời, chạy `node scripts/prepare-web-demo.mjs <slug>` để tạo phần Spec tại `config/web-demo-resolved.json`. Công cụ đọc đúng binding của template qua capability manifest, chỉ chụp khi chưa có capture và kiểm hash ảnh khi đọc lại. Giữ capture theo ID bất biến. Dùng ID mới khi thay URL hoặc selector. Coder gọi export của renderer do binding chọn với Spec đã phân giải. Template có thể dùng `src/motion/WebDemoScene.tsx` để chia sẻ code camera và overlay, rồi bố trí nền, chữ và caption theo hợp đồng template.
+
+Video thiếu `config/web-demo.json` nhận kết quả `not-requested` và tiếp tục đường dựng bình thường. Mỗi video sở hữu URL, selector, ảnh, tọa độ, giá trị và timestamp. Template sở hữu role, capability, renderer và chiến lược cue. Giữ timestamp, nội dung và caption nguyên vẹn khi chuyển sang ảnh đã lưu để render.

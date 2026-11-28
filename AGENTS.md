@@ -19,6 +19,11 @@ For creative/synthetic and creative/template-chart, read docs/gen-video/compact-
 
 ## Persistent Engineering Knowledge
 
+When designing an effect for a new template, editing an existing template, or
+planning a video, search the local components using the user's visual intent
+before implementing it. See `docs/gen-video/local-component-discovery.md`.
+For an existing template, follow the edit guidance in `docs/SKILL-SYNC-TEMPLATES.md`.
+
 Before authoring or repairing videos or creating new templates, load the compact engineering brief via `node scripts/engineering-knowledge.mjs --template <id> [--mode <mode>]` (source of truth: `engineering-knowledge/index.md`). Do NOT read full historical `reports/` archives for routine jobs. Global technical invariants are enforced automatically in `scripts/video.mjs` via `scripts/production-quality-gates.mjs`.
 
 # Agent Instructions

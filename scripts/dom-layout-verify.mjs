@@ -4,6 +4,7 @@ import path from 'node:path';
 import {createRequire} from 'node:module';
 import {auditFrozenCaptionIntegrity, evaluateSubtitleContrast, validateSubtitleLines} from './subtitle-quality-guard.mjs';
 import {auditDomContainmentPairs} from './text-containment-qa.mjs';
+import {isolatedVideoSharedSources, resolveIsolatedVideoImport} from './video-workspace.mjs';
 
 export const DOM_VERIFY_VERSION = '2.3.0';
 
@@ -681,7 +682,7 @@ export async function extractActualDomSnapshotsFromChromium({projectRoot, base, 
         if (node instanceof SVGGraphicsElement) matrix = node.getScreenCTM() ?? matrix;
         const sx = Math.hypot(matrix.a, matrix.b), sy = Math.hypot(matrix.c, matrix.d);
         return [{text:node.textContent, box:[rect.x,rect.y,rect.width,rect.height], font:css.fontFamily,
-          weight:css.fontWeight, style:css.fontStyle, synthesis:css.fontSynthesis, effectiveSize:parseFloat(css.fontSize)*sy,
+          weight:css.fontWeight, style:css.fontStyle, color:css.color, synthesis:css.fontSynthesis, effectiveSize:parseFloat(css.fontSize)*sy,
           scale:[sx,sy], skew:sx && sy ? Math.abs(matrix.a*matrix.c+matrix.b*matrix.d)/(sx*sy):0,
           lengthAdjust:node.hasAttribute('textLength'), letterSpacing:parseFloat(css.letterSpacing)||0,
           role:node.closest('[data-qa-role="subtitle"],[data-zone="subtitles"]')?'subtitle':node.closest('svg')?'svg':'html'}];
@@ -712,6 +713,19 @@ export async function extractActualDomSnapshotsFromChromium({projectRoot, base, 
 
   let bundleCode;
   try {
+    const sharedSources = isolatedVideoSharedSources(projectRoot, base);
+    const plugins = [remotionShimPlugin];
+    if (sharedSources) {
+      plugins.push({
+        name: 'isolated-video-shared-sources',
+        setup(build) {
+          build.onResolve({filter: /^\.\.\//}, args => {
+            const mapped = resolveIsolatedVideoImport(sharedSources, path.join(base, 'src'), args.resolveDir, args.path);
+            if (mapped) return build.resolve(mapped, {kind: args.kind, resolveDir: args.resolveDir});
+          });
+        },
+      });
+    }
     const built = await esbuild.build({
       stdin: {
         contents: harnessEntry,
@@ -723,7 +737,7 @@ export async function extractActualDomSnapshotsFromChromium({projectRoot, base, 
       format: 'iife',
       platform: 'browser',
       jsx: 'automatic',
-      plugins: [remotionShimPlugin],
+      plugins,
       define: {'process.env.NODE_ENV': '"production"'},
       logLevel: 'silent',
     });
