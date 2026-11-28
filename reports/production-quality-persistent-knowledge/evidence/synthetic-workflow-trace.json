@@ -1,0 +1,60 @@
+{
+  "version": "1.0.0",
+  "slug": "2026-11-24-giai-ma-cau-truc-du-lieu-hardened",
+  "templateId": "creative/synthetic",
+  "requestedMode": null,
+  "resolvedMode": "continuous-canvas",
+  "resolutionSource": "user-template-production-preference",
+  "cachePolicy": {
+    "policy": "auto",
+    "qaEvidenceCache": true,
+    "sceneAssetCache": false
+  },
+  "knowledgeLoaded": {
+    "relevantIssues": 23,
+    "contextBytes": 23676,
+    "historicalReportsLoaded": false
+  },
+  "cacheHit": false,
+  "inputDigest": "f9de5940d42766f85eb6d9dd459ccd58f759c305e11f817965148782d797d82f",
+  "status": "PASS",
+  "readyBlocked": false,
+  "gates": [
+    {
+      "id": "orchestration-mode-resolution",
+      "stage": "Stage1-Preflight",
+      "status": "PASS",
+      "resolvedMode": "continuous-canvas",
+      "resolutionSource": "user-template-production-preference"
+    },
+    {
+      "id": "evidence-preflight",
+      "stage": "Stage1-Preflight",
+      "status": "NOT_APPLICABLE"
+    },
+    {
+      "id": "template-identity-guard",
+      "stage": "Stage2-SourcePreflight",
+      "status": "PASS",
+      "visualIdentity": "creative-illustrated-editorial",
+      "findings": []
+    },
+    {
+      "id": "continuous-canvas-bypass-guard",
+      "stage": "Stage2-SourcePreflight",
+      "status": "PASS",
+      "phaseBranches": 0,
+      "hasContentTransition": true,
+      "findings": []
+    },
+    {
+      "id": "title-qa",
+      "stage": "Stage3-VisualQA",
+      "status": "PASS",
+      "checkedTitles": 0,
+      "findings": []
+    }
+  ],
+  "blockingErrorCount": 0,
+  "elapsedMs": 25.94
+}

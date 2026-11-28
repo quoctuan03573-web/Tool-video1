@@ -1,0 +1,12 @@
+import React from 'react';
+import {PAPER_COLORS,PAPER_FONTS} from './tokens';
+import {usePaperSurface,surfaceText,type PaperTone,type PaperVariant} from './surfaces';
+export {PAPER_SURFACES,PAPER_SURFACE_PALETTES,type PaperTone,type PaperVariant} from './surfaces';
+export const PAPER_UI={space:{small:16,normal:24,section:32},card:{padding:24,radius:16,border:2},body:{left:72,top:250,width:936,height:1230},text:{heading:52,body:36,note:32,data:32,action:40}} as const;
+type Children={children:React.ReactNode};
+/** Body scenes only. OpeningHero retains its existing three-region layout. */
+export const PaperContent:React.FC<Children>=({children})=><div data-paper-ui="content" style={{position:'absolute',...{left:PAPER_UI.body.left,top:PAPER_UI.body.top,width:PAPER_UI.body.width,height:PAPER_UI.body.height},boxSizing:'border-box',fontFamily:PAPER_FONTS.body,color:PAPER_COLORS.ink}}>{children}</div>;
+export const PaperStack:React.FC<Children&{gap?:'small'|'normal'|'section'}>=({children,gap='normal'})=><div data-paper-ui="stack" style={{display:'flex',flexDirection:'column',gap:PAPER_UI.space[gap],minWidth:0,flexShrink:0,boxSizing:'border-box'}}>{children}</div>;
+export const PaperGrid:React.FC<Children&{columns?:1|2}>=({children,columns=2})=><div data-paper-ui="grid" style={{display:'grid',gridTemplateColumns:`repeat(${columns},minmax(0,1fr))`,gap:PAPER_UI.space.normal,minWidth:0,alignItems:'start',boxSizing:'border-box'}}>{children}</div>;
+export const PaperCard:React.FC<Children&{tone?:PaperTone;variant?:PaperVariant;paletteKey?:string}>=({children,tone,variant,paletteKey})=>{const surface=usePaperSurface(tone,variant,paletteKey??surfaceText(children));return <div data-paper-ui="card" data-paper-tone={surface.tone} data-paper-variant={surface.variant} style={{padding:PAPER_UI.card.padding,border:`${PAPER_UI.card.border}px solid ${surface.border}`,borderRadius:PAPER_UI.card.radius,background:surface.background,color:PAPER_COLORS.ink,minWidth:0,flexShrink:0,boxSizing:'border-box'}}>{children}</div>;};
+export const PaperText:React.FC<Children&{role?:keyof typeof PAPER_UI.text}>=({children,role='body'})=><div data-paper-ui="text" data-paper-text-role={role} style={{fontFamily:PAPER_FONTS.body,fontSize:PAPER_UI.text[role],fontWeight:role==='heading'||role==='action'?600:400,lineHeight:role==='heading'?1.2:1.35,color:PAPER_COLORS.ink,overflowWrap:'break-word',minWidth:0,flexShrink:0,margin:0}}>{children}</div>;

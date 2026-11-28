@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "packageId": "creative-spatial-flow-sfx",
+  "version": "1.0.1",
+  "templateId": "creative/spatial-flow-sfx",
+  "exportedAt": "2026-07-19T06:05:10.866Z",
+  "registryEntry": {
+    "id": "creative/spatial-flow-sfx",
+    "behavior": "creative",
+    "name": "Spatial Flow + Audio SFX",
+    "category": "creative",
+    "description": "Continuous-camera content world with background music and route-aware departure, transit, and arrival sounds.",
+    "aspectRatio": "9:16",
+    "assetManifestPath": "public/assets/creative/manifest.json",
+    "specDocPath": "docs/templates/creative/spatial-flow-sfx.md",
+    "defaultBgMusic": "assets/news/music/sonican-tech-news-information.mp3"
+  },
+  "registryEntryText": "{\r\n      id: \"creative/spatial-flow-sfx\",\r\n      behavior: \"creative\",\r\n      name: \"Spatial Flow + Audio SFX\",\r\n      category: \"creative\",\r\n      description:\r\n        \"Continuous-camera content world with background music and route-aware departure, transit, and arrival sounds.\",\r\n      aspectRatio: \"9:16\",\r\n      assetManifestPath: \"public/assets/creative/manifest.json\",\r\n      defaultBgMusic: \"assets/news/music/sonican-tech-news-information.mp3\",\r\n      specDocPath: \"docs/templates/creative/spatial-flow-sfx.md\",\r\n    }",
+  "files": [
+    {
+      "from": "src/templates/creative/spatial-flow-sfx",
+      "to": "src/templates/creative/spatial-flow-sfx"
+    },
+    {
+      "from": "docs/templates/creative/spatial-flow-sfx.md",
+      "to": "docs/templates/creative/spatial-flow-sfx.md"
+    },
+    {
+      "from": "public/assets/creative/manifest.json",
+      "to": "public/assets/creative/manifest.json"
+    },
+    {
+      "from": "public/assets/human-insight/manifest.json",
+      "to": "public/assets/human-insight/manifest.json"
+    },
+    {
+      "from": "public/assets/news/manifest.json",
+      "to": "public/assets/news/manifest.json"
+    },
+    {
+      "from": "src/audio/backgroundMusic.ts",
+      "to": "src/audio/backgroundMusic.ts"
+    },
+    {
+      "from": "src/components/BackgroundMusic.tsx",
+      "to": "src/components/BackgroundMusic.tsx"
+    },
+    {
+      "from": "src/components/Subtitles.tsx",
+      "to": "src/components/Subtitles.tsx"
+    },
+    {
+      "from": "src/templates/creative/free-style-sfx/Layout.tsx",
+      "to": "src/templates/creative/free-style-sfx/Layout.tsx"
+    },
+    {
+      "from": "src/templates/creative/free-style-sfx/index.ts",
+      "to": "src/templates/creative/free-style-sfx/index.ts"
+    },
+    {
+      "from": "src/templates/creative/free-style/index.ts",
+      "to": "src/templates/creative/free-style/index.ts"
+    },
+    {
+      "from": "src/templates/creative/free-style/transitions.ts",
+      "to": "src/templates/creative/free-style/transitions.ts"
+    },
+    {
+      "from": "src/templates/creative/spatial-flow/Layout.tsx",
+      "to": "src/templates/creative/spatial-flow/Layout.tsx"
+    },
+    {
+      "from": "src/templates/creative/spatial-flow/camera.ts",
+      "to": "src/templates/creative/spatial-flow/camera.ts"
+    },
+    {
+      "from": "src/templates/creative/spatial-flow/index.ts",
+      "to": "src/templates/creative/spatial-flow/index.ts"
+    },
+    {
+      "from": "src/templates/creative/spatial-flow/primitives.tsx",
+      "to": "src/templates/creative/spatial-flow/primitives.tsx"
+    },
+    {
+      "from": "src/templates/creative/spatial-flow/tokens.ts",
+      "to": "src/templates/creative/spatial-flow/tokens.ts"
+    },
+    {
+      "from": "src/templates/creative/spatial-flow/types.ts",
+      "to": "src/templates/creative/spatial-flow/types.ts"
+    },
+    {
+      "from": "public/assets/creative/sfx/cursor-click.wav",
+      "to": "public/assets/creative/sfx/cursor-click.wav"
+    },
+    {
+      "from": "public/assets/creative/sfx/tech-ping.wav",
+      "to": "public/assets/creative/sfx/tech-ping.wav"
+    }
+  ],
+  "assets": {
+    "manifests": [
+      {
+        "from": "public/assets/creative/manifest.json",
+        "to": "public/assets/creative/manifest.json"
+      },
+      {
+        "from": "public/assets/human-insight/manifest.json",
+        "to": "public/assets/human-insight/manifest.json"
+      },
+      {
+        "from": "public/assets/news/manifest.json",
+        "to": "public/assets/news/manifest.json"
+      }
+    ]
+  },
+  "docs": {
+    "referenceFiles": []
+  },
+  "dependencies": {
+    "npm": {
+      "@remotion/google-fonts": "4.0.451",
+      "@remotion/transitions": "4.0.451",
+      "react": "^18.0.0",
+      "remotion": "4.0.451"
+    }
+  },
+  "env": [
+    {
+      "key": "SHOW_SUBTITLES",
+      "required": false,
+      "description": "Required when this template uses SHOW_SUBTITLES."
+    }
+  ]
+}

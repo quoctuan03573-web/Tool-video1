@@ -1,0 +1,92 @@
+{
+  "manifestVersion": "1.0.0",
+  "contractVersion": "1.0.0",
+  "templateId": "creative/organic-flow-explainer-pilot",
+  "templateVersion": "1.0.0",
+  "displayName": "Organic Flow Explainer Pilot",
+  "supportedOutputModes": [
+    "capcut-draft"
+  ],
+  "availableMotionBehaviors": [
+    "filter-reflow",
+    "compare-transform",
+    "group-classify",
+    "reveal-connect",
+    "object-to-data",
+    "focus-explain"
+  ],
+  "supportedRenderTargets": [
+    "remotion-video",
+    "capcut-draft"
+  ],
+  "supportedCapCutNativeCapabilities": {
+    "nativeTitles": true,
+    "nativeTheoryBlocks": false,
+    "nativeKaraokeCaptions": true,
+    "nativeKeyframes": true,
+    "paperBackgroundLayer": false
+  },
+  "customCompositionSupport": {
+    "supportsCustomSvg": true,
+    "supportsCustomReactComponents": true,
+    "creativeFallbackPolicy": "defer-to-visual-qa"
+  },
+  "themeTokenReferences": {
+    "bg": "#F4F1EA",
+    "surface": "#EAE5DA",
+    "primary": "#2D5A4C",
+    "accent": "#C86D51",
+    "secondary": "#6B8E78",
+    "text": "#1B2D26",
+    "muted": "#596B63",
+    "description": "Ngà ấm mềm mại, xanh rêu rừng sâu, xanh lá xô thơm và điểm nhấn đất nung terracotta."
+  },
+  "fontRequirements": {
+    "editorialTitleFont": "Be Vietnam Pro",
+    "bodyFont": "Be Vietnam Pro",
+    "vietnameseDiacriticsRequired": true
+  },
+  "layoutCapabilities": {
+    "aspectRatio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "subtitleSafeBandY": [
+      1520,
+      1780
+    ]
+  },
+  "transitionCapabilities": [
+    "organic-morph-glide",
+    "soft-veil-crossfade"
+  ],
+  "assetRequirements": {
+    "supportsCustomSvg": true,
+    "supportsCustomReactComponents": true,
+    "requiresOpeningImage": false,
+    "assetRegistryScript": null
+  },
+  "qaCapabilities": {
+    "staticPreflight": true,
+    "adaptiveFrameSampling": true,
+    "domLayoutAudit": true,
+    "paperRgbAudit": false,
+    "transitionBoundaryAudit": true,
+    "actualMotionAudit": true,
+    "qaEvidenceCache": true,
+    "crossStageHandoff": true,
+    "defaultProfile": "standard"
+  },
+  "cacheCapabilities": {
+    "sceneAssetCache": true,
+    "qaEvidenceCache": true,
+    "defaultMode": "off"
+  },
+  "fallbackBehavior": "creative-path-remotion-clip",
+  "exportAdapter": {
+    "module": "scripts/template-adapters/organic-flow-explainer-pilot-adapter.mjs",
+    "renderEntry": "scripts/capcut-render.mjs",
+    "draftEntry": "scripts/capcut-draft.py"
+  },
+  "renderTargetKind": "react-dom",
+  "unsupportedRequestedCapabilities": []
+}

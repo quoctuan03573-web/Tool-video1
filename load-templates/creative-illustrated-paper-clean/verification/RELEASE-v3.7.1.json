@@ -1,0 +1,63 @@
+{
+  "version": "3.7.1",
+  "unitTestsPassed": 166,
+  "testFiles": 37,
+  "typeScriptPassed": true,
+  "installedPayloadIdenticalFiles": 44,
+  "repeatSync": "already synced",
+  "rootCause": "Two opening mask entrances plus eight body rise entrances met the former whole-video two-family minimum.",
+  "originalVideo": "2026-10-15-mo-hinh-utaut-2003-venkatesh",
+  "originalBodyFamilyCounts": {
+    "slide": 8
+  },
+  "originalRuntimeBlocked": true,
+  "positiveFrames": 10,
+  "backwardSeekDeterministic": true,
+  "existingVideoSourceAndMp4AndVoiceUnchanged": true,
+  "unrelatedPrivateRuntimeUnchanged": [
+    "artwork-policy.d.mts",
+    "artwork-policy.mjs",
+    "artwork-prompt.mjs",
+    "captionFidelity.ts",
+    "HandwrittenTitle.tsx",
+    "hook-choice-cases.json",
+    "hook-choice.mjs",
+    "IdeaMotion.tsx",
+    "index.ts",
+    "modelLabels.ts",
+    "motion.ts",
+    "OpeningHero.tsx",
+    "openingLayout.ts",
+    "Paper.tsx",
+    "Research.tsx",
+    "sketch-art-guide.md",
+    "SketchContract.tsx",
+    "SketchReveal.tsx",
+    "sweep.ts",
+    "tokens.ts",
+    "TransitionAudio.tsx",
+    "transitionMotion.ts",
+    "Transitions.tsx",
+    "tts.mjs",
+    "TutorialMedia.tsx",
+    "video-workspace.mjs",
+    "voice-direction.mjs",
+    "voice-profile.json"
+  ],
+  "captionAlignerRestored": "Installed aligner before this update had regressed to an older formatted implementation without the 3.7.0 numeric-symbol checks. Upgrade restored the unchanged packaged 3.7.0 aligner; no script or captions were regenerated.",
+  "preflightAndRuntimeUseSamePolicy": true,
+  "guardScopes": [
+    "whole-video",
+    "body-only"
+  ],
+  "requiredAnimatedFamilies": {
+    "threeToFive": 2,
+    "sixOrMore": 3
+  },
+  "maxFamilyFractionAtFiveOrMore": 0.6,
+  "maxConsecutiveOneFamily": 3,
+  "instantCannotDilute": true,
+  "noAutomaticModeSubstitution": true,
+  "antigravityExecutionTested": false,
+  "qaFolder": "videos/2026-10-15-mo-hinh-utaut-2003-venkatesh/.work/qa/secondary-audit"
+}

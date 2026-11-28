@@ -1,0 +1,12 @@
+{
+  "asset": "writing-hand-reference.png",
+  "source": "User attachment, 2026-10-13",
+  "width": 103,
+  "height": 83,
+  "penTip": {
+    "x": 0,
+    "y": 3
+  },
+  "sha256": "c9f4cb8482595a345db77f5444038d3832bd0d657a0660f391ca66f327dcd1cd",
+  "processing": "Original PNG copied byte-for-byte. At render time, an SVG alpha key hides near-white backing; RGB of the image is not redrawn."
+}

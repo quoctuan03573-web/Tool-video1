@@ -1,0 +1,68 @@
+{
+  "version": "1.1.1",
+  "slug": "2026-11-24-giai-ma-cau-truc-du-lieu-stable",
+  "templateId": "creative/synthetic",
+  "requestedMode": null,
+  "resolvedMode": "continuous-canvas",
+  "resolutionSource": "user-template-production-preference",
+  "cachePolicy": {
+    "policy": "auto",
+    "qaEvidenceCache": true,
+    "sceneAssetCache": false
+  },
+  "knowledgeLoaded": {
+    "relevantIssues": 32,
+    "contextBytes": 31212,
+    "historicalReportsLoaded": false
+  },
+  "cacheHit": false,
+  "inputDigest": "433b281c22054ac9187c5d552fefb2e5907c54555ae9309fd27a290a5780ecde",
+  "status": "PASS",
+  "readyBlocked": false,
+  "gates": [
+    {
+      "id": "orchestration-mode-resolution",
+      "stage": "Stage1-Preflight",
+      "status": "PASS",
+      "resolvedMode": "continuous-canvas",
+      "resolutionSource": "user-template-production-preference"
+    },
+    {
+      "id": "evidence-preflight",
+      "stage": "Stage1-Preflight",
+      "status": "NOT_APPLICABLE"
+    },
+    {
+      "id": "template-identity-guard",
+      "stage": "Stage2-SourcePreflight",
+      "status": "PASS",
+      "visualIdentity": "creative-illustrated-editorial",
+      "findings": []
+    },
+    {
+      "id": "continuous-canvas-bypass-guard",
+      "stage": "Stage2-SourcePreflight",
+      "status": "PASS",
+      "phaseBranches": 0,
+      "hasContentTransition": true,
+      "findings": []
+    },
+    {
+      "id": "title-qa",
+      "stage": "Stage3-VisualQA",
+      "status": "PASS",
+      "checkedTitles": 13,
+      "findings": []
+    },
+    {
+      "id": "stable-layout-qa",
+      "stage": "Stage3-VisualQA",
+      "status": "PASS",
+      "checkedWindows": 0,
+      "sourceChecked": true,
+      "findings": []
+    }
+  ],
+  "blockingErrorCount": 0,
+  "elapsedMs": 26.33
+}

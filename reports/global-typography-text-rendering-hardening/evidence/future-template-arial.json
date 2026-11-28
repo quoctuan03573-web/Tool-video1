@@ -1,0 +1,16 @@
+{
+  "manifestFont": "Arial",
+  "generatedFactory": true,
+  "pass": {
+    "status": "PASS",
+    "checkedTextObjects": 3,
+    "checkedCaptions": 0,
+    "checkedKaraokeWindows": 0,
+    "fontStatus": "OBSERVED",
+    "faces": [
+      "ArialMT"
+    ],
+    "findings": []
+  },
+  "missingEvidenceBlocked": true
+}

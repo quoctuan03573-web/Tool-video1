@@ -1,0 +1,12 @@
+{
+  "2026-11-24-giai-ma-cau-truc-du-lieu-true": {
+    "correlation": 0.998604,
+    "rms_diff": 0.00518,
+    "extra_energy_seconds": []
+  },
+  "2026-11-24-chart-production-true": {
+    "correlation": 0.998998,
+    "rms_diff": 0.00731,
+    "extra_energy_seconds": []
+  }
+}

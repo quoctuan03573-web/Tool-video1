@@ -1,0 +1,60 @@
+{
+  "version": "3.9.0",
+  "testsPassed": 291,
+  "testFiles": 46,
+  "typeScriptPassed": true,
+  "riskFrameAudit": {
+    "scenes": 6,
+    "frames": 137,
+    "failed": 0,
+    "runtimeIntegritySha256": "343870f0e8f11afbf472840c90147cd2b7a24faea646b82e49c41f9ab8e409e0"
+  },
+  "browserCases": [
+    {
+      "name": "natural wrapped text",
+      "passed": true,
+      "rejected": false
+    },
+    {
+      "name": "own clipped last line",
+      "passed": true,
+      "rejected": true
+    },
+    {
+      "name": "clipped secondary table",
+      "passed": true,
+      "rejected": true
+    },
+    {
+      "name": "residual completed mask",
+      "passed": true,
+      "rejected": true
+    },
+    {
+      "name": "opaque overlay",
+      "passed": true,
+      "rejected": true
+    },
+    {
+      "name": "pending entrance skipped",
+      "passed": true,
+      "rejected": false
+    },
+    {
+      "name": "visual misuse",
+      "passed": true,
+      "rejected": true
+    }
+  ],
+  "identicalInstalledPayloadFiles": 62,
+  "semanticTones": 7,
+  "minimumInkContrast": ">7:1",
+  "originalMp4Overwritten": false,
+  "ttsRegenerated": false,
+  "fullMovieRerendered": false,
+  "referencesStudied": [
+    "news/health-briefing-light/tokens.ts",
+    "news/business-ledger-light/tokens.ts",
+    "news/travel-postcard-light/TravelScene.tsx"
+  ]
+}

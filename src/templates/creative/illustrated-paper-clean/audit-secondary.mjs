@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+import {auditSecondaryDiversity} from './secondary-diversity.mjs';
+const [file]=process.argv.slice(2);
+if(!file)throw Error('Usage: node src/templates/creative/illustrated-paper-clean/audit-secondary.mjs videos/<slug>/spec.json');
+const spec=JSON.parse(fs.readFileSync(file,'utf8'));
+if(!Array.isArray(spec.scenes)||!spec.scenes.length)throw Error('spec.scenes must be a nonempty array.');
+for(const s of spec.scenes)if(!s.id||!Number.isInteger(s.startFrame)||!Array.isArray(s.secondaryPlan))throw Error('Every scene requires id, startFrame and secondaryPlan before this audit.');
+const report=auditSecondaryDiversity(spec.scenes);
+console.log(JSON.stringify({...report,scopeNote:'Plan preflight only; runtime still checks actual JSX IDs, modes, roles and timing. No source or video was changed.'},null,2));
+if(!report.ok)process.exitCode=1;

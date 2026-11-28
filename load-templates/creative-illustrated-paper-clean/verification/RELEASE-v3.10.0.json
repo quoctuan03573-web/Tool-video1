@@ -1,0 +1,50 @@
+{
+  "version": "3.10.0",
+  "tests": {
+    "passed": 297,
+    "files": 47,
+    "typeScript": "passed"
+  },
+  "browser": {
+    "cases": 11,
+    "failed": 0
+  },
+  "render": {
+    "frames": 71,
+    "failed": 0,
+    "sceneCount": 7,
+    "motionRecipes": [
+      "edge",
+      "slide",
+      "outline",
+      "stagger"
+    ],
+    "isolatedQASource": true,
+    "productionVideoOrSourceOverwritten": false
+  },
+  "regressionGuards": [
+    {
+      "name": "overlapping-chart",
+      "blocked": true
+    },
+    {
+      "name": "unwrapped-closing-cards",
+      "blocked": true
+    }
+  ],
+  "synchronizedPayloadFiles": 66,
+  "originalHashedFilesUnchanged": 12,
+  "noVoiceOrCaptionsRegenerated": true,
+  "noOtherTemplateRuntimeModified": true,
+  "manualReview": [
+    "original MP4 chart frame at68.2s",
+    "corrected chart atframe2075",
+    "supporting entrance frame3564/3578/3593",
+    "closing groups frame4550/5568"
+  ],
+  "limitations": [
+    "No new complete production MP4",
+    "No speech/listening verification in this template-layout release",
+    "Custom artwork and unregistered geometry still need visual review"
+  ]
+}

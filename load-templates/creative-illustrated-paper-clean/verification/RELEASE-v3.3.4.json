@@ -1,0 +1,16 @@
+{
+  "version": "3.3.4",
+  "installedPayloadFilesMatch": 27,
+  "agentEntryPointsChecked": [
+    "AGENTS.md",
+    "docs/SKILL-GEN-VIDEO.md",
+    ".claude/commands/gen-video.md",
+    ".cursor/rules/gen-video.mdc",
+    ".kiro/skills/video-gen/SKILL.md"
+  ],
+  "decisionTestsPassed": 12,
+  "fullSuitePassed": 118,
+  "typeScript": "passed",
+  "directAntigravityRun": false,
+  "limitations": "Agent semantic assessment of the script and actual reading behavior were not tested by an independent model. The helper checks decision rules, not comprehension."
+}

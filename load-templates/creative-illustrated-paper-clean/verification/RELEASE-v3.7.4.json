@@ -1,0 +1,14 @@
+{
+ "version":"3.7.4",
+ "unitTestsPassed":175,
+ "testFiles":40,
+ "typeScriptPassed":true,
+ "repeatSync":"already synced",
+ "positiveBrowserFrames":4,
+ "negativeBrowserCases":["480px SVG/foreignObject clips full table","HTML overflow hidden clips full table","later opaque block covers rows"],
+ "negativeCasesBlockedBeforeLateSecondary":true,
+ "backwardSeekDeterministic":true,
+ "existingVideoMP4Unchanged":true,
+ "antigravityExecutionTested":false,
+ "limits":"Custom masks, arbitrary stacking and bitmap pixels still require source and pixel QA."
+}

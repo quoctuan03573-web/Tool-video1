@@ -1,0 +1,37 @@
+{
+  "category": "synthetic",
+  "note": "Synthetic uses procedural multi-part vector Concrete Objects, Lucide icons, and per-video illustrations under videos/<slug>/public/illustrations/.",
+  "objects": [
+    "phone",
+    "laptop",
+    "document",
+    "book",
+    "pen",
+    "milk-tea",
+    "shopping-cart",
+    "store",
+    "customer",
+    "student",
+    "product-box",
+    "building",
+    "map",
+    "money-bag",
+    "clock",
+    "magnifier",
+    "scanner",
+    "scale-balance",
+    "brain",
+    "lightbulb",
+    "target",
+    "shield",
+    "magnet",
+    "gear-system",
+    "battery-meter",
+    "lock-key",
+    "seedling-growth",
+    "trash-bin",
+    "trophy",
+    "funnel"
+  ]
+}
+

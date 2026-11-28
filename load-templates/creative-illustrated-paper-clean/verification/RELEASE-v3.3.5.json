@@ -1,0 +1,15 @@
+{
+  "version": "3.3.5",
+  "tests": {
+    "files": 29,
+    "passed": 126
+  },
+  "typeScript": "passed",
+  "runtimeRenderCases": 9,
+  "packageInstallUpgradeIntegration": "passed",
+  "repeatSync": "already-synced-no-changes",
+  "identicalInstalledPayloadFiles": 27,
+  "existingVideoFilesUnchanged": 27,
+  "antigravityExecutionTested": false,
+  "semanticLimit": "Guards verify declared plans and actual SketchReveal components. Agents must still inspect artwork and justify script-specific choices; arbitrary custom JSX is not semantically classified."
+}

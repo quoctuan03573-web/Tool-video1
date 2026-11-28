@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "packageId": "creative-illustrated-paper-clean",
+  "version": "3.11.0",
+  "templateId": "creative/illustrated-paper-clean",
+  "registryEntry": {
+    "id": "creative/illustrated-paper-clean",
+    "behavior": "creative",
+    "name": "Illustrated Paper Clean (Simulation)",
+    "category": "creative",
+    "description": "Nền giấy sáng, tay viết tiêu đề, chuyển trang theo ngữ cảnh và đồ họa nghiên cứu linh hoạt cho SPSS/SmartPLS.",
+    "aspectRatio": "9:16",
+    "assetManifestPath": null,
+    "defaultBgMusic": null,
+    "specDocPath": "docs/templates/creative/illustrated-paper-clean.md"
+  },
+  "files": [
+    {
+      "from": "src/templates/creative/illustrated-paper-clean",
+      "to": "src/templates/creative/illustrated-paper-clean"
+    },
+    {
+      "from": "docs/templates/creative/illustrated-paper-clean.md",
+      "to": "docs/templates/creative/illustrated-paper-clean.md"
+    },
+    {
+      "from": "public/assets/illustrated-paper-clean",
+      "to": "public/assets/illustrated-paper-clean"
+    }
+  ],
+  "assets": {
+    "manifests": []
+  },
+  "dependencies": {
+    "npm": {
+      "react": "^18.0.0",
+      "remotion": "4.0.451",
+      "@google/genai": "2.5.0",
+      "@remotion/bundler": "4.0.451",
+      "@remotion/renderer": "4.0.451"
+    }
+  },
+  "env": [],
+  "registryEntryText": "{\n    id: \"creative/illustrated-paper-clean\",\n    behavior: \"creative\",\n    name: \"Illustrated Paper Clean (Simulation)\",\n    category: \"creative\",\n    description: \"Nền giấy sáng, tay viết tiêu đề, chuyển trang theo ngữ cảnh và đồ họa nghiên cứu linh hoạt cho SPSS/SmartPLS.\",\n    aspectRatio: \"9:16\",\n    assetManifestPath: null,\n    defaultBgMusic: null,\n    specDocPath: \"docs/templates/creative/illustrated-paper-clean.md\",\n  }"
+}

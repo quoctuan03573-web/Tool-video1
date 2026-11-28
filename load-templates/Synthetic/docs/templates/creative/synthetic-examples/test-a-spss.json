@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 2,
+  "template": "creative/synthetic",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "publication": {
+    "audience": "demo",
+    "syntheticContext": {
+      "channel": "description",
+      "text": "Test A: Giải thích quy trình làm sạch dữ liệu khảo sát, phát hiện ngoại lai, kiểm định Cronbach's Alpha, EFA và mô hình nghiên cứu SPSS."
+    }
+  },
+  "facts": [
+    {"id": "raw_surveys", "label": "Tổng phiếu khảo sát thu về", "value": 250, "unit": " phiếu", "decimals": 0, "kind": "synthetic", "synthetic": true, "source": "Mô phỏng bộ dữ liệu khảo sát ban đầu"},
+    {"id": "missing_rows", "label": "Phiếu bị bỏ trống dữ liệu thiếu", "value": 18, "unit": " phiếu", "decimals": 0, "kind": "synthetic", "synthetic": true, "source": "Mô phỏng phát hiện dữ liệu thiếu"},
+    {"id": "outlier_val", "label": "Giá trị ngoại lai bất thường", "value": 99, "unit": " điểm", "decimals": 0, "kind": "synthetic", "synthetic": true, "source": "Mô phỏng mã lỗi nhập liệu ngoại lai"},
+    {"id": "clean_surveys", "label": "Dữ liệu sạch đưa vào SPSS", "value": 225, "unit": " phiếu", "decimals": 0, "kind": "synthetic", "synthetic": true, "source": "Mô phỏng mẫu hợp lệ sau làm sạch"},
+    {"id": "alpha", "label": "Hệ số tin cậy Cronbach's Alpha", "value": 0.84, "unit": "", "decimals": 2, "kind": "synthetic", "synthetic": true, "source": "Mô phỏng kiểm định độ tin cậy thang đo"},
+    {"id": "threshold", "label": "Ngưỡng chuẩn Cronbach's Alpha", "value": 0.7, "unit": "", "decimals": 2, "kind": "synthetic", "synthetic": true, "source": "Ngưỡng chuẩn Nunnally (0.70)"},
+    {"id": "kmo_efa", "label": "Hệ số KMO phân tích nhân tố EFA", "value": 0.81, "unit": "", "decimals": 2, "kind": "synthetic", "synthetic": true, "source": "Mô phỏng kết quả gom nhóm EFA"}
+  ],
+  "scenes": [
+    {
+      "id": "spss-scan-clean",
+      "start": 0,
+      "duration": 5.4,
+      "title": "QUÉT DỮ LIỆU KHẢO SÁT & LỌC NGOẠI LAI",
+      "titleStyle": "handwritten",
+      "evidence": "synthetic",
+      "narration": {
+        "text": "Trước khi đưa 250 phiếu khảo sát vào SPSS, máy quét dữ liệu phải rà soát 18 phiếu thiếu và loại bỏ ngay giá trị ngoại lai bất thường.",
+        "kind": "authored-demo"
+      },
+      "director": {
+        "coreMeaning": "Tệp khảo sát thô phải được máy quét dữ liệu kiểm tra phiếu thiếu và giá trị ngoại lai trước khi nạp vào SPSS.",
+        "visualIntent": "Dùng vật thể Tập tài liệu khảo sát, Máy quét dữ liệu, Kính lúp phát hiện ngoại lai và Phễu lọc thành bộ dữ liệu sạch.",
+        "rationale": "Minh họa khái niệm làm sạch dữ liệu bằng tương tác giữa các vật thể cụ thể thay vì đoạn văn lý thuyết.",
+        "storyboard": {
+          "meaning": "Kiểm tra dữ liệu thiếu và ngoại lai trước khi chạy SPSS",
+          "visualGoal": "Thấy rõ quy trình từ phiếu thô -> máy quét phát hiện lỗi -> dữ liệu sạch",
+          "visualConcept": "Máy quét dữ liệu và kính lúp rà soát tập phiếu khảo sát",
+          "mainObjects": ["document", "scanner", "magnifier", "funnel"],
+          "objectRelationships": ["Tài liệu đi qua máy quét", "Kính lúp bắt lỗi ngoại lai", "Phễu lọc ra 225 phiếu sạch"]
+        },
+        "beats": [
+          {"at": 0.1, "action": "reveal", "reveal": ["rig-spss-scan"], "why": "Hiện tập phiếu khảo sát 250 phiếu và máy quét dữ liệu."},
+          {"at": 1.6, "action": "scan", "reveal": ["obj-scanner", "obj-outlier"], "why": "Máy quét phát hiện 18 phiếu thiếu và kính lúp bắt giá trị ngoại lai 99."},
+          {"at": 3.4, "action": "interact", "reveal": ["obj-clean-funnel"], "why": "Chuyển dòng dữ liệu đã lọc sang phễu 225 phiếu sạch."}
+        ]
+      },
+      "visuals": [
+        {
+          "id": "rig-spss-scan",
+          "type": "interaction",
+          "title": "MÔ PHỎNG MÁY QUÉT & LÀM SẠCH DỮ LIỆU",
+          "at": 0,
+          "duration": 0.35,
+          "items": [
+            {"id": "obj-raw-doc", "label": "Tập phiếu khảo sát thô", "objectKind": "document", "value": 250, "decimals": 0, "unit": " phiếu", "factRef": "raw_surveys", "numberMotion": "count", "at": 0.1, "duration": 0.35},
+            {"id": "obj-scanner", "label": "Máy quét dữ liệu thiếu", "objectKind": "scanner", "value": 18, "decimals": 0, "unit": " lỗi", "factRef": "missing_rows", "numberMotion": "roll", "color": "#BC623D", "at": 0.5, "duration": 0.35},
+            {"id": "obj-outlier", "label": "Kính lúp bắt Outliers", "objectKind": "magnifier", "value": 99, "decimals": 0, "unit": " điểm", "factRef": "outlier_val", "numberMotion": "pulse", "color": "#BC623D", "at": 0.9, "duration": 0.35},
+            {"id": "obj-clean-funnel", "label": "Phễu dữ liệu sạch SPSS", "objectKind": "funnel", "value": 225, "decimals": 0, "unit": " phiếu", "factRef": "clean_surveys", "numberMotion": "emerge", "color": "#17665D", "at": 1.3, "duration": 0.35}
+          ],
+          "interactions": [
+            {"at": 1.6, "duration": 0.8, "kind": "scan-detect", "from": "obj-scanner", "targets": ["obj-scanner", "obj-outlier"], "label": "18 lỗi!", "status": "error"},
+            {"at": 2.6, "duration": 0.7, "kind": "connect-flow", "from": "obj-raw-doc", "to": "obj-scanner", "status": "warn"},
+            {"at": 3.4, "duration": 0.8, "kind": "move-into", "from": "obj-scanner", "to": "obj-clean-funnel", "label": "Đã lọc!", "status": "ok"}
+          ],
+          "summary": {
+            "at": 4.2,
+            "duration": 0.35,
+            "label": "Hoàn tất lọc rác: Giữ lại 225 phiếu hợp lệ!",
+            "value": 225,
+            "decimals": 0,
+            "unit": " phiếu",
+            "factRef": "clean_surveys",
+            "color": "#17665D"
+          }
+        }
+      ]
+    },
+    {
+      "id": "spss-table-filter",
+      "start": 5.4,
+      "duration": 5.2,
+      "title": "BẢNG DỮ LIỆU LOẠI BỎ DÒNG LỖI & NGOẠI LAI",
+      "transition": {"kind": "object-to-chart", "duration": 0.62, "reason": "Chuyển từ máy quét vật thể sang bảng dữ liệu thực tế"},
+      "evidence": "synthetic",
+      "narration": {
+        "text": "Trên bảng số liệu, dòng phiếu thiếu và dòng ngoại lai 99 điểm lập tức bị quét đỏ và loại bỏ, chỉ giữ lại mẫu sạch đạt chuẩn.",
+        "kind": "authored-demo"
+      },
+      "director": {
+        "coreMeaning": "Bảng dữ liệu hiển thị trực quan cách phát hiện và lọc bỏ dòng lỗi ra khỏi tập mẫu.",
+        "visualIntent": "Bảng 3 dòng được quét bằng kính lúp, sau đó dòng ngoại lai bị loại bỏ bằng tableSteps và xuất hiện thanh kết luận.",
+        "rationale": "Kế thừa tốc độ xuất hiện bảng nhanh và hiệu ứng lọc dòng trực tiếp của template-chart.",
+        "beats": [
+          {"at": 0.1, "action": "reveal", "reveal": ["tbl-spss-clean"], "why": "Hiện nhanh bảng dữ liệu khảo sát."},
+          {"at": 1.4, "action": "scan", "reveal": ["tbl-spss-clean"], "why": "Quét phát hiện dòng ngoại lai 99 điểm."},
+          {"at": 2.8, "action": "transform", "reveal": ["tbl-spss-clean"], "why": "Trượt loại bỏ dòng lỗi khỏi bảng."},
+          {"at": 3.8, "action": "resolve", "reveal": ["tbl-spss-clean"], "why": "Hiện thanh tổng kết 225 phiếu sạch."}
+        ]
+      },
+      "visuals": [
+        {
+          "id": "tbl-spss-clean",
+          "type": "table",
+          "title": "SÀNG LỌC BẢNG DỮ LIỆU TRƯỚC KHI CHẠY SPSS",
+          "at": 0,
+          "duration": 0.25,
+          "items": [],
+          "columns": [
+            {"id": "c-val", "label": "Giá trị", "at": 0.05, "duration": 0.22},
+            {"id": "c-status", "label": "Kiểm tra", "at": 0.12, "duration": 0.22}
+          ],
+          "rows": [
+            {
+              "id": "r-outlier",
+              "label": "Phiếu #042 (Outlier)",
+              "at": 0.2,
+              "duration": 0.25,
+              "cells": [
+                {"column": "c-val", "value": 99, "decimals": 0, "factRef": "outlier_val", "numberMotion": "roll", "at": 0.25, "duration": 0.25},
+                {"column": "c-status", "text": "Ngoại lai!", "at": 0.3, "duration": 0.25}
+              ]
+            },
+            {
+              "id": "r-missing",
+              "label": "Nhóm bỏ trống ô",
+              "at": 0.45,
+              "duration": 0.25,
+              "cells": [
+                {"column": "c-val", "value": 18, "decimals": 0, "factRef": "missing_rows", "numberMotion": "count", "at": 0.5, "duration": 0.25},
+                {"column": "c-status", "text": "Thiếu dữ liệu", "at": 0.55, "duration": 0.25}
+              ]
+            },
+            {
+              "id": "r-valid",
+              "label": "Mẫu sạch hợp lệ",
+              "at": 0.7,
+              "duration": 0.25,
+              "cells": [
+                {"column": "c-val", "value": 225, "decimals": 0, "factRef": "clean_surveys", "numberMotion": "emerge", "at": 0.75, "duration": 0.25},
+                {"column": "c-status", "text": "Đạt chuẩn SPSS", "at": 0.8, "duration": 0.25}
+              ]
+            }
+          ],
+          "scan": [
+            {"at": 1.3, "duration": 1.1, "row": "r-outlier", "label": "Phát hiện ngoại lai 99 điểm!", "status": "error"}
+          ],
+          "tableSteps": [
+            {"at": 2.7, "duration": 0.45, "rows": ["r-valid"]}
+          ],
+          "summary": {
+            "at": 3.6,
+            "duration": 0.35,
+            "label": "Mẫu sạch sẵn sàng kiểm định:",
+            "value": 225,
+            "decimals": 0,
+            "unit": " phiếu",
+            "factRef": "clean_surveys",
+            "color": "#17665D"
+          }
+        }
+      ]
+    },
+    {
+      "id": "spss-alpha-efa-model",
+      "start": 10.6,
+      "duration": 5.6,
+      "title": "CRONBACH'S ALPHA, EFA & MÔ HÌNH NGHIÊN CỨU",
+      "transition": {"kind": "page-turn", "duration": 0.65, "direction": "left", "reason": "Lật trang sang bước kiểm định thang đo và mô hình cấu trúc"},
+      "evidence": "synthetic",
+      "narration": {
+        "text": "Khi dữ liệu đã sạch, Cronbach's Alpha đạt 0.84, nhân tố EFA hội tụ ở mức 0.81 và kết nối mượt mà vào mô hình nghiên cứu.",
+        "kind": "authored-demo"
+      },
+      "director": {
+        "coreMeaning": "Dữ liệu sạch giúp vượt qua kiểm định độ tin cậy Cronbach's Alpha (0.84) và gom nhóm nhân tố EFA (0.81) vào mô hình nghiên cứu.",
+        "visualIntent": "Kết hợp Lá chắn độ tin cậy (0.84), Bánh răng phân tích nhân tố EFA (0.81) và Máy tính chạy mô hình nghiên cứu.",
+        "rationale": "Sử dụng tương tác luồng kết nối giữa các biểu tượng cụ thể kèm chỉ số thực tế.",
+        "beats": [
+          {"at": 0.1, "action": "reveal", "reveal": ["rig-alpha-efa"], "why": "Hiện lá chắn Cronbach's Alpha, bánh răng EFA và laptop mô hình."},
+          {"at": 1.8, "action": "interact", "reveal": ["item-alpha", "item-efa"], "why": "Kết nối độ tin cậy 0.84 sang phân tích nhân tố EFA 0.81."},
+          {"at": 3.4, "action": "resolve", "reveal": ["item-model"], "why": "Dẫn vào mô hình nghiên cứu hoàn chỉnh trên SPSS."}
+        ]
+      },
+      "visuals": [
+        {
+          "id": "rig-alpha-efa",
+          "type": "scene-story",
+          "title": "TỪ KIỂM ĐỊNH THANG ĐO ĐẾN MÔ HÌNH NGHIÊN CỨU",
+          "at": 0,
+          "duration": 0.35,
+          "items": [
+            {"id": "item-alpha", "label": "Cronbach's Alpha (Độ tin cậy)", "objectKind": "shield", "value": 0.84, "decimals": 2, "factRef": "alpha", "numberMotion": "roll", "color": "#17665D", "at": 0.15, "duration": 0.35},
+            {"id": "item-efa", "label": "Hội tụ nhân tố EFA (KMO)", "objectKind": "gear-system", "value": 0.81, "decimals": 2, "factRef": "kmo_efa", "numberMotion": "emerge", "color": "#4365B0", "at": 0.65, "duration": 0.35},
+            {"id": "item-model", "label": "Mô hình nghiên cứu SPSS", "objectKind": "laptop", "value": 225, "decimals": 0, "unit": " mẫu", "factRef": "clean_surveys", "numberMotion": "pulse", "color": "#BC623D", "at": 1.15, "duration": 0.35}
+          ],
+          "interactions": [
+            {"at": 1.7, "duration": 0.7, "kind": "connect-flow", "from": "item-alpha", "to": "item-efa", "status": "ok"},
+            {"at": 2.9, "duration": 0.7, "kind": "connect-flow", "from": "item-efa", "to": "item-model", "status": "ok"},
+            {"at": 4.0, "duration": 0.8, "kind": "pulse-highlight", "from": "item-model", "targets": ["item-alpha", "item-efa", "item-model"], "label": "Đạt chuẩn!", "status": "ok"}
+          ],
+          "summary": {
+            "at": 4.3,
+            "duration": 0.35,
+            "label": "Alpha = 0.84 ≥ 0.70 · Mô hình sẵn sàng hồi quy!",
+            "value": 0.84,
+            "decimals": 2,
+            "factRef": "alpha",
+            "color": "#17665D"
+          }
+        }
+      ]
+    }
+  ]
+}
+

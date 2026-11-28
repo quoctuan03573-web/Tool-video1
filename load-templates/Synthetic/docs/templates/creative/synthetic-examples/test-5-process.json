@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 2,
+  "template": "creative/synthetic",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "facts": [
+    {"id": "r1_score", "label": "Hiệu suất bước lọc nhiễu", "value": 95, "unit": "%", "decimals": 0, "kind": "synthetic", "synthetic": true, "source": "Test 5 Process synthetic metric"},
+    {"id": "r2_score", "label": "Hiệu suất việc thừa", "value": 15, "unit": "%", "decimals": 0, "kind": "synthetic", "synthetic": true, "source": "Test 5 Process synthetic metric"},
+    {"id": "pass_rate", "label": "Hiệu suất quy trình sau lọc", "value": 92, "unit": "%", "decimals": 0, "kind": "synthetic", "synthetic": true, "source": "Test 5 Process synthetic metric"}
+  ],
+  "publication": {
+    "audience": "demo",
+    "syntheticContext": {"channel": "narration", "text": "Số liệu mô phỏng minh họa quy trình 3 bước lọc đầu vào, sắp xếp ưu tiên và hoàn thành mục tiêu."}
+  },
+  "scenes": [
+    {
+      "id": "proc-triage-split",
+      "start": 0,
+      "duration": 5.0,
+      "title": "QUY TRÌNH 3 BƯỚC: LỌC – SẮP XẾP – CHỐT",
+      "titleStyle": "handwritten",
+      "evidence": "synthetic",
+      "narration": {
+        "kind": "authored-demo",
+        "text": "Số liệu mô phỏng minh họa quy trình: nhặt đầu việc cần làm, đưa vào phễu sàng lọc để loại việc thừa rồi nuôi mầm tăng trưởng."
+      },
+      "director": {
+        "coreMeaning": "Các bước thao tác vật lý tuần tự của một quy trình làm việc",
+        "visualIntent": "Card-free InteractiveRig combining pick-up, move-into, filter and grow-scale",
+        "rationale": "Mỗi bước là một động tác rõ ràng.",
+        "beats": [
+          {"at": 0.2, "action": "interact", "reveal": ["step-doc", "step-filter"], "why": "Nhặt tài liệu vào phễu lọc"},
+          {"at": 2.0, "action": "filter", "reveal": ["step-grow"], "why": "Lọc giữ nhánh tăng trưởng"},
+          {"at": 3.4, "action": "resolve", "reveal": ["step-win"], "why": "Chạm cúp đạt hiệu suất 92%"}
+        ]
+      },
+      "visuals": [
+        {
+          "id": "proc-rig",
+          "type": "scene-story",
+          "presentation": "free",
+          "at": 0,
+          "items": [
+            {"id": "step-doc", "objectKind": "document", "label": "Thu thập đầu việc", "color": "#4365B0", "at": 0.2, "duration": 0.4},
+            {"id": "step-filter", "semanticId": "proc-funnel", "objectKind": "funnel", "label": "Phễu sàng lọc", "color": "#BC623D", "at": 0.6, "duration": 0.4},
+            {"id": "step-grow", "objectKind": "seedling-growth", "label": "Nuôi nhánh lõi", "color": "#17665D", "at": 1.35, "duration": 0.45},
+            {"id": "step-win", "objectKind": "trophy", "label": "Đạt hiệu suất", "value": 92, "unit": "%", "factRef": "pass_rate", "color": "#B86B14", "at": 2.5, "duration": 0.45}
+          ],
+          "interactions": [
+            {"kind": "pick-up", "from": "step-doc", "at": 0.9, "duration": 0.45},
+            {"kind": "move-into", "from": "step-doc", "to": "step-filter", "at": 1.4, "duration": 0.85, "label": "Đã lọc!"},
+            {"kind": "filter", "from": "step-filter", "keep": ["step-filter", "step-grow", "step-win"], "at": 2.4, "duration": 0.55},
+            {"kind": "grow-scale", "from": "step-grow", "at": 3.05, "duration": 0.55},
+            {"kind": "connect-flow", "from": "step-grow", "to": "step-win", "at": 3.65, "duration": 0.5}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "proc-checklist-table",
+      "start": 5.0,
+      "duration": 5.0,
+      "title": "BẢNG THEO DÕI TIẾN ĐỘ TỪNG BƯỚC",
+      "evidence": "synthetic",
+      "transition": {"kind": "page-turn", "direction": "left", "duration": 0.62},
+      "narration": {
+        "kind": "authored-demo",
+        "text": "Bảng kiểm soát cho phép quét trạng thái, bỏ hạng mục rườm rà và tập trung cột kết quả chính."
+      },
+      "director": {
+        "coreMeaning": "Bảng tổng kết chuyển đổi từ thao tác sang theo dõi chỉ số",
+        "visualIntent": "Interactive table with row filtering and column focus",
+        "rationale": "Kiểm chứng tableSteps + columnSteps đồng bộ.",
+        "beats": [
+          {"at": 0.4, "action": "scan", "reveal": ["r2"], "why": "Quét hạng mục dư thừa"},
+          {"at": 2.1, "action": "classify", "reveal": ["r1", "r3"], "why": "Loại bỏ hàng thừa"},
+          {"at": 3.4, "action": "highlight", "reveal": ["proc-table-summary"], "why": "Chốt 92% hiệu suất"}
+        ]
+      },
+      "visuals": [
+        {
+          "id": "proc-table",
+          "type": "table",
+          "at": 0.2,
+          "columns": [
+            {"id": "step", "label": "Giai đoạn", "at": 0.25},
+            {"id": "score", "label": "Hiệu suất", "at": 0.35}
+          ],
+          "rows": [
+            {"id": "r1", "label": "Lọc nhiễu", "at": 0.45, "cells": [{"column": "step", "text": "Đạt", "at": 0.5}, {"column": "score", "value": 95, "factRef": "r1_score", "at": 0.55}]},
+            {"id": "r2", "label": "Việc thừa", "at": 0.65, "cells": [{"column": "step", "text": "Cắt bỏ", "at": 0.7}, {"column": "score", "value": 15, "factRef": "r2_score", "at": 0.75}]},
+            {"id": "r3", "label": "Chuẩn hóa", "at": 0.85, "cells": [{"column": "step", "text": "Đạt", "at": 0.9}, {"column": "score", "value": 92, "factRef": "pass_rate", "at": 0.95}]}
+          ],
+          "scan": [{"at": 1.25, "duration": 0.65, "row": "r2", "status": "error"}],
+          "tableSteps": [{"at": 2.05, "duration": 0.55, "rows": ["r1", "r3"]}],
+          "columnSteps": [{"at": 2.8, "duration": 0.45, "columns": ["step", "score"]}],
+          "summary": {"at": 3.45, "duration": 0.45, "label": "Hiệu suất sau lọc:", "value": 92, "unit": "%", "factRef": "pass_rate", "decimals": 0, "color": "#17665D"}
+        }
+      ]
+    }
+  ]
+}

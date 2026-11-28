@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0.0",
+  "shared": {
+    "motionBehaviors": ["filter-reflow", "compare-transform", "group-classify", "reveal-connect", "object-to-data", "focus-explain"],
+    "guards": {
+      "runtimePipeline": "scripts/production-quality-gates.mjs",
+      "runtimePolicy": "scripts/runtime-policy.mjs",
+      "templateIdentity": "scripts/template-identity-contract.mjs",
+      "geometryMotion": "scripts/geometry-motion-qa.mjs",
+      "motionQuality": "scripts/motion-quality-qa.mjs",
+      "visualDiversity": "scripts/visual-diversity-guard.mjs",
+      "subtitleQuality": "scripts/subtitle-quality-guard.mjs",
+      "knowledgeLoader": "scripts/engineering-knowledge.mjs"
+    }
+  },
+  "templates": {
+    "creative/synthetic": {
+      "preferredModeNewJobs": "continuous-canvas",
+      "supportedModes": ["continuous-canvas", "scene-based"],
+      "backdrop": "src/templates/creative/synthetic/paper.tsx (SyntheticPaperBackdrop)",
+      "continuousCanvas": "src/templates/creative/synthetic/ContinuousCanvas.tsx",
+      "renderers": ["free-composition", "interactive-rig", "morph-shape", "bars", "line", "donut", "number", "model", "grouping", "table", "illustration", "observation-cluster", "inspection-lens", "quality-path", "customVisuals"],
+      "contentTransitions": ["local-mask", "scale-handoff", "slide-reflow", "morph-geometry"],
+      "guidance": "engineering-knowledge/template-guidance/synthetic.md"
+    },
+    "creative/template-chart": {
+      "preferredModeNewJobs": "continuous-canvas",
+      "supportedModes": ["continuous-canvas", "scene-based"],
+      "backdrop": "src/templates/creative/template-chart/paper.tsx (ChartPaperBackdrop)",
+      "continuousCanvas": "src/templates/creative/template-chart/ContinuousCanvas.tsx",
+      "renderers": ["bars", "line", "donut", "number", "table", "model", "grouping", "illustration", "free-composition", "persistent-series", "data-annotation", "customVisuals"],
+      "contentTransitions": ["series-update", "chart-to-table", "table-to-chart", "rank-reorder", "focus-comparison", "axis-scale-adapt"],
+      "guidance": "engineering-knowledge/template-guidance/chart.md"
+    },
+    "creative/research-model-intro-flow": {
+      "preferredModeNewJobs": "continuous-canvas",
+      "supportedModes": ["continuous-canvas", "scene-based"],
+      "backdrop": "src/templates/creative/research-model-intro-flow/ContinuousResearchWorkspace.tsx",
+      "renderers": ["ContinuousResearchWorkspace", "AcademicKaraokeSubtitle"],
+      "guidance": "engineering-knowledge/template-guidance/research-model.md"
+    }
+  }
+}
+

@@ -1,0 +1,146 @@
+{
+  "manifestVersion": "1.0.0",
+  "contractVersion": "1.0.0",
+  "templateId": "creative/template-chart",
+  "templateVersion": "3.1.2",
+  "displayName": "Template-Chart Data Storytelling",
+  "supportedOutputModes": [
+    "capcut-draft",
+    "mp4"
+  ],
+  "availableMotionBehaviors": [
+    "filter-reflow",
+    "compare-transform",
+    "group-classify",
+    "reveal-connect",
+    "object-to-data",
+    "focus-explain"
+  ],
+  "supportedRenderTargets": [
+    "remotion-scene-clip",
+    "capcut-hybrid",
+    "capcut-native-preferred"
+  ],
+  "supportedCapCutNativeCapabilities": {
+    "nativeTitles": true,
+    "nativeTheoryBlocks": true,
+    "nativeKaraokeCaptions": true,
+    "nativeKeyframes": true,
+    "paperBackgroundLayer": true
+  },
+  "themeTokenReferences": {
+    "paper": "#F6F1E5",
+    "ink": "#1E2E35",
+    "teal": "#287F79",
+    "blue": "#586CB3",
+    "amber": "#AA842D",
+    "accent": "#BC623D"
+  },
+  "templateIdentity": {
+    "visualIdentity": "analytical-data-editorial",
+    "motionPersonality": "data-analytics",
+    "titleGrammar": "data-driven-result-heading",
+    "forbidUniformModelHeader": true,
+    "contentTransitionVocabulary": [
+      "series-update",
+      "chart-to-table",
+      "table-to-chart",
+      "rank-reorder",
+      "focus-comparison",
+      "axis-scale-adapt"
+    ],
+    "primaryVisualVocabulary": [
+      "bars",
+      "line",
+      "donut",
+      "number",
+      "table",
+      "persistent-series",
+      "free-composition",
+      "model",
+      "grouping"
+    ],
+    "secondaryVisualVocabulary": [
+      "data-annotation",
+      "statistical-card",
+      "karaoke-subtitle"
+    ]
+  },
+  "fontRequirements": {
+    "editorialTitleFont": "Times New Roman",
+    "bodyFont": "Be Vietnam Pro",
+    "vietnameseDiacriticsRequired": true
+  },
+  "assetRequirements": {
+    "supportsCustomSvg": true,
+    "supportsCustomReactComponents": true,
+    "requiresOpeningImage": true,
+    "assetRegistryScript": null
+  },
+  "qaCapabilities": {
+    "staticPreflight": true,
+    "adaptiveFrameSampling": true,
+    "domLayoutAudit": true,
+    "paperRgbAudit": false,
+    "transitionBoundaryAudit": false,
+    "actualMotionAudit": true,
+    "qaEvidenceCache": true,
+    "crossStageHandoff": true,
+    "textRendering": {
+      "capture": "png",
+      "inventory": true
+    }
+  },
+  "cacheCapabilities": {
+    "sceneAssetCache": true,
+    "qaEvidenceCache": true,
+    "defaultMode": "off",
+    "safePolicy": "auto"
+  },
+  "exportAdapter": {
+    "module": "scripts/template-adapters/template-chart-adapter.mjs",
+    "legacyPrepareEntry": "scripts/template-chart.mjs",
+    "legacyVerifyEntry": "scripts/template-chart-verify.mjs",
+    "renderEntry": "scripts/capcut-render.mjs",
+    "draftEntry": "scripts/capcut-draft.py"
+  },
+  "visualOrchestration": {
+    "mode": "scene-based",
+    "preferredModeForNewJobs": "continuous-canvas",
+    "supportedModes": [
+      "scene-based",
+      "continuous-canvas"
+    ],
+    "persistentObjects": true,
+    "inPlaceTransitions": true,
+    "preserveBackground": true,
+    "checkpointCaching": true,
+    "continuousRenderer": "src/templates/creative/template-chart/ContinuousCanvas.tsx"
+  },
+  "continuousWorkspace": {
+    "version": 1,
+    "enabled": true,
+    "core": "src/motion/continuous-quality.mjs",
+    "prepare": "scripts/continuous-workspace.mjs",
+    "defaultMode": "scene-based",
+    "nativeTitles": false,
+    "nativeKaraoke": true,
+    "customRenderers": true,
+    "compositionModule": "src/templates/creative/template-chart/Scene.tsx",
+    "captionStyle": {
+      "fontFamily": "Times New Roman",
+      "fontSize": 46,
+      "ink": "#25352E",
+      "accent": "#17665D",
+      "maxWidth": 900,
+      "top": 1530,
+      "holdGap": 0.25
+    },
+    "nativeObjectKeyframes": false,
+    "editableSvgPaths": false,
+    "hybridVisuals": true,
+    "supportedSubtitleModes": [
+      "karaoke"
+    ]
+  }
+}

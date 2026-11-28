@@ -1,0 +1,68 @@
+{
+  "manifestVersion": "1.0.0",
+  "contractVersion": "1.0.0",
+  "templateId": "creative/illustrated-paper-clean",
+  "aliases": ["clear", "clean", "creative-illustrated-paper-clean", "illustrated-paper-clean"],
+  "templateVersion": "2.1.0",
+  "displayName": "Illustrated Paper Clean (Clear)",
+  "supportedOutputModes": ["mp4", "capcut-draft"],
+  "themeTokenReferences": {
+    "paper": "#FFFDF8",
+    "ink": "#25352E",
+    "muted": "#45534A",
+    "accent": "#BC623D",
+    "highlight": "#F3D99B"
+  },
+  "templateIdentity": {
+    "visualIdentity": "minimalist-illustrated-paper",
+    "motionPersonality": "clean-ink-continuous",
+    "titleGrammar": "times-new-roman-clean-editorial",
+    "forbidUniformModelHeader": true,
+    "contentTransitionVocabulary": [
+      "ink-draw-reveal",
+      "local-highlight-sweep",
+      "sequential-clean-step",
+      "soft-focus-shift"
+    ],
+    "primaryVisualVocabulary": [
+      "paper-fitted-tag",
+      "ink-path",
+      "clean-diagram",
+      "data-bars",
+      "survey-table",
+      "custom-svg-react"
+    ],
+    "secondaryVisualVocabulary": [
+      "terracotta-accent-line",
+      "warm-highlighter-strip",
+      "paper-captions"
+    ]
+  },
+  "fontRequirements": {
+    "editorialTitleFont": "Times New Roman",
+    "bodyFont": "Segoe UI",
+    "vietnameseDiacriticsRequired": true
+  },
+  "qaCapabilities": {
+    "staticPreflight": true,
+    "adaptiveFrameSampling": true,
+    "domLayoutAudit": true,
+    "actualMotionAudit": true,
+    "qaEvidenceCache": true,
+    "textRendering": {
+      "capture": "png",
+      "inventory": true
+    }
+  },
+  "cacheCapabilities": {
+    "sceneAssetCache": true,
+    "qaEvidenceCache": true,
+    "defaultMode": "off",
+    "safePolicy": "auto"
+  },
+  "visualOrchestration": {
+    "mode": "scene-based",
+    "preferredModeForNewJobs": "continuous-canvas",
+    "supportedModes": ["scene-based", "continuous-canvas"]
+  }
+}

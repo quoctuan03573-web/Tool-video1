@@ -1,0 +1,24 @@
+import {beforeAll,describe,it,expect,vi} from 'vitest';
+import {solveNodes,sampleTrack,primitiveState,overlaps,transformedBox,identity} from '../../../src/templates/creative/template-chart/freeLayout';
+import type {Primitive,Fact} from '../../../src/templates/creative/template-chart/storyTypes';
+beforeAll(()=>vi.stubGlobal('document',{createElement:()=>({getContext:()=>({font:'',measureText:(text:string)=>({width:[...text].length*17})})})}));
+const shape=(id:string,x=0,y=0,w=160,h=120):Primitive=>({id,kind:'shape',at:0,layout:{x,y,width:w,height:h}});
+const fact:Fact={id:'a',label:'Nhóm A',value:40,unit:'%',kind:'synthetic',source:'Test'};
+describe('Free composition constraints and deterministic motion',()=>{
+ it('preserves an original valid composition rather than replacing it with a preset',()=>{const s=solveNodes([shape('a',560,80),shape('b',30,430)],936,980,[]);expect(s[0].box.x).toBe(560);expect(s[1].box.y).toBe(430);});
+ it('repairs overlapping proposals without reducing object dimensions',()=>{const s=solveNodes([shape('a'),shape('b')],936,980,[]);expect(overlaps(s[0].box,s[1].box)).toBe(false);expect(s[1].box.width).toBe(160);});
+ it('clamps untrusted off-stage proposals into a valid region',()=>{const s=solveNodes([shape('a',1200,-50)],936,980,[]);expect(s[0].box.x+s[0].box.width).toBeLessThanOrEqual(936);expect(s[0].box.y).toBeGreaterThanOrEqual(0);});
+ it('honors relative placement and alignment',()=>{const a=shape('a',200,100),b=shape('b');b.layout={...b.layout,below:'a',alignX:'a',gap:48};const s=solveNodes([a,b],936,980,[]);expect(s[1].box.y).toBe(268);expect(s[1].box.x).toBe(200);});
+ it('supports non-overlapping temporal reuse of the same area',()=>{const a={...shape('a'),end:2},b={...shape('b'),at:2};const s=solveNodes([a,b],936,980,[]);expect(s[0].box).toEqual(s[1].box);});
+ it('honors only the declared intentional overlap pair',()=>{const a=shape('a'),b={...shape('b'),overlapWith:['a'],overlapReason:'Chữ bên trong tấm bảng'},c=shape('c');const s=solveNodes([a,b,c],936,980,[]);expect(overlaps(s[0].box,s[1].box)).toBe(true);expect(overlaps(s[0].box,s[2].box)).toBe(false);});
+ it('nested labels are measured and stay inside their container',()=>{const n:Primitive={id:'group',kind:'container',at:0,padding:20,layout:{width:400,height:300},children:[{id:'label',kind:'text',text:'Nghiêm ngặt và rõ nghĩa',at:0,layout:{width:320}}]};const s=solveNodes([n],936,980,[]);const b=s[0].children[0].box;expect(b.x).toBe(20);expect(b.width).toBe(320);expect(b.height).toBeGreaterThan(50);});
+ it('resolves child fractions again when a parent changes size',()=>{const node:Primitive={id:'child',kind:'shape',at:0,layout:{x:{fraction:.5},width:{fraction:.4},height:100}};expect(solveNodes([node],400,300,[])[0].box.width).toBe(160);expect(solveNodes([node],600,300,[])[0].box.width).toBe(240);});
+ it('fails cyclic constraints clearly',()=>{const a=shape('a'),b=shape('b');a.layout!.below='b';b.layout!.below='a';expect(()=>solveNodes([a,b],936,980,[])).toThrow('FREE_LAYOUT_DEPENDENCY');});
+ it('fails impossible capacity without clipping or tiny text',()=>expect(()=>solveNodes([shape('a',0,0,1400,500)],936,980,[])).toThrow('FREE_LAYOUT_CAPACITY'));
+ it('keeps precise source-to-geometry scaling',()=>{const n:Primitive={...shape('bar'),factRef:'a',binding:{property:'width',factRef:'a',domain:[0,100],range:[0,500]},enter:'none'};expect(primitiveState(n,{x:0,y:0,width:500,height:100},1,[fact]).width).toBe(200);});
+ it('rejects out-of-domain data instead of drawing a distorted bar',()=>{const n:Primitive={...shape('bar'),binding:{property:'width',factRef:'a',domain:[0,10],range:[0,500]}};expect(()=>primitiveState(n,{x:0,y:0,width:500,height:100},1,[fact])).toThrow('DATA_SCALE_DOMAIN');});
+ it('interpolates a superseded track from its true current state and seeks backward',()=>{const tracks=[{property:'x' as const,at:0,duration:4,to:100},{property:'x' as const,at:2,duration:2,to:200}];expect(sampleTrack(0,tracks,3,[])).toBe(125);expect(sampleTrack(0,tracks,1,[])).toBe(25);expect(sampleTrack(0,tracks,3,[])).toBe(125);});
+ it('evaluates instantaneous entrances without NaN',()=>{const n={...shape('a'),duration:0};const s=primitiveState(n,{x:0,y:0,width:100,height:100},0,[]);expect(s.opacity).toBe(1);expect(Number.isFinite(s.opacity)).toBe(true);});
+ it('keeps connector geometry consistent with nested rotated/scaled groups',()=>{const p=transformedBox(identity,{x:100,y:100,width:200,height:200},1,90);const child=transformedBox(p.matrix,{x:0,y:0,width:100,height:50},1,0);expect(child.box.x).toBeCloseTo(250);expect(child.box.y).toBeCloseTo(100);expect(child.box.width).toBeCloseTo(50);expect(child.box.height).toBeCloseTo(100);});
+ it('does not reveal a primitive before its narration cue',()=>{const n={...shape('a'),at:2};expect(primitiveState(n,{x:0,y:0,width:100,height:100},1,[]).visible).toBe(false);expect(primitiveState(n,{x:0,y:0,width:100,height:100},2.7,[]).visible).toBe(true);});
+});

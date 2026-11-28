@@ -1,0 +1,86 @@
+{
+  "version": "3.8.1",
+  "unitTests": 239,
+  "testFiles": 43,
+  "typeScript": "passed",
+  "cliIntegration": [
+    {
+      "tool": "shared",
+      "kind": "retry",
+      "status": "passed",
+      "attempts": [
+        "review_required",
+        "passed"
+      ],
+      "inputUnchanged": true,
+      "realNetworkCalls": 0
+    },
+    {
+      "tool": "shared",
+      "kind": "review",
+      "status": "review_required",
+      "attempts": [
+        "review_required",
+        "review_required"
+      ],
+      "inputUnchanged": true,
+      "realNetworkCalls": 0
+    },
+    {
+      "tool": "shared",
+      "kind": "api-retry",
+      "status": "passed",
+      "attempts": [
+        "provider_error",
+        "passed"
+      ],
+      "inputUnchanged": true,
+      "realNetworkCalls": 0
+    },
+    {
+      "tool": "portable",
+      "kind": "retry",
+      "status": "passed",
+      "attempts": [
+        "review_required",
+        "passed"
+      ],
+      "inputUnchanged": true,
+      "realNetworkCalls": 0
+    },
+    {
+      "tool": "portable",
+      "kind": "review",
+      "status": "review_required",
+      "attempts": [
+        "review_required",
+        "review_required"
+      ],
+      "inputUnchanged": true,
+      "realNetworkCalls": 0
+    },
+    {
+      "tool": "portable",
+      "kind": "api-retry",
+      "status": "passed",
+      "attempts": [
+        "provider_error",
+        "passed"
+      ],
+      "inputUnchanged": true,
+      "realNetworkCalls": 0
+    }
+  ],
+  "installedPayloadIdenticalFiles": 58,
+  "runtimeIntegrity": "passed",
+  "latestRawReplay": {
+    "status": "review_required",
+    "missing": 1,
+    "extra": 1,
+    "uncertain": 1
+  },
+  "originalWorkingFilesUnchanged": true,
+  "realSTTCalls": 0,
+  "ttsCalls": 0,
+  "pronunciationVerified": false
+}

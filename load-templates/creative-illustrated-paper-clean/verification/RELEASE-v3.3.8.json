@@ -1,0 +1,18 @@
+{
+  "version": "3.3.8",
+  "testsPassed": 137,
+  "testFiles": 31,
+  "typeScriptPassed": true,
+  "installedPayloadMatchesFiles": 30,
+  "repeatSync": "already synced with no changes",
+  "videoFilesUnchanged": 29,
+  "generatedNewImages": false,
+  "antigravityExecutionTested": false,
+  "newAllowedStyles": [
+    "modern-data-sketch",
+    "future-data-sketch"
+  ],
+  "requiresSpecificVisualConcept": true,
+  "numericalDataAccuracyAndMediaSourceGuardsRetained": true,
+  "handMotionAndImageAppearanceRemainIndependent": true
+}

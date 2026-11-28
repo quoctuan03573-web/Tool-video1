@@ -1,0 +1,92 @@
+{
+  "manifestVersion": "1.0.0",
+  "contractVersion": "1.0.0",
+  "templateId": "creative/spatial-object-explainer-pilot",
+  "templateVersion": "1.0.0",
+  "displayName": "Spatial Object Explainer (Pilot 2)",
+  "supportedOutputModes": [
+    "capcut-draft"
+  ],
+  "availableMotionBehaviors": [
+    "filter-reflow",
+    "compare-transform",
+    "group-classify",
+    "reveal-connect",
+    "object-to-data",
+    "focus-explain"
+  ],
+  "supportedRenderTargets": [
+    "remotion-scene-clip",
+    "capcut-hybrid"
+  ],
+  "supportedCapCutNativeCapabilities": {
+    "nativeTitles": true,
+    "nativeTheoryBlocks": false,
+    "nativeKaraokeCaptions": true,
+    "nativeKeyframes": true,
+    "paperBackgroundLayer": false
+  },
+  "customCompositionSupport": {
+    "supportsCustomSvg": true,
+    "supportsCustomReactComponents": true,
+    "creativeFallbackPolicy": "defer-to-visual-qa"
+  },
+  "themeTokenReferences": {
+    "background": "#0B1220",
+    "backgroundDeep": "#121E36",
+    "surface": "#182742",
+    "ink": "#F8FAFC",
+    "muted": "#94A3B8",
+    "accent": "#38BDF8",
+    "warning": "#F59E0B",
+    "danger": "#F43F5E"
+  },
+  "fontRequirements": {
+    "editorialTitleFont": "Be Vietnam Pro",
+    "bodyFont": "Be Vietnam Pro",
+    "vietnameseDiacriticsRequired": true
+  },
+  "layoutCapabilities": {
+    "aspectRatio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "subtitleSafeBandY": [
+      1520,
+      1780
+    ]
+  },
+  "transitionCapabilities": [
+    "spatial-pan",
+    "depth-fade"
+  ],
+  "assetRequirements": {
+    "supportsCustomSvg": true,
+    "supportsCustomReactComponents": true,
+    "requiresOpeningImage": false,
+    "assetRegistryScript": null
+  },
+  "qaCapabilities": {
+    "staticPreflight": true,
+    "adaptiveFrameSampling": true,
+    "domLayoutAudit": true,
+    "paperRgbAudit": false,
+    "transitionBoundaryAudit": true,
+    "actualMotionAudit": true,
+    "qaEvidenceCache": true,
+    "crossStageHandoff": true,
+    "defaultProfile": "motion-heavy"
+  },
+  "cacheCapabilities": {
+    "sceneAssetCache": true,
+    "qaEvidenceCache": true,
+    "defaultMode": "off"
+  },
+  "fallbackBehavior": "creative-path-remotion-clip",
+  "exportAdapter": {
+    "module": "scripts/template-adapters/spatial-object-explainer-pilot-adapter.mjs",
+    "renderEntry": "scripts/capcut-render.mjs",
+    "draftEntry": "scripts/capcut-draft.py"
+  },
+  "renderTargetKind": "react-dom",
+  "unsupportedRequestedCapabilities": []
+}

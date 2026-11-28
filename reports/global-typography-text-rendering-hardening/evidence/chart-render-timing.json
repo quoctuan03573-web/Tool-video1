@@ -1,0 +1,25 @@
+{
+  "slug": "2026-11-25-chart-typography",
+  "outputPath": "C:\\premium-workflow-create-video\\premium-workflow-create-video\\premium-text-to-video\\videos\\2026-11-25-chart-typography\\output\\video.mp4",
+  "textRenderProfile": {
+    "imageFormat": "png",
+    "crf": 18,
+    "pixelFormat": "yuv420p"
+  },
+  "bundleSec": 12.23,
+  "renderSec": 181.61,
+  "muxSec": 0.79,
+  "verifySec": 0.12,
+  "totalSec": 196.84,
+  "validation": {
+    "ok": true,
+    "sizeBytes": 1826120,
+    "durationSec": 25.3,
+    "width": 1080,
+    "height": 1920,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "rFrameRate": "30/1",
+    "errors": []
+  }
+}

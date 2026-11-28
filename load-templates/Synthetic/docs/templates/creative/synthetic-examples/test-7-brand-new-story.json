@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 2,
+  "template": "creative/synthetic",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "facts": [
+    {"id": "bill_before", "label": "Tiền điện hàng tháng trước khi lắp đặt", "value": 2.4, "unit": " tr", "decimals": 1, "kind": "synthetic", "synthetic": true, "source": "Test 7 Solar household estimate"},
+    {"id": "bill_after", "label": "Tiền điện còn lại sau hòa lưới mặt trời", "value": 0.55, "unit": " tr", "decimals": 2, "kind": "synthetic", "synthetic": true, "source": "Test 7 Solar household estimate"},
+    {"id": "save_pct", "label": "Mức tiết kiệm hóa đơn điện", "value": 77, "unit": "%", "decimals": 0, "kind": "synthetic", "synthetic": true, "source": "Test 7 Solar household estimate"}
+  ],
+  "publication": {
+    "audience": "demo",
+    "syntheticContext": {"channel": "narration", "text": "Số liệu mô phỏng gia đình dùng điện mặt trời giảm hóa đơn từ 2.4 triệu xuống 0.55 triệu đồng."}
+  },
+  "scenes": [
+    {
+      "id": "solar-roof-capture",
+      "start": 0,
+      "duration": 5.5,
+      "title": "ĐIỆN MẶT TRỜI HÒA LƯỚI HOẠT ĐỘNG RA SAO?",
+      "titleStyle": "handwritten",
+      "evidence": "synthetic",
+      "narration": {
+        "kind": "authored-demo",
+        "text": "Số liệu mô phỏng: ánh nắng chiếu vào tấm pin mặt trời trên mái nhà, đi qua bộ hòa lưới Inverter thành dòng xoay chiều nuôi trực tiếp thiết bị gia đình và đo qua công tơ hai chiều."
+      },
+      "director": {
+        "coreMeaning": "Giải thích dòng năng lượng sạch đi qua 4 thiết bị mới hoàn toàn chưa có trong thư viện cũ",
+        "visualIntent": "Card-free dynamic generated SVG system simulation",
+        "rationale": "Phải tạo 4 SVG mới (solar-panel, inverter-box, home-appliances, grid-meter) qua synthetic-assets.",
+        "beats": [
+          {"at": 0.2, "action": "reveal", "reveal": ["pv-roof", "inv"], "why": "Tấm pin trên mái nối vào bộ hòa lưới Inverter"},
+          {"at": 1.6, "action": "interact", "reveal": ["house-load", "meter"], "why": "Dòng điện xoay chiều cấp cho gia đình và công tơ hai chiều"},
+          {"at": 3.4, "action": "resolve", "reveal": ["inv", "house-load"], "why": "Chốt mức tiết kiệm điện 77%"}
+        ]
+      },
+      "visuals": [
+        {
+          "id": "solar-rig",
+          "type": "scene-story",
+          "presentation": "free",
+          "at": 0,
+          "items": [
+            {"id": "pv-roof", "semanticId": "solar-array", "assetId": "solar-panel", "label": "Tấm pin mặt trời", "color": "#B86B14", "at": 0.2, "duration": 0.45},
+            {"id": "inv", "semanticId": "solar-inverter", "assetId": "inverter-box", "label": "Bộ hòa lưới Inverter", "color": "#17665D", "at": 0.75, "duration": 0.45},
+            {"id": "house-load", "assetId": "home-appliances", "label": "Thiết bị gia đình", "badge": "-77% điện!", "color": "#BC623D", "at": 1.45, "duration": 0.45},
+            {"id": "meter", "assetId": "grid-meter", "label": "Công tơ 2 chiều", "value": 77, "unit": "%", "factRef": "save_pct", "color": "#4365B0", "at": 2.15, "duration": 0.45}
+          ],
+          "interactions": [
+            {"kind": "connect-flow", "from": "pv-roof", "to": "inv", "at": 1.2, "duration": 0.55},
+            {"kind": "connect-flow", "from": "inv", "to": "house-load", "at": 2.0, "duration": 0.55},
+            {"kind": "connect-flow", "from": "inv", "to": "meter", "at": 2.7, "duration": 0.55},
+            {"kind": "highlight", "from": "house-load", "at": 3.5, "duration": 0.6, "label": "Tự chủ điện!"}
+          ],
+          "summary": {"at": 4.2, "duration": 0.45, "label": "Tiết kiệm chi phí điện mỗi tháng:", "value": 77, "unit": "%", "factRef": "save_pct", "decimals": 0, "color": "#17665D"}
+        }
+      ]
+    },
+    {
+      "id": "solar-saving-impact",
+      "start": 5.5,
+      "duration": 5.0,
+      "title": "HÓA ĐƠN ĐIỆN GIẢM TỪ 2.4 XUỐNG 0.55 TRIỆU",
+      "evidence": "synthetic",
+      "transition": {"kind": "object-to-chart", "duration": 0.65, "reason": "Chuyển dòng điện năng từ hệ thống hòa lưới sang biểu đồ chi phí"},
+      "narration": {
+        "kind": "authored-demo",
+        "text": "Biểu đồ đối chiếu cho thấy hóa đơn điện hàng tháng giảm mạnh từ 2.4 triệu xuống còn 0.55 triệu đồng."
+      },
+      "director": {
+        "coreMeaning": "Đối chiếu số tiền điện trước và sau khi vận hành hệ thống mặt trời",
+        "visualIntent": "Vertical bar comparison with animated axes and zoomFocus",
+        "rationale": "Tổng kết định lượng rõ ràng ngay sau phần giải thích cơ chế.",
+        "beats": [
+          {"at": 0.3, "action": "reveal", "reveal": ["b-before", "b-after"], "why": "Hiện hai cột chi phí"},
+          {"at": 2.2, "action": "highlight", "reveal": ["b-after"], "why": "Zoom nổi bật mức giảm 0.55 triệu"}
+        ]
+      },
+      "visuals": [
+        {
+          "id": "solar-bars",
+          "type": "bars",
+          "at": 0.15,
+          "axesAt": 0.2,
+          "orientation": "vertical",
+          "minValue": 0,
+          "maxValue": 3,
+          "unit": " tr",
+          "decimals": 2,
+          "items": [
+            {"id": "b-before", "label": "Trước khi lắp", "value": 2.4, "factRef": "bill_before", "color": "#BC623D", "at": 0.45, "duration": 0.65},
+            {"id": "b-after", "label": "Sau hòa lưới", "value": 0.55, "factRef": "bill_after", "color": "#17665D", "at": 1.05, "duration": 0.65}
+          ],
+          "zoomFocus": [{"at": 2.3, "duration": 0.6, "targets": ["b-after"], "scale": 1.15}]
+        }
+      ]
+    }
+  ]
+}
+

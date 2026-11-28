@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 2,
+  "template": "creative/research-model-intro-flow",
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "scene-kinetic-intro",
+      "kind": "kinetic-typography",
+      "title": "KINETIC EDITORIAL HOOK",
+      "duration": 5,
+      "visuals": [
+        {
+          "id": "hero-metric",
+          "kind": "custom",
+          "component": "KineticMetric",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "id": "scene-object-story",
+      "kind": "object-explanation",
+      "title": "CUSTOM OBJECT EXPLANATION",
+      "duration": 5,
+      "transition": {
+        "kind": "editorial-wipe",
+        "duration": 0.45
+      },
+      "visuals": [
+        {
+          "id": "custom-svg-1",
+          "kind": "svg",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "id": "scene-data-compare",
+      "kind": "structured-data",
+      "title": "ILLUSTRATIVE DATA COMPARISON",
+      "duration": 5,
+      "transition": {
+        "kind": "slide-cut",
+        "duration": 0.4
+      },
+      "visuals": [
+        {
+          "id": "bar-compare",
+          "kind": "bar-chart",
+          "at": 0.2,
+          "bars": [
+            {
+              "id": "b-a",
+              "label": "Group A (minh họa)",
+              "value": 0.58,
+              "unit": "alpha"
+            },
+            {
+              "id": "b-b",
+              "label": "Group B (minh họa)",
+              "value": 0.84,
+              "unit": "alpha"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

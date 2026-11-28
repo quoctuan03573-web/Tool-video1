@@ -1,0 +1,27 @@
+{
+  "version": "3.6.0",
+  "unitTestsPassed": 154,
+  "testFiles": 34,
+  "typeScriptPassed": true,
+  "installedPayloadIdenticalFiles": 39,
+  "repeatSync": "already synced",
+  "order": [
+    "centered-video-title",
+    "large-centered-illustration",
+    "information-normal-alignment"
+  ],
+  "titleOwnedByOpeningHero": true,
+  "bodyTitleDefaultAlignmentUnchanged": true,
+  "normalInformationAlignmentRetained": true,
+  "realCenteredOpeningRendered": true,
+  "misalignedTitleBlocked": true,
+  "misalignedImageBlocked": true,
+  "duplicateGeometryObserverRemoved": true,
+  "currentInstructionsConsolidated": true,
+  "historicalArtifactDeletionRejected": "blocked by policy; no alternative deletion attempted",
+  "historicalFilesRetained": 53,
+  "currentVerificationReadmeExcludesHistoricalFiles": true,
+  "originalVideoSourceChanged": false,
+  "originalMP4Rerendered": false,
+  "antigravityExecutionTested": false
+}

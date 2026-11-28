@@ -1,0 +1,995 @@
+{
+  "schemaVersion": "1.0.0",
+  "lastUpdated": "2026-11-25",
+  "issues": [
+    {
+      "id": "KI-001",
+      "title": "Low-contrast white subtitle on light editorial paper",
+      "severity": "critical-technical",
+      "scope": "global",
+      "status": "fixed",
+      "symptom": "White or pale subtitle text becomes unreadable on light paper backgrounds.",
+      "rootCause": "Static dark-theme subtitle colors applied without evaluating background luminance.",
+      "fixRef": "scripts/subtitle-quality-guard.mjs (resolveAdaptiveSubtitlePolicy, evaluateSubtitleContrast)",
+      "preventionRule": "Evaluate WCAG contrast against backdrop luminance; use high-contrast dark ink on light paper.",
+      "applicableCapabilities": [
+        "karaoke-subtitle",
+        "light-background"
+      ],
+      "regressionTestRef": "scripts/creative-identity-restoration.test.mjs#T06, scripts/production-hardening.test.mjs#BC12",
+      "runtimeGate": "subtitle-qa",
+      "lastVerifiedVersion": "2.2.0"
+    },
+    {
+      "id": "KI-002",
+      "title": "Mid-word Vietnamese syllable breaking & unbalanced subtitle wrapping",
+      "severity": "quality-regression",
+      "scope": "global",
+      "status": "fixed",
+      "symptom": "Subtitles split mid-word or leave a single orphan word on line 2.",
+      "rootCause": "Naive character-count truncation without grapheme/word balance.",
+      "fixRef": "scripts/subtitle-quality-guard.mjs (wrapSubtitleText)",
+      "preventionRule": "Use balanced word-boundary wrapping with stableRegion={true} to prevent animation reflow.",
+      "applicableCapabilities": [
+        "karaoke-subtitle"
+      ],
+      "regressionTestRef": "scripts/creative-identity-restoration.test.mjs#T06,T10",
+      "runtimeGate": "subtitle-qa",
+      "lastVerifiedVersion": "2.2.0"
+    },
+    {
+      "id": "KI-003",
+      "title": "Title orphan acronym and awkward term wrapping",
+      "severity": "quality-regression",
+      "scope": "global",
+      "status": "fixed",
+      "symptom": "Short acronyms (SPSS, EFA, HTMT) land alone on a trailing line or clip outside title box.",
+      "rootCause": "Unmeasured CSS wrapping without semantic phrase grouping or font metric checks.",
+      "fixRef": "scripts/production-quality-gates.mjs (auditTitleTypography)",
+      "preventionRule": "Keep acronyms grouped with adjacent terms and verify line count & width against canvas bounds.",
+      "applicableCapabilities": [
+        "editorial-typography"
+      ],
+      "regressionTestRef": "scripts/production-hardening.test.mjs#CQ07,CQ08,WE02",
+      "runtimeGate": "title-qa",
+      "lastVerifiedVersion": "2.2.0"
+    },
+    {
+      "id": "KI-004",
+      "title": "Automatic first-word teal accent on titles",
+      "severity": "quality-regression",
+      "scope": "global",
+      "status": "fixed",
+      "symptom": "Every title automatically colors its first word teal regardless of meaning.",
+      "rootCause": "Hardcoded `words[0]` teal coloring heuristic copied across compositions.",
+      "fixRef": "scripts/template-identity-contract.mjs (FORBIDDEN_AUTO_FIRST_WORD_ACCENT)",
+      "preventionRule": "Forbid blanket first-word coloring; highlight only intentional semantic keywords.",
+      "applicableCapabilities": [
+        "editorial-typography"
+      ],
+      "regressionTestRef": "scripts/creative-identity-restoration.test.mjs#T08, scripts/production-hardening.test.mjs#CQ05,CQ06",
+      "runtimeGate": "title-qa",
+      "lastVerifiedVersion": "2.2.0"
+    },
+    {
+      "id": "KI-005",
+      "title": "Moving object or node collision with text/labels",
+      "severity": "critical-technical",
+      "scope": "global",
+      "status": "fixed",
+      "symptom": "Nodes or ejected cards pass over titles, labels, or other cards during animation.",
+      "rootCause": "Only start/end positions were checked instead of full swept motion trajectories.",
+      "fixRef": "scripts/geometry-motion-qa.mjs (auditTrajectoryAndCollisions)",
+      "preventionRule": "Audit swept bounding boxes across trajectories with margin padding.",
+      "applicableCapabilities": [
+        "geometry-qa",
+        "continuous-canvas"
+      ],
+      "regressionTestRef": "scripts/creative-identity-restoration.test.mjs#M05, scripts/production-hardening.test.mjs#WE03",
+      "runtimeGate": "geometry-qa",
+      "lastVerifiedVersion": "2.2.0"
+    },
+    {
+      "id": "KI-006",
+      "title": "Connector path crossing label text",
+      "severity": "critical-technical",
+      "scope": "global",
+      "status": "fixed",
+      "symptom": "Straight SVG edges cut directly through diagram labels (e.g. 'Khái niệm' in EFA).",
+      "rootCause": "Direct point-to-point line routing ignoring label bounding boxes.",
+      "fixRef": "scripts/geometry-motion-qa.mjs (auditConnectorRouting)",
+      "preventionRule": "Route curved/orthogonal connectors around label boxes and verify zero intersection.",
+      "applicableCapabilities": [
+        "geometry-qa",
+        "diagram"
+      ],
+      "regressionTestRef": "scripts/creative-identity-restoration.test.mjs#M10, scripts/production-hardening.test.mjs#WE03",
+      "runtimeGate": "geometry-qa",
+      "lastVerifiedVersion": "2.2.0"
+    },
+    {
+      "id": "KI-007",
+      "title": "SVG custom graphic overflow outside viewBox/canvas",
+      "severity": "critical-technical",
+      "scope": "global",
+      "status": "fixed",
+      "symptom": "Animated SVG shapes clip abruptly at container edges.",
+      "rootCause": "Missing explicit graphic bounds contract and swept-trajectory boundary checks.",
+      "fixRef": "scripts/geometry-motion-qa.mjs (validateGraphicContracts)",
+      "preventionRule": "Declare bounds/viewBox in graphicContract and enforce swept bounds inside 1080x1920 safe area.",
+      "applicableCapabilities": [
+        "custom-svg",
+        "geometry-qa"
+      ],
+      "regressionTestRef": "scripts/creative-identity-restoration.test.mjs#R09, scripts/production-hardening.test.mjs#WE03",
+      "runtimeGate": "geometry-qa",
+      "lastVerifiedVersion": "2.2.0"
+    },
+    {
+      "id": "KI-008",
+      "title": "Sentence-boundary animation jitter and local clock reset",
+      "severity": "critical-technical",
+      "scope": "continuous-canvas",
+      "status": "fixed",
+      "symptom": "Visuals snap or restart entrance animation when narration hits a period or new segment.",
+      "rootCause": "Binding visual progress to segment-local clock instead of global continuous clock.",
+      "fixRef": "src/templates/creative/synthetic/ContinuousCanvas.tsx",
+      "preventionRule": "Drive Continuous Canvas timelines from global `t = frame / fps` with continuous phase ranges.",
+      "applicableCapabilities": [
+        "continuous-canvas"
+      ],
+      "regressionTestRef": "scripts/creative-identity-restoration.test.mjs#C09,C10",
+      "runtimeGate": "continuous-canvas-bypass-guard",
+      "lastVerifiedVersion": "2.2.0"
+    },
+    {
+      "id": "KI-009",
+      "title": "Phase-exclusive unmount/remount Continuous Canvas bypass",
+      "severity": "critical-technical",
+      "scope": "continuous-canvas",
+      "status": "fixed",
+      "symptom": "Video looks like hard-cut PowerPoint slides on a static paper background.",
+      "rootCause": "Authoring 4+ mutually exclusive `{phase.id === 'x' && ...}` branches without overlapping handoffs.",
+      "fixRef": "scripts/template-identity-contract.mjs (detectContinuousCanvasBypass)",
+      "preventionRule": "Require overlapping ContentTransitionLayer or persistent object handoffs; block hard unmount bypasses.",
+      "applicableCapabilities": [
+        "continuous-canvas"
+      ],
+      "regressionTestRef": "scripts/creative-identity-restoration.test.mjs#C02,C03, scripts/production-hardening.test.mjs#WE07",
+      "runtimeGate": "continuous-canvas-bypass-guard",
+      "lastVerifiedVersion": "2.2.0"
+    },
+    {
+      "id": "KI-010",
+      "title": "Repeated primary visual archetype across distinct mechanisms",
+      "severity": "quality-regression",
+      "scope": "creative/synthetic",
+      "status": "fixed",
+      "symptom": "Consecutive statistical concepts reuse identical node-box layouts with swapped text.",
+      "rootCause": "Lack of semantic visual diversity enforcement during planning and QA.",
+      "fixRef": "scripts/visual-diversity-guard.mjs (auditVisualDiversity)",
+      "preventionRule": "Enforce distinct visualArchetype/layoutPattern/motionSignature across consecutive unrelated mechanisms.",
+      "applicableCapabilities": [
+        "visual-diversity",
+        "creative/synthetic"
+      ],
+      "regressionTestRef": "scripts/creative-identity-restoration.test.mjs#R14, scripts/production-hardening.test.mjs#WE05,CQ11",
+      "runtimeGate": "visual-diversity-guard",
+      "lastVerifiedVersion": "2.2.0"
+    },
+    {
+      "id": "KI-011",
+      "title": "Incorrect semantic mechanism illustration (EFA/HTMT/Alpha conflation)",
+      "severity": "quality-regression",
+      "scope": "creative/synthetic",
+      "status": "fixed",
+      "symptom": "EFA cross-loading or HTMT depicted as generic linear arrows instead of bipartite/matrix mechanisms.",
+      "rootCause": "Visuals designed by generic template preset rather than statistical mechanism.",
+      "fixRef": "scripts/visual-diversity-guard.mjs (auditVisualSemantics)",
+      "preventionRule": "Audit mechanism-to-visual correspondence before render.",
+      "applicableCapabilities": [
+        "semantic-visual-qa"
+      ],
+      "regressionTestRef": "scripts/creative-identity-restoration.test.mjs#R13",
+      "runtimeGate": "visual-diversity-guard",
+      "lastVerifiedVersion": "2.2.0"
+    },
+    {
+      "id": "KI-012",
+      "title": "Primary visual stall masked by secondary motion or karaoke",
+      "severity": "critical-technical",
+      "scope": "global",
+      "status": "fixed",
+      "symptom": "Long phases (>10s) animate in for 1.5s then freeze while only subtitles/background move.",
+      "rootCause": "Stall checks counted secondary motion or lacked multi-beat narration coverage rules.",
+      "fixRef": "scripts/motion-quality-qa.mjs, scripts/template-identity-contract.mjs (auditNarrationBeatsCoverage)",
+      "preventionRule": "Require >= 2 primary visual beats in phases > 10s (or explicit intentional hold) and measure primary displacement separately.",
+      "applicableCapabilities": [
+        "motion-qa",
+        "continuous-canvas"
+      ],
+      "regressionTestRef": "scripts/creative-identity-restoration.test.mjs#M01,M03, scripts/production-hardening.test.mjs#WE04,WE08",
+      "runtimeGate": "motion-qa",
+      "lastVerifiedVersion": "2.2.0"
+    },
+    {
+      "id": "KI-013",
+      "title": "Template identity collapse (Research Model header/card copied onto Synthetic/Chart)",
+      "severity": "critical-technical",
+      "scope": "global",
+      "status": "fixed",
+      "symptom": "Synthetic and Chart videos look like clones of research-model-intro-flow with fixed pill tag, boxed card, and bottom ticker.",
+      "rootCause": "Continuous Canvas was mistakenly equated with Research Model's fixed layout wrapper.",
+      "fixRef": "scripts/template-identity-contract.mjs (validateTemplateIdentity, TEMPLATE_IDENTITY_COLLAPSE)",
+      "preventionRule": "Enforce distinct templateIdentity manifests and block ContinuousResearchWorkspace on non-research-model templates.",
+      "applicableCapabilities": [
+        "template-identity-contract"
+      ],
+      "regressionTestRef": "scripts/creative-identity-restoration.test.mjs#T01,T02,T03, scripts/production-hardening.test.mjs#WE06",
+      "runtimeGate": "template-identity-guard",
+      "lastVerifiedVersion": "2.2.0"
+    },
+    {
+      "id": "KI-014",
+      "title": "Incomplete Continuous Canvas renderer integration",
+      "severity": "critical-technical",
+      "scope": "creative/synthetic,creative/template-chart",
+      "status": "fixed",
+      "symptom": "ContinuousCanvas.tsx only supported 2-3 basic renderers, causing authors to bypass built-in FreeComposition/Bars/DataTable/morphGeometry.",
+      "rootCause": "Initial Continuous Canvas adapters only wired stub renderers instead of full template libraries.",
+      "fixRef": "src/templates/creative/synthetic/ContinuousCanvas.tsx (14 renderers), src/templates/creative/template-chart/ContinuousCanvas.tsx (11 renderers)",
+      "preventionRule": "Expose all native template renderers through ContinuousCanvas and throw explicit errors on unsupported kinds.",
+      "applicableCapabilities": [
+        "continuous-canvas"
+      ],
+      "regressionTestRef": "scripts/creative-identity-restoration.test.mjs#CI01-CI11, scripts/production-hardening.test.mjs#BC04,BC05",
+      "runtimeGate": "preflight-gate",
+      "lastVerifiedVersion": "2.2.0"
+    },
+    {
+      "id": "KI-015",
+      "title": "TypeScript Root.tsx / DataTable schema errors discovered late after bundling",
+      "severity": "critical-technical",
+      "scope": "global",
+      "status": "fixed",
+      "symptom": "DataTable `items[].cells` vs `rows[].cells` mismatch or Root.tsx type error breaks render mid-run.",
+      "rootCause": "Rendering invoked without mandatory Stage 2 `tsc --noEmit` preflight.",
+      "fixRef": "scripts/video.mjs (--check preflight), scripts/production-quality-gates.mjs",
+      "preventionRule": "Always run Stage 2 TypeScript & source preflight before bundling or rendering.",
+      "applicableCapabilities": [
+        "mp4-pipeline"
+      ],
+      "regressionTestRef": "scripts/production-hardening.test.mjs#WE01",
+      "runtimeGate": "preflight-gate",
+      "lastVerifiedVersion": "2.2.0"
+    },
+    {
+      "id": "KI-016",
+      "title": "Duration contract mismatch (conflicting +60 frame tail additions)",
+      "severity": "critical-technical",
+      "scope": "global",
+      "status": "fixed",
+      "symptom": "Video MP4 ends 2 seconds early or trails with dead silence/frozen frames.",
+      "rootCause": "Inconsistent `+60` tail frame padding applied in some templates but not in audio duration calculation.",
+      "fixRef": "scripts/video.mjs (validateFinalMp4 minDurationSec check), scripts/production-quality-gates.mjs",
+      "preventionRule": "Derive `durationInFrames = Math.ceil(audioDurationSec * fps)` canonically and verify via ffprobe.",
+      "applicableCapabilities": [
+        "mp4-pipeline"
+      ],
+      "regressionTestRef": "scripts/production-hardening.test.mjs#WE11",
+      "runtimeGate": "final-mp4-acceptance",
+      "lastVerifiedVersion": "2.2.0"
+    },
+    {
+      "id": "KI-017",
+      "title": "Missing evidence or fixture silently treated as PASS",
+      "severity": "critical-technical",
+      "scope": "global",
+      "status": "fixed",
+      "symptom": "QA gate returns PASS when evidence file or narration timeline is missing.",
+      "rootCause": "Permissive fallback when optional file checks returned empty.",
+      "fixRef": "scripts/production-quality-gates.mjs (fail-closed enforcement)",
+      "preventionRule": "Fail closed: report FAIL/BLOCKED/NOT_RUN whenever required inputs or evidence are absent.",
+      "applicableCapabilities": [
+        "quality-gates"
+      ],
+      "regressionTestRef": "scripts/production-hardening.test.mjs#WE09",
+      "runtimeGate": "preflight-gate",
+      "lastVerifiedVersion": "2.2.0"
+    },
+    {
+      "id": "KI-018",
+      "title": "Unsafe scene clip caching across Continuous Canvas persistent state",
+      "severity": "critical-technical",
+      "scope": "continuous-canvas",
+      "status": "fixed",
+      "symptom": "Reusing cached scene clips after changing an early persistent object produces stale visual state.",
+      "rootCause": "Per-scene clip cache assumes scene independence, which holds in scene-based clips but breaks when downstream frames depend on persistent workspace state.",
+      "fixRef": "scripts/runtime-policy.mjs (resolveSafeCachePolicy)",
+      "preventionRule": "Under `auto` cache policy, enable QA Evidence Cache for all modes, enable Scene Asset Cache only for scene-based clip pipelines, and invalidate on shared/persistent dependency hash changes.",
+      "applicableCapabilities": [
+        "qa-evidence-cache",
+        "scene-asset-cache"
+      ],
+      "regressionTestRef": "scripts/production-hardening.test.mjs#CP01,CP05,CP06",
+      "runtimeGate": "cache-policy-resolver",
+      "lastVerifiedVersion": "2.2.0"
+    },
+    {
+      "id": "KI-019",
+      "title": "Duplicate QA re-execution on unchanged inputs",
+      "severity": "performance",
+      "scope": "global",
+      "status": "fixed",
+      "symptom": "Re-running preflight/QA after no code changes repeats full checks unnecessarily.",
+      "rootCause": "No input-hash-keyed QA evidence reuse in `scripts/video.mjs`.",
+      "fixRef": "scripts/production-quality-gates.mjs (SHA-256 verified evidence cache in .work/qa-gate-cache.json)",
+      "preventionRule": "Reuse verified QA gate evidence when source + manifest + rule SHA-256 digest matches; invalidate immediately on any change.",
+      "applicableCapabilities": [
+        "qa-evidence-cache"
+      ],
+      "regressionTestRef": "scripts/production-hardening.test.mjs#CP04,WE10",
+      "runtimeGate": "preflight-gate",
+      "lastVerifiedVersion": "2.2.0"
+    },
+    {
+      "id": "KI-020",
+      "title": "Vitest/Node test runner mismatch & load-templates discovery leakage",
+      "severity": "critical-technical",
+      "scope": "global",
+      "status": "fixed",
+      "symptom": "Vitest fails trying to execute standalone Node test scripts or imported `load-templates/` packages.",
+      "rootCause": "Unscoped test discovery globs in Vitest config.",
+      "fixRef": "vitest.config.ts (scoped to src/**/*.test.*), package.json (`test:vitest`)",
+      "preventionRule": "Keep Vitest scoped to `src/**/*.test.*` and run `scripts/*.test.mjs` via Node directly.",
+      "applicableCapabilities": [
+        "test-infrastructure"
+      ],
+      "regressionTestRef": "npm run test:vitest",
+      "runtimeGate": "ci-regression",
+      "lastVerifiedVersion": "2.2.0"
+    },
+    {
+      "id": "KI-021",
+      "title": "MP4 render progress reporting 100% before audio mux & ffprobe verify",
+      "severity": "quality-regression",
+      "scope": "global",
+      "status": "fixed",
+      "symptom": "CLI displays 100% completion while FFmpeg muxing or ffprobe validation can still fail.",
+      "rootCause": "Raw Remotion frame progress mapped directly to 100%.",
+      "fixRef": "scripts/video.mjs (visual stage capped at 90%, audio mux 95%, ffprobe verify 100%)",
+      "preventionRule": "Cap visual render progress at 90% and emit 100% PASS only after audio mux and ffprobe decode verification.",
+      "applicableCapabilities": [
+        "mp4-pipeline"
+      ],
+      "regressionTestRef": "scripts/production-hardening.test.mjs#WE11",
+      "runtimeGate": "final-mp4-acceptance",
+      "lastVerifiedVersion": "2.2.0"
+    },
+    {
+      "id": "KI-022",
+      "title": "Underutilized CPU concurrency & disabled bundle cache in MP4 render",
+      "severity": "performance",
+      "scope": "global",
+      "status": "fixed",
+      "symptom": "Long 198s MP4 render takes ~435s because `concurrency: 2` uses only 2 workers on a 12-core host.",
+      "rootCause": "Hardcoded `concurrency: 2` in `scripts/video.mjs` without benchmarked concurrency tuning.",
+      "fixRef": "scripts/video.mjs (benchmarked adaptive concurrency & optional `--concurrency` override)",
+      "preventionRule": "Benchmark concurrency on target hardware before changing defaults; verify zero frame corruption and identical visual output.",
+      "applicableCapabilities": [
+        "mp4-pipeline"
+      ],
+      "regressionTestRef": "scripts/production-hardening.test.mjs#CP09,CP10",
+      "runtimeGate": "final-mp4-acceptance",
+      "lastVerifiedVersion": "2.2.0"
+    },
+    {
+      "id": "KI-023",
+      "title": "Underutilized 9:16 vertical space & overly static top-heavy titles",
+      "severity": "quality-regression",
+      "scope": "creative/synthetic,creative/template-chart",
+      "status": "fixed",
+      "symptom": "Primary charts/illustrations occupy only a small band while middle/lower 9:16 space sits empty and titles use plain static text.",
+      "rootCause": "Fixed narrow visual containers and uniform top-left text headers without adaptive 9:16 focal scaling.",
+      "fixRef": "videos/2026-11-24-giai-ma-cau-truc-du-lieu-hardened/src/Video.tsx, videos/2026-11-24-chart-production-hardened/src/Video.tsx",
+      "preventionRule": "Compute available 9:16 space between title and subtitle safe region; scale primary visuals adaptively and choreograph title-to-visual hierarchy.",
+      "applicableCapabilities": [
+        "editorial-typography",
+        "adaptive-9-16-layout"
+      ],
+      "regressionTestRef": "scripts/production-hardening.test.mjs#CQ01,CQ02,CQ03,CQ04",
+      "runtimeGate": "title-qa",
+      "lastVerifiedVersion": "2.2.0"
+    },
+    {
+      "id": "KI-024",
+      "title": "title-simple-appearance: trivial fade/pop opening title lacking editorial build-up",
+      "severity": "quality-regression",
+      "scope": "global",
+      "status": "fixed",
+      "symptom": "Opening title appears as plain static text with a single opacity/translate fade instead of purposeful motion design.",
+      "rootCause": "Inline raw <div> text used instead of a multi-stage ChoreographedTitle primitive.",
+      "fixRef": "src/templates/shared/EditorialMotionPrimitives.tsx (ChoreographedTitle)",
+      "preventionRule": "Use ChoreographedTitle with kicker sweep, staggered masked semantic word groups, underline/accent draw, supporting line delay, and GPU condensation.",
+      "applicableCapabilities": [
+        "editorial-typography"
+      ],
+      "regressionTestRef": "scripts/title-stability-hardening.test.mjs#TS01,TS02",
+      "runtimeGate": "title-qa",
+      "lastVerifiedVersion": "2.3.0"
+    },
+    {
+      "id": "KI-025",
+      "title": "title-lacks-choreography: title disconnected from visual expansion and content handoff",
+      "severity": "quality-regression",
+      "scope": "global",
+      "status": "fixed",
+      "symptom": "Title stays frozen at top without reacting when primary visual blueprint or cards expand.",
+      "rootCause": "Title timeline decoupled from primary visual beat triggers.",
+      "fixRef": "src/templates/shared/EditorialMotionPrimitives.tsx (condenseProgress)",
+      "preventionRule": "Coordinate title condensation and emphasis with primary illustration milestones using GPU scale/translate only.",
+      "applicableCapabilities": [
+        "editorial-typography",
+        "continuous-canvas"
+      ],
+      "regressionTestRef": "scripts/title-stability-hardening.test.mjs#TS06",
+      "runtimeGate": "title-qa",
+      "lastVerifiedVersion": "2.3.0"
+    },
+    {
+      "id": "KI-026",
+      "title": "stable-card-jitter: bordered content cards oscillating or shaking during reading hold",
+      "severity": "critical-technical",
+      "scope": "global",
+      "status": "fixed",
+      "symptom": "Opening SPSS/SmartPLS cards, Likert tiles, or Q4 card vibrate 1-3px per frame during reading states.",
+      "rootCause": "Continuous Math.sin(t) idle oscillation, fractional hold scale(1.04), and persistent CSS transform on settled ContentTransitionLayer.",
+      "fixRef": "src/templates/shared/EditorialMotionPrimitives.tsx (StableEditorialCard), src/templates/creative/synthetic/ContinuousCanvas.tsx",
+      "preventionRule": "Freeze reading cards at integer width/height, exact scale(1), transform:none when settled, and remove idle Math.sin(t) oscillation on bordered text cards.",
+      "applicableCapabilities": [
+        "stable-layout-qa",
+        "continuous-canvas"
+      ],
+      "regressionTestRef": "scripts/title-stability-hardening.test.mjs#ST01,ST03,ST04",
+      "runtimeGate": "stable-layout-qa",
+      "lastVerifiedVersion": "2.3.0"
+    },
+    {
+      "id": "KI-027",
+      "title": "text-measurement-reflow: animating fontSize per frame causes live text wrapping jitter",
+      "severity": "critical-technical",
+      "scope": "global",
+      "status": "fixed",
+      "symptom": "Title text reflows and subtly jumps horizontally/vertically while condensing.",
+      "rootCause": "Direct `fontSize: interpolate(...)` altered glyph metrics every frame during transition.",
+      "fixRef": "src/templates/shared/EditorialMotionPrimitives.tsx (ChoreographedTitle GPU transform condensation)",
+      "preventionRule": "Freeze fontSize and line breaks; perform condensation via GPU scale + translateY only.",
+      "applicableCapabilities": [
+        "editorial-typography",
+        "stable-layout-qa"
+      ],
+      "regressionTestRef": "scripts/title-stability-hardening.test.mjs#TS04,ST02",
+      "runtimeGate": "title-qa",
+      "lastVerifiedVersion": "2.3.0"
+    },
+    {
+      "id": "KI-028",
+      "title": "subpixel-shake: half-pixel border/stroke shimmer from un-snapped coordinates & GPU layer locks",
+      "severity": "critical-technical",
+      "scope": "global",
+      "status": "fixed",
+      "symptom": "Card borders and strokes shimmer by 1px in Chromium H.264 output during hold states.",
+      "rootCause": "ContentTransitionLayer retained `transform: translateY(0.0px) scale(1.0000)` and `clipPath: inset(0%)` at rest; backdrop parallax stepped via Math.round.",
+      "fixRef": "src/templates/creative/synthetic/ContinuousCanvas.tsx (isSettled -> transform:none), src/templates/shared/EditorialMotionPrimitives.tsx (snapSettled)",
+      "preventionRule": "Emit `transform: none` and `clipPath: undefined` when transition settles; snap settled coordinates to exact integers.",
+      "applicableCapabilities": [
+        "stable-layout-qa",
+        "continuous-canvas"
+      ],
+      "regressionTestRef": "scripts/title-stability-hardening.test.mjs#ST01,ST06",
+      "runtimeGate": "stable-layout-qa",
+      "lastVerifiedVersion": "2.3.0"
+    },
+    {
+      "id": "KI-029",
+      "title": "border-card-bounds-instability: whole card & bullets popping simultaneously without frozen shell",
+      "severity": "quality-regression",
+      "scope": "global",
+      "status": "fixed",
+      "symptom": "Bordered cards appear abruptly as one flat SVG block and resize/scale during peel.",
+      "rootCause": "Single-opacity SVG <g> without progressive shell -> header -> bullet build order or frozen box-sizing.",
+      "fixRef": "src/templates/shared/EditorialMotionPrimitives.tsx (StableEditorialCard)",
+      "preventionRule": "Build bordered cards progressively (shell -> accent bar -> header -> staggered bullets) inside frozen integer box-sizing bounds.",
+      "applicableCapabilities": [
+        "stable-layout-qa"
+      ],
+      "regressionTestRef": "scripts/title-stability-hardening.test.mjs#ST06",
+      "runtimeGate": "stable-layout-qa",
+      "lastVerifiedVersion": "2.3.0"
+    },
+    {
+      "id": "KI-030",
+      "title": "sentence-boundary-layout-jitter: false PASS on title-qa when checkedTitles=0",
+      "severity": "critical-technical",
+      "scope": "global",
+      "status": "fixed",
+      "symptom": "Production trace reported title-qa PASS even though checkedTitles was 0.",
+      "rootCause": "video.mjs invoked runProductionQualityGates without extracting titles from Video.tsx, and auditTitleTypography treated empty array as PASS.",
+      "fixRef": "scripts/production-quality-gates.mjs (extractTitlesFromSource + NO_DATA guard)",
+      "preventionRule": "Auto-extract titles from source and return NO_DATA (never PASS) when checkedTitles === 0.",
+      "applicableCapabilities": [
+        "quality-gates",
+        "editorial-typography"
+      ],
+      "regressionTestRef": "scripts/title-stability-hardening.test.mjs#WQ01,WQ03,WQ04",
+      "runtimeGate": "title-qa",
+      "lastVerifiedVersion": "2.3.0"
+    },
+    {
+      "id": "KI-031",
+      "title": "secondary-motion-layout-interference: secondary elements or subtitle changes shifting primary cards",
+      "severity": "critical-technical",
+      "scope": "global",
+      "status": "fixed",
+      "symptom": "Subtitle segment transitions or secondary chips trigger layout recalculation on primary containers.",
+      "rootCause": "Primary and secondary layers shared flow layout instead of isolated absolute/frozen slots.",
+      "fixRef": "src/templates/shared/EditorialMotionPrimitives.tsx, AcademicKaraokeSubtitle (stableRegion=true)",
+      "preventionRule": "Isolate subtitles in fixed stableRegion slots and freeze primary card positions independently of secondary motion.",
+      "applicableCapabilities": [
+        "stable-layout-qa",
+        "karaoke-subtitle"
+      ],
+      "regressionTestRef": "scripts/title-stability-hardening.test.mjs#ST03,ST04",
+      "runtimeGate": "stable-layout-qa",
+      "lastVerifiedVersion": "2.3.0"
+    },
+    {
+      "id": "KI-032",
+      "title": "post-build-layout-drift: card width/height or position drifting after build completes",
+      "severity": "critical-technical",
+      "scope": "global",
+      "status": "fixed",
+      "symptom": "Content card bbox varies by >0.5px across frames in a supposed stable reading state.",
+      "rootCause": "Unbounded auto-sizing and un-snapped intermediate transforms persisted into reading hold.",
+      "fixRef": "scripts/production-quality-gates.mjs (auditStableLayoutAndJitter frameWindows check)",
+      "preventionRule": "Enforce <=0.5px position and dimension variance across stable reading frame windows.",
+      "applicableCapabilities": [
+        "stable-layout-qa"
+      ],
+      "regressionTestRef": "scripts/title-stability-hardening.test.mjs#ST01,ST02,WQ02",
+      "runtimeGate": "stable-layout-qa",
+      "lastVerifiedVersion": "2.3.0"
+    },
+    {
+      "id": "KI-033",
+      "title": "global-timeline-compression: rescaling 198.5s visual clock into 91.4s audio (2.17x fast-forward)",
+      "severity": "critical-technical",
+      "scope": "global",
+      "status": "fixed",
+      "symptom": "Animations play at ~2.17x speed and desync from narration & subtitles.",
+      "rootCause": "Proportional time warp `t = (realT / dur) * 198.5` reused stale 198.5s visual cues over a 91.4s voiceover.",
+      "fixRef": "scripts/production-quality-gates.mjs (GLOBAL_TIMELINE_COMPRESSION_FORBIDDEN), videos/2026-11-24-giai-ma-cau-truc-du-lieu-true/src/Video.tsx",
+      "preventionRule": "Use ONE canonical clock `const timeSec = frame / fps` and rebuild cues from real timeline.json alignment whenever audio changes.",
+      "applicableCapabilities": [
+        "canonical-timeline-qa"
+      ],
+      "regressionTestRef": "scripts/true-continuous-restoration.test.mjs#TC01,TC03",
+      "runtimeGate": "canonical-timeline-qa",
+      "lastVerifiedVersion": "2.4.0"
+    },
+    {
+      "id": "KI-034",
+      "title": "percentage-based-narration-scheduling: using dur * 0.20..0.84 instead of real narration alignment",
+      "severity": "critical-technical",
+      "scope": "global",
+      "status": "fixed",
+      "symptom": "Chart switches from Bars to Histogram at 17s while narrator is still explaining Group B & C (18-24.5s).",
+      "rootCause": "Phase boundaries calculated as arbitrary fractions of total video duration instead of aligned word timestamps.",
+      "fixRef": "scripts/production-quality-gates.mjs (PERCENTAGE_BASED_NARRATION_TIMING), videos/2026-11-24-chart-production-true/src/Video.tsx",
+      "preventionRule": "Derive all narrated visual beats from actual word-level alignment timestamps in public/timeline.json.",
+      "applicableCapabilities": [
+        "canonical-timeline-qa"
+      ],
+      "regressionTestRef": "scripts/true-continuous-restoration.test.mjs#TC05,TC06",
+      "runtimeGate": "canonical-timeline-qa",
+      "lastVerifiedVersion": "2.4.0"
+    },
+    {
+      "id": "KI-035",
+      "title": "slideshow-crossfade-disguised-as-continuous: full-content layerAlpha fade swaps on fixed backdrop",
+      "severity": "quality-regression",
+      "scope": "continuous-canvas",
+      "status": "fixed",
+      "symptom": "Video feels like a crossfade slideshow because each phase fades out entirely before the next appears.",
+      "rootCause": "Independent full-screen stage containers faded via uniform `layerAlpha` with zero persistent context or object handoff.",
+      "fixRef": "scripts/production-quality-gates.mjs (SLIDESHOW_CROSSFADE_DISGUISED_AS_CONTINUOUS), videos/2026-11-24-chart-production-true/src/Video.tsx",
+      "preventionRule": "Preserve persistent analytical context/series identity and use spatial docking, focus condense, and object-level handoffs.",
+      "applicableCapabilities": [
+        "continuous-canvas",
+        "canonical-timeline-qa"
+      ],
+      "regressionTestRef": "scripts/true-continuous-restoration.test.mjs#TC08,TC09",
+      "runtimeGate": "canonical-timeline-qa",
+      "lastVerifiedVersion": "2.4.0"
+    },
+    {
+      "id": "KI-036",
+      "title": "unauthorized-automatic-sfx: tech-ping.wav & cursor-click.wav playing in narration-only workflow",
+      "severity": "critical-technical",
+      "scope": "global",
+      "status": "fixed",
+      "symptom": "Unrequested ping and click sounds play on content transitions.",
+      "rootCause": "Hardcoded SFX_CUES array and stale audio.txt='sfx' carried over into new video renders.",
+      "fixRef": "scripts/production-quality-gates.mjs (UNAUTHORIZED_SFX_IN_NARRATION_ONLY_JOB), audio.txt='voice-only'",
+      "preventionRule": "Default every new job and template to narration-only (voice-only); block SFX/BGM references unless explicitly requested.",
+      "applicableCapabilities": [
+        "audio-policy-qa"
+      ],
+      "regressionTestRef": "scripts/true-continuous-restoration.test.mjs#TC10,TC11,TC12",
+      "runtimeGate": "audio-policy-qa",
+      "lastVerifiedVersion": "2.4.0"
+    },
+    {
+      "id": "KI-037",
+      "title": "stale-timeline-reuse: reusing old alignment after audio regeneration",
+      "severity": "critical-technical",
+      "scope": "global",
+      "status": "fixed",
+      "symptom": "Subtitles or visual cues drift from newly generated voiceover.",
+      "rootCause": "Missing duration drift check between public/timeline.json and decoded public/voice.mp3.",
+      "fixRef": "scripts/production-quality-gates.mjs (STALE_AUDIO_TIMELINE_MISMATCH)",
+      "preventionRule": "Verify timeline.json end timestamp matches decoded voice.mp3 within 1.5s before render.",
+      "applicableCapabilities": [
+        "canonical-timeline-qa"
+      ],
+      "regressionTestRef": "scripts/true-continuous-restoration.test.mjs#TC02,TC04",
+      "runtimeGate": "canonical-timeline-qa",
+      "lastVerifiedVersion": "2.4.0"
+    },
+    {
+      "id": "KI-038",
+      "title": "Karaoke duplicate key leaves stale Vietnamese glyphs",
+      "severity": "critical-technical",
+      "scope": "global",
+      "status": "fixed",
+      "symptom": "Frame 2724 showed đophần after caption-89.",
+      "rootCause": "Two words shared start=89.705505, creating duplicate React keys and orphaning đo on cue replacement.",
+      "fixRef": "src/motion/ContinuousCaptions.tsx",
+      "preventionRule": "Key words by positional identity inside a cue, replace the old cue subtree, and compare rendered lines against aligned text.",
+      "applicableCapabilities": [
+        "editorial-typography",
+        "karaoke-subtitle"
+      ],
+      "regressionTestRef": "scripts/text-rendering-quality.test.mjs",
+      "runtimeGate": "text-rendering-qa",
+      "lastVerifiedVersion": "2026-11-25"
+    },
+    {
+      "id": "KI-039",
+      "title": "Stable text layout reported without runtime samples",
+      "severity": "critical-technical",
+      "scope": "global",
+      "status": "fixed",
+      "symptom": "Stable Layout QA showed PASS with checkedWindows=0.",
+      "rootCause": "The count was not part of status selection or cache state.",
+      "fixRef": "scripts/production-quality-gates.mjs",
+      "preventionRule": "Use NO_DATA for absent measurement windows and include measurements and gate implementation in cache fingerprints.",
+      "applicableCapabilities": [
+        "editorial-typography",
+        "karaoke-subtitle"
+      ],
+      "regressionTestRef": "scripts/text-rendering-quality.test.mjs",
+      "runtimeGate": "stable-layout-qa",
+      "lastVerifiedVersion": "2026-11-25"
+    },
+    {
+      "id": "KI-040",
+      "title": "Full-plate opacity crossfade overlaps unrelated diagrams during transitions",
+      "severity": "critical-visual",
+      "scope": "global",
+      "status": "fixed",
+      "symptom": "In 2026-11-25-du-lieu-sach-spss-van-fail (~150s), rendering <g opacity={1-enter}><Plate prev/></g> simultaneously with <g opacity={enter}><Plate curr/></g> caused two full diagrams to collide mid-frame and felt like a slideshow dissolve.",
+      "rootCause": "Story.tsx crossfaded entire full-stage plates instead of performing a clean non-overlapping exit/condensation before building the next visual action.",
+      "fixRef": "scripts/production-quality-gates.mjs#auditActiveMotionAndSlideshow",
+      "preventionRule": "Never crossfade two full-stage plates with overlapping opacity={1-enter}/opacity={enter}; exit or condense outgoing graphics cleanly before entering the next state, or morph persistent objects in place.",
+      "applicableCapabilities": [
+        "continuous-canvas",
+        "free-composition",
+        "primary-motion"
+      ],
+      "regressionTestRef": "scripts/active-motion-paradigm.test.mjs#AM01",
+      "runtimeGate": "active-motion-qa",
+      "lastVerifiedVersion": "2.5.0"
+    },
+    {
+      "id": "KI-041",
+      "title": "Universal 0.33s reveal multiplier (* 3) compresses illustrations into pop-then-freeze slides",
+      "severity": "critical-motion",
+      "scope": "global",
+      "status": "fixed",
+      "symptom": "In 2026-11-25-spss-hay-smartpls, p=(j)=>clamp((time-phase.times[j])*3) forced every illustration beat to finish in 0.33s and then freeze statically for the remainder of the narration.",
+      "rootCause": "A single hard-coded *3 multiplier replaced semantic motion durations (0.8-2.2s) and continuous state progression.",
+      "fixRef": "scripts/production-quality-gates.mjs#auditActiveMotionAndSlideshow",
+      "preventionRule": "Use semantic motion durations (0.8-2.2s) with smooth cubic easing and continuous narration-synced state progression instead of a universal *3 (0.33s) reveal.",
+      "applicableCapabilities": [
+        "continuous-canvas",
+        "primary-motion",
+        "data-motion"
+      ],
+      "regressionTestRef": "scripts/active-motion-paradigm.test.mjs#AM02",
+      "runtimeGate": "active-motion-qa",
+      "lastVerifiedVersion": "2.5.0"
+    },
+    {
+      "id": "KI-042",
+      "title": "Abrupt 1-frame coordinate teleport on persistent data points breaks visual continuity",
+      "severity": "critical-motion",
+      "scope": "global",
+      "status": "fixed",
+      "symptom": "In 2026-11-25-spss-hay-smartpls, the 24-point group snapped instantaneously between Grid, Cronbach alpha, EFA clusters, Pearson scatter, and Regression line on a single frame.",
+      "rootCause": "Discrete `if (step === 2) { x = ...; y = ... }` branching replaced interpolated target-state trajectories.",
+      "fixRef": "scripts/production-quality-gates.mjs#auditActiveMotionAndSlideshow",
+      "preventionRule": "Interpolate persistent object coordinates, radii, and colors smoothly across states with eased progress; never snap coordinates in 1 frame.",
+      "applicableCapabilities": [
+        "continuous-canvas",
+        "persistent-object",
+        "data-motion"
+      ],
+      "regressionTestRef": "scripts/active-motion-paradigm.test.mjs#AM03",
+      "runtimeGate": "active-motion-qa",
+      "lastVerifiedVersion": "2.5.0"
+    },
+    {
+      "id": "KI-043",
+      "title": "QA source-entry bypass on Story.tsx videos caused identical inputDigest and false PASS",
+      "severity": "critical-technical",
+      "scope": "global",
+      "status": "fixed",
+      "symptom": "Both 2026-11-25-du-lieu-sach-spss-van-fail and 2026-11-25-spss-hay-smartpls produced identical inputDigest hashes and overall status=PASS while continuous-canvas-bypass-guard=NOT_RUN and title-qa=NO_DATA.",
+      "rootCause": "production-quality-gates.mjs only looked for src/Video.tsx and ignored src/Story.tsx, src/Graphics.tsx, and config/chart-resolved.json, allowing sourceHash=null collisions.",
+      "fixRef": "scripts/production-quality-gates.mjs#resolveVideoSourceGraph",
+      "preventionRule": "Collect the full src/*.{tsx,ts} graph plus video slug and plan/timeline digests for QA and cache keys; fail closed with PARTIAL (readyBlocked=true) if mandatory source gates are NOT_RUN or NO_DATA.",
+      "applicableCapabilities": [
+        "continuous-canvas",
+        "qa-evidence-cache",
+        "template-identity"
+      ],
+      "regressionTestRef": "scripts/active-motion-paradigm.test.mjs#AM04,AM05",
+      "runtimeGate": "active-motion-qa",
+      "lastVerifiedVersion": "2.5.0"
+    },
+    {
+      "id": "KI-044",
+      "title": "Scaled-down SVG Sheet subcomponents produce unreadable <12px effective font sizes",
+      "severity": "high-visual",
+      "scope": "global",
+      "status": "fixed",
+      "symptom": "In 2026-11-25-du-lieu-sach-spss-van-fail, <Sheet scale={0.34}> rendered <T size={27}> inside scale(0.34), yielding ~9.54px effective font and 155 tiny-text QA warnings.",
+      "rootCause": "Header text inside a reusable SVG card component was rendered unconditionally regardless of parent transform scale.",
+      "fixRef": "videos/2026-11-25-du-lieu-sach-spss-van-fail-active/src/Graphics.tsx",
+      "preventionRule": "Guard text inside scaled SVG components (e.g. only render header labels when scale >= 0.6) so post-transform effective font size stays readable (>= 14px).",
+      "applicableCapabilities": [
+        "editorial-typography",
+        "free-composition"
+      ],
+      "regressionTestRef": "scripts/active-motion-paradigm.test.mjs#AM06",
+      "runtimeGate": "text-rendering-qa",
+      "lastVerifiedVersion": "2.5.0"
+    },
+    {
+      "id": "KI-045",
+      "title": "Uncompacted engineering knowledge brief inflated per-video context to 38.8KB",
+      "severity": "medium-performance",
+      "scope": "global",
+      "status": "fixed",
+      "symptom": "production-workflow-trace.json recorded relevantIssues=39 and contextBytes=38884 on every video check.",
+      "rootCause": "loadKnowledgeBrief() serialized full prose objects for every matching issue instead of compact {id, gate, rule} tuples.",
+      "fixRef": "scripts/engineering-knowledge.mjs#loadKnowledgeBrief",
+      "preventionRule": "Emit compact {id, gate, rule} entries in loadKnowledgeBrief() to keep runtime knowledge context under 14KB while preserving every invariant.",
+      "applicableCapabilities": [
+        "template-identity",
+        "qa-evidence-cache"
+      ],
+      "regressionTestRef": "scripts/active-motion-paradigm.test.mjs#AM07",
+      "runtimeGate": "template-identity-guard",
+      "lastVerifiedVersion": "2.5.0"
+    },
+    {
+      "id": "KI-046",
+      "title": "Node text overflowed fixed-width SVG container ('Bộ dữ liệu khảo sát')",
+      "severity": "critical-visual",
+      "scope": "global",
+      "status": "fixed",
+      "symptom": "Node label 'Bộ dữ liệu khảo sát' at 34px bold Times New Roman protruded past both left and right borders of its fixed 260px rect.",
+      "rootCause": "Hardcoded fixed rect width ignored proportional Vietnamese text width and padding.",
+      "fixRef": "src/templates/shared/TextContainment.tsx#FittedSvgBox",
+      "preventionRule": "Size node/card containers dynamically via FittedSvgBox / computeContainedBox using font-aware proportional measurement and role-specific padding; verify with text-containment-qa.",
+      "applicableCapabilities": [
+        "editorial-typography",
+        "free-composition",
+        "continuous-canvas"
+      ],
+      "regressionTestRef": "scripts/cinematic-containment.test.mjs#CC01",
+      "runtimeGate": "text-containment-qa",
+      "lastVerifiedVersion": "2.6.0"
+    },
+    {
+      "id": "KI-047",
+      "title": "Annotation pill background narrower than label spilled white text onto cream paper ('Tăng liên tục: 42 → 84 điểm')",
+      "severity": "critical-visual",
+      "scope": "global",
+      "status": "fixed",
+      "symptom": "Callout text 'Tăng liên tục: 42 → 84 điểm' (30px bold) extended past its 290px coral pill background, leaving white glyphs unreadable on light cream background.",
+      "rootCause": "Fixed pill width=290 was authored without measuring actual text width + horizontal padding.",
+      "fixRef": "src/templates/shared/TextContainment.tsx#FittedSvgBox",
+      "preventionRule": "Render badges, callouts, and chart annotations via FittedSvgBox (or computeContainedBox) so contrast backgrounds always enclose text with balanced horizontal/vertical padding.",
+      "applicableCapabilities": [
+        "editorial-typography",
+        "data-motion",
+        "continuous-canvas"
+      ],
+      "regressionTestRef": "scripts/cinematic-containment.test.mjs#CC02",
+      "runtimeGate": "text-containment-qa",
+      "lastVerifiedVersion": "2.6.0"
+    },
+    {
+      "id": "KI-048",
+      "title": "Runtime Chromium TEXT_QA checked canvas bounds but not text-to-container containment",
+      "severity": "high-technical",
+      "scope": "global",
+      "status": "fixed",
+      "symptom": "TEXT_QA returned PASS even when SVG text overflowed its enclosing node or badge rect.",
+      "rootCause": "dom-layout-verify.mjs measured text boxes against viewport edges but did not compare [data-containment-text] against [data-containment-box].",
+      "fixRef": "scripts/dom-layout-verify.mjs#auditRenderedTypography",
+      "preventionRule": "Extract [data-containment-role] container/text pairs across sampled Chromium motion frames and fail TEXT_QA on RUNTIME_TEXT_OVERFLOW.",
+      "applicableCapabilities": [
+        "editorial-typography",
+        "geometry-qa"
+      ],
+      "regressionTestRef": "scripts/cinematic-containment.test.mjs#CC03",
+      "runtimeGate": "text-containment-qa",
+      "lastVerifiedVersion": "2.6.0"
+    },
+    {
+      "id": "KI-049",
+      "title": "Static source audits alone missed long primary-stage visual stalls in rendered MP4s",
+      "severity": "high-motion",
+      "scope": "global",
+      "status": "fixed",
+      "symptom": "Videos could pass static source gates while leaving primary visual content frozen for >3.5s while only subtitles changed.",
+      "rootCause": "No post-render primary-region frame-difference analyzer existed to separate subtitle motion from primary visual activity.",
+      "fixRef": "scripts/text-containment-qa.mjs#analyzeMp4MotionCoverage",
+      "preventionRule": "Run analyzeMp4MotionCoverage() on final MP4s (masking bottom subtitle band) to verify continuous primary-stage visual development and flag unintended stalls.",
+      "applicableCapabilities": [
+        "continuous-canvas",
+        "primary-motion"
+      ],
+      "regressionTestRef": "scripts/cinematic-containment.test.mjs#CC05",
+      "runtimeGate": "active-motion-qa",
+      "lastVerifiedVersion": "2.6.0"
+    },
+    {
+      "id": "KI-050",
+      "title": "Illustrated Paper Clean (Clear) used handwritten Segoe Print on main/section titles instead of Times New Roman",
+      "severity": "high-visual",
+      "scope": "template:creative/illustrated-paper-clean",
+      "status": "fixed",
+      "symptom": "2026-11-26-clear-cinematic rendered 'Ba bước kiểm tra dữ liệu sạch' in Segoe Print handwritten font.",
+      "rootCause": "tokens.ts set PAPER_FONTS.hand to Segoe Print and illustrated-paper-clean.json declared editorialTitleFont='Segoe Print'.",
+      "fixRef": "src/templates/creative/illustrated-paper-clean/tokens.ts",
+      "preventionRule": "Main and section titles across Chart, Model, Synthetic, and Illustrated Paper Clean default to Times New Roman; block handwritten title fonts via title-font-qa.",
+      "applicableCapabilities": [
+        "editorial-typography",
+        "continuous-canvas"
+      ],
+      "regressionTestRef": "scripts/four-template-refinement.test.mjs#FT02,FT03",
+      "runtimeGate": "title-font-qa",
+      "lastVerifiedVersion": "2.7.0"
+    },
+    {
+      "id": "KI-051",
+      "title": "Template alias ambiguity when user specifies Clear or Clean",
+      "severity": "medium-technical",
+      "scope": "global",
+      "status": "fixed",
+      "symptom": "Resolving 'clear' or 'clean' could fail manifest lookup or risk creating a duplicate template.",
+      "rootCause": "capability-resolver.mjs matched only exact templateId/filename without an alias map.",
+      "fixRef": "scripts/capability-resolver.mjs#resolveTemplateAlias",
+      "preventionRule": "Resolve clear/clean/creative-illustrated-paper-clean directly to creative/illustrated-paper-clean via resolveTemplateAlias() and manifest aliases.",
+      "applicableCapabilities": [
+        "template-identity"
+      ],
+      "regressionTestRef": "scripts/four-template-refinement.test.mjs#FT01",
+      "runtimeGate": "template-identity-guard",
+      "lastVerifiedVersion": "2.7.0"
+    },
+    {
+      "id": "KI-052",
+      "title": "dom-layout-verify.mjs Remotion shim lacked Freeze and OffthreadVideo, causing Clear TEXT_QA NO_DATA",
+      "severity": "high-technical",
+      "scope": "global",
+      "status": "fixed",
+      "symptom": "2026-11-26-clear-cinematic logged [MP4:TEXT_QA] NO_DATA because Transitions.tsx and TutorialMedia.tsx import Freeze and OffthreadVideo.",
+      "rootCause": "remotionShimPlugin in dom-layout-verify.mjs did not export Freeze or OffthreadVideo stubs.",
+      "fixRef": "scripts/dom-layout-verify.mjs#remotionShimPlugin",
+      "preventionRule": "Keep remotionShimPlugin exports aligned with all Remotion primitives imported by installed templates so Chromium TEXT_QA observes real rendered fonts.",
+      "applicableCapabilities": [
+        "editorial-typography"
+      ],
+      "regressionTestRef": "scripts/four-template-refinement.test.mjs#FT05",
+      "runtimeGate": "text-rendering-qa",
+      "lastVerifiedVersion": "2.7.0"
+    },
+    {
+      "id": "KI-053",
+      "title": "Coding agent injected pencil-stroke SFX plan and mixed narration-with-sfx.wav into Synthetic video",
+      "severity": "critical-audio",
+      "scope": "global",
+      "status": "fixed",
+      "symptom": "2026-11-26-co-bien-trung-gian-process-hay-smartpls generated .work/pencil-cues.wav, mixed public/narration-with-sfx.wav, set audio.txt=sfx, and mounted <Audio src={staticFile('narration-with-sfx.wav')}/> in Story.tsx.",
+      "rootCause": "video.mjs allowed audioMode='sfx' (disabling muted visual render + voice.mp3 mux) and audio-policy-qa only checked SFX references when audioMode==='voice-only'.",
+      "fixRef": "scripts/video.mjs#L164-L174",
+      "preventionRule": "AUDIO: NARRATION ONLY. SFX and BGM are permanently removed from production; reject any audioMode !== 'voice-only', any SFX cue/plan, and any non-voice.mp3 audio track unconditionally.",
+      "applicableCapabilities": [
+        "mp4-pipeline",
+        "continuous-canvas"
+      ],
+      "regressionTestRef": "scripts/permanent-sfx-removal.test.mjs#PS01,PS02,PS03",
+      "runtimeGate": "audio-policy-qa",
+      "lastVerifiedVersion": "2.8.0"
+    },
+    {
+      "id": "KI-054",
+      "title": "System-owned SFX/BGM assets in public/assets/ enabled accidental SFX playback",
+      "severity": "high-audio",
+      "scope": "global",
+      "status": "fixed",
+      "symptom": "14 system-owned SFX/BGM files (cursor-click.wav, tech-ping.wav, and 12 BGM mp3s) remained on disk under public/assets/.",
+      "rootCause": "Prior narration-only updates only changed defaults without removing unused SFX/BGM assets and TransitionAudio SFX playback.",
+      "fixRef": "src/templates/creative/illustrated-paper-clean/TransitionAudio.tsx",
+      "preventionRule": "Keep public/assets/ free of system SFX/BGM files and keep PaperTransitionAudio strictly narration-only (returns null, rejects cues).",
+      "applicableCapabilities": [
+        "mp4-pipeline"
+      ],
+      "regressionTestRef": "scripts/permanent-sfx-removal.test.mjs#PS04,PS05",
+      "runtimeGate": "audio-policy-qa",
+      "lastVerifiedVersion": "2.8.0"
+    },
+    {
+      "id": "KI-055",
+      "title": "Rigid fixed-height SVG box and decorative divider wasted ~440px vertical space in Synthetic",
+      "severity": "high-visual",
+      "scope": "template:creative/synthetic",
+      "status": "fixed",
+      "symptom": "In 2026-11-26-50-mau-hay-500-mau (Phase 1, 15.5s), a fixed 920x820 SVG viewBox and decorative synth-baseline divider left ~440px of empty dead space above subtitles while squishing the funnel chart.",
+      "rootCause": "Stage container hardcoded top=290, height=980 with square-ish viewBox 0 0 920 820 and a static baseline divider instead of reclaiming available vertical space.",
+      "fixRef": "src/templates/shared/AdaptiveLayout.tsx#computeAdaptiveContentRegion",
+      "preventionRule": "Use adaptive content space (computeAdaptiveContentRegion + buildAdaptiveSvgProps). Reserve only necessary regions, reclaim unused vertical space smoothly, never stretch SVG, and protect title/subtitle safe areas.",
+      "applicableCapabilities": [
+        "continuous-canvas",
+        "free-composition"
+      ],
+      "regressionTestRef": "scripts/adaptive-canvas-layout.test.mjs#AC01,AC02,AC04",
+      "runtimeGate": "geometry-qa",
+      "lastVerifiedVersion": "2.9.0"
+    },
+    {
+      "id": "KI-056",
+      "title": "Synthetic single-visual composition stage capped default height at 860px inside 1250px content area",
+      "severity": "medium-visual",
+      "scope": "template:creative/synthetic",
+      "status": "fixed",
+      "symptom": "Single-visual Synthetic scenes without a theory block left ~390px of unused vertical margin around an 860px stage.",
+      "rootCause": "sceneLayout.ts hardcoded visualHeight() for composition visuals to 860px without considering available single-lane content height.",
+      "fixRef": "src/templates/creative/synthetic/sceneLayout.ts#visualHeight",
+      "preventionRule": "Allow single-lane composition visuals without an explicit stage.height to adaptively expand into available content height (up to 1180px) while preserving fixed-height compatibility for explicit scenes.",
+      "applicableCapabilities": [
+        "continuous-canvas",
+        "free-composition"
+      ],
+      "regressionTestRef": "scripts/adaptive-canvas-layout.test.mjs#AC05,AC06",
+      "runtimeGate": "geometry-qa",
+      "lastVerifiedVersion": "2.9.0"
+    }
+  ]
+}

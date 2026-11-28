@@ -1,0 +1,81 @@
+{
+  "version": "1.2.0",
+  "slug": "2026-11-24-giai-ma-cau-truc-du-lieu-true",
+  "templateId": "creative/synthetic",
+  "requestedMode": null,
+  "resolvedMode": "continuous-canvas",
+  "resolutionSource": "user-template-production-preference",
+  "cachePolicy": {
+    "policy": "auto",
+    "qaEvidenceCache": true,
+    "sceneAssetCache": false
+  },
+  "knowledgeLoaded": {
+    "relevantIssues": 37,
+    "contextBytes": 36523,
+    "historicalReportsLoaded": false
+  },
+  "cacheHit": false,
+  "inputDigest": "4b795712585fd85393f75492eb6f73279a0f600bbb81633c339c1ca071f0fda2",
+  "status": "PASS",
+  "readyBlocked": false,
+  "gates": [
+    {
+      "id": "orchestration-mode-resolution",
+      "stage": "Stage1-Preflight",
+      "status": "PASS",
+      "resolvedMode": "continuous-canvas",
+      "resolutionSource": "user-template-production-preference"
+    },
+    {
+      "id": "evidence-preflight",
+      "stage": "Stage1-Preflight",
+      "status": "NOT_APPLICABLE"
+    },
+    {
+      "id": "template-identity-guard",
+      "stage": "Stage2-SourcePreflight",
+      "status": "PASS",
+      "visualIdentity": "creative-illustrated-editorial",
+      "findings": []
+    },
+    {
+      "id": "continuous-canvas-bypass-guard",
+      "stage": "Stage2-SourcePreflight",
+      "status": "PASS",
+      "phaseBranches": 0,
+      "hasContentTransition": true,
+      "findings": []
+    },
+    {
+      "id": "title-qa",
+      "stage": "Stage3-VisualQA",
+      "status": "PASS",
+      "checkedTitles": 13,
+      "findings": []
+    },
+    {
+      "id": "stable-layout-qa",
+      "stage": "Stage3-VisualQA",
+      "status": "PASS",
+      "checkedWindows": 0,
+      "sourceChecked": true,
+      "findings": []
+    },
+    {
+      "id": "canonical-timeline-qa",
+      "stage": "Stage2-SourcePreflight",
+      "status": "PASS",
+      "findings": []
+    },
+    {
+      "id": "audio-policy-qa",
+      "stage": "Stage2-SourcePreflight",
+      "status": "PASS",
+      "audioMode": "voice-only",
+      "findings": []
+    }
+  ],
+  "blockingErrorCount": 0,
+  "elapsedMs": 36.42
+}

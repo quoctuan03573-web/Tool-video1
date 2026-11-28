@@ -1,0 +1,159 @@
+✖ Shared lifecycle is deterministic and retains stable object identities across semantic and technical phases (1.9625ms)
+✖ Handoff samples current position and velocity without reset during overlapping object updates (0.5826ms)
+✖ Lifetimes, duplicate IDs, invalid events, transitions, missing references and undeclared scales fail (0.3884ms)
+✖ Active-motion preflight rejects fade-only work, one-frame gaps, corrupt values and missing direction (0.4558ms)
+✔ Capabilities expose both modes while preserving scene-based default and refusing unavailable modes (334.0016ms)
+✖ Real compiler invalidates future clips for a persistent early edit, but only final clip for a late local object edit (15.6759ms)
+✖ Scientific fixture values, units, provenance and comparison remain exact across rendered state sampling (11.132ms)
+✔ Negative-only validator fixtures reject ignored-state/fade-only primary content and SVG viewbox clipping (21.8934ms)
+✔ aligned duplicate timestamps are valid, altered text or word order is detected (3.3722ms)
+Typography fixture evidence: C:\premium-workflow-create-video\premium-workflow-create-video\premium-text-to-video\.test-work\text-rendering-5MP8A6
+✔ real Chromium karaoke stays exact across duplicate timestamps and custom SVG reports distortion (6951.7267ms)
+✔ T01/T03/T07 protected parentheses, arbitrary terms and statistical notation (7.2339ms)
+✔ T02/T04/T05/T06/T08/T10 bounded font-aware layout, NFC, graphemes and safe failure (5.3025ms)
+✔ E01–E07 explicit semantic emphasis, ambiguity, unchanged line geometry (2.0271ms)
+✔ T09/E08 negative validators reject fragmentation, overflow, clipping, font, accidental color and unsafe contrast (2.7855ms)
+✖ F01/F02/F08 enabled template requires explicit title evidence; legacy remains opt-out (41.2288ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 8
+ℹ fail 7
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 7594.2012
+
+✖ failing tests:
+
+test at scripts\continuous-workspace.test.mjs:8:1
+✖ Shared lifecycle is deterministic and retains stable object identities across semantic and technical phases (1.9625ms)
+  Error: ENOENT: no such file or directory, open 'C:\premium-workflow-create-video\premium-workflow-create-video\premium-text-to-video\videos\2026-11-24-synthetic-continuous-canvas-acceptance\config\chart-resolved.json'
+      at Object.openSync (node:fs:559:18)
+      at Object.readFileSync (node:fs:443:35)
+      at plan (file:///C:/premium-workflow-create-video/premium-workflow-create-video/premium-text-to-video/scripts/continuous-workspace.test.mjs:7:32)
+      at TestContext.<anonymous> (file:///C:/premium-workflow-create-video/premium-workflow-create-video/premium-text-to-video/scripts/continuous-workspace.test.mjs:9:51)
+      at Test.runInAsyncScope (node:async_hooks:214:14)
+      at Test.run (node:internal/test_runner/test:1103:25)
+      at Test.start (node:internal/test_runner/test:1000:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17) {
+    errno: -4058,
+    code: 'ENOENT',
+    syscall: 'open',
+    path: 'C:\\premium-workflow-create-video\\premium-workflow-create-video\\premium-text-to-video\\videos\\2026-11-24-synthetic-continuous-canvas-acceptance\\config\\chart-resolved.json'
+  }
+
+test at scripts\continuous-workspace.test.mjs:12:1
+✖ Handoff samples current position and velocity without reset during overlapping object updates (0.5826ms)
+  Error: ENOENT: no such file or directory, open 'C:\premium-workflow-create-video\premium-workflow-create-video\premium-text-to-video\videos\2026-11-24-synthetic-continuous-canvas-acceptance\config\chart-resolved.json'
+      at Object.openSync (node:fs:559:18)
+      at Object.readFileSync (node:fs:443:35)
+      at plan (file:///C:/premium-workflow-create-video/premium-workflow-create-video/premium-text-to-video/scripts/continuous-workspace.test.mjs:7:32)
+      at TestContext.<anonymous> (file:///C:/premium-workflow-create-video/premium-workflow-create-video/premium-text-to-video/scripts/continuous-workspace.test.mjs:13:10)
+      at Test.runInAsyncScope (node:async_hooks:214:14)
+      at Test.run (node:internal/test_runner/test:1103:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:785:18)
+      at Test.postRun (node:internal/test_runner/test:1232:19)
+      at Test.run (node:internal/test_runner/test:1160:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3) {
+    errno: -4058,
+    code: 'ENOENT',
+    syscall: 'open',
+    path: 'C:\\premium-workflow-create-video\\premium-workflow-create-video\\premium-text-to-video\\videos\\2026-11-24-synthetic-continuous-canvas-acceptance\\config\\chart-resolved.json'
+  }
+
+test at scripts\continuous-workspace.test.mjs:15:1
+✖ Lifetimes, duplicate IDs, invalid events, transitions, missing references and undeclared scales fail (0.3884ms)
+  Error: ENOENT: no such file or directory, open 'C:\premium-workflow-create-video\premium-workflow-create-video\premium-text-to-video\videos\2026-11-24-synthetic-continuous-canvas-acceptance\config\chart-resolved.json'
+      at Object.openSync (node:fs:559:18)
+      at Object.readFileSync (node:fs:443:35)
+      at plan (file:///C:/premium-workflow-create-video/premium-workflow-create-video/premium-text-to-video/scripts/continuous-workspace.test.mjs:7:32)
+      at TestContext.<anonymous> (file:///C:/premium-workflow-create-video/premium-workflow-create-video/premium-text-to-video/scripts/continuous-workspace.test.mjs:16:242)
+      at Test.runInAsyncScope (node:async_hooks:214:14)
+      at Test.run (node:internal/test_runner/test:1103:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:785:18)
+      at Test.postRun (node:internal/test_runner/test:1232:19)
+      at Test.run (node:internal/test_runner/test:1160:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:785:7) {
+    errno: -4058,
+    code: 'ENOENT',
+    syscall: 'open',
+    path: 'C:\\premium-workflow-create-video\\premium-workflow-create-video\\premium-text-to-video\\videos\\2026-11-24-synthetic-continuous-canvas-acceptance\\config\\chart-resolved.json'
+  }
+
+test at scripts\continuous-workspace.test.mjs:18:1
+✖ Active-motion preflight rejects fade-only work, one-frame gaps, corrupt values and missing direction (0.4558ms)
+  Error: ENOENT: no such file or directory, open 'C:\premium-workflow-create-video\premium-workflow-create-video\premium-text-to-video\videos\2026-11-24-synthetic-continuous-canvas-acceptance\config\chart-resolved.json'
+      at Object.openSync (node:fs:559:18)
+      at Object.readFileSync (node:fs:443:35)
+      at plan (file:///C:/premium-workflow-create-video/premium-workflow-create-video/premium-text-to-video/scripts/continuous-workspace.test.mjs:7:32)
+      at TestContext.<anonymous> (file:///C:/premium-workflow-create-video/premium-workflow-create-video/premium-text-to-video/scripts/continuous-workspace.test.mjs:19:74)
+      at Test.runInAsyncScope (node:async_hooks:214:14)
+      at Test.run (node:internal/test_runner/test:1103:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:785:18)
+      at Test.postRun (node:internal/test_runner/test:1232:19)
+      at Test.run (node:internal/test_runner/test:1160:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:785:7) {
+    errno: -4058,
+    code: 'ENOENT',
+    syscall: 'open',
+    path: 'C:\\premium-workflow-create-video\\premium-workflow-create-video\\premium-text-to-video\\videos\\2026-11-24-synthetic-continuous-canvas-acceptance\\config\\chart-resolved.json'
+  }
+
+test at scripts\continuous-workspace.test.mjs:27:1
+✖ Real compiler invalidates future clips for a persistent early edit, but only final clip for a late local object edit (15.6759ms)
+  Error: ENOENT: no such file or directory, open 'C:\premium-workflow-create-video\premium-workflow-create-video\premium-text-to-video\videos\2026-11-24-synthetic-continuous-canvas-acceptance\config\chart-resolved.json'
+      at Object.openSync (node:fs:559:18)
+      at Object.readFileSync (node:fs:443:35)
+      at plan (file:///C:/premium-workflow-create-video/premium-workflow-create-video/premium-text-to-video/scripts/continuous-workspace.test.mjs:7:32)
+      at TestContext.<anonymous> (file:///C:/premium-workflow-create-video/premium-workflow-create-video/premium-text-to-video/scripts/continuous-workspace.test.mjs:28:51)
+      at Test.runInAsyncScope (node:async_hooks:214:14)
+      at Test.run (node:internal/test_runner/test:1103:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:785:18)
+      at Test.postRun (node:internal/test_runner/test:1232:19)
+      at Test.run (node:internal/test_runner/test:1160:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:785:7) {
+    errno: -4058,
+    code: 'ENOENT',
+    syscall: 'open',
+    path: 'C:\\premium-workflow-create-video\\premium-workflow-create-video\\premium-text-to-video\\videos\\2026-11-24-synthetic-continuous-canvas-acceptance\\config\\chart-resolved.json'
+  }
+
+test at scripts\continuous-workspace.test.mjs:34:1
+✖ Scientific fixture values, units, provenance and comparison remain exact across rendered state sampling (11.132ms)
+  Error: ENOENT: no such file or directory, open 'C:\premium-workflow-create-video\premium-workflow-create-video\premium-text-to-video\videos\2026-11-24-chart-continuous-canvas-acceptance\config\chart-resolved.json'
+      at Object.openSync (node:fs:559:18)
+      at Object.readFileSync (node:fs:443:35)
+      at plan (file:///C:/premium-workflow-create-video/premium-workflow-create-video/premium-text-to-video/scripts/continuous-workspace.test.mjs:7:32)
+      at TestContext.<anonymous> (file:///C:/premium-workflow-create-video/premium-workflow-create-video/premium-text-to-video/scripts/continuous-workspace.test.mjs:35:10)
+      at Test.runInAsyncScope (node:async_hooks:214:14)
+      at Test.run (node:internal/test_runner/test:1103:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:785:18)
+      at Test.postRun (node:internal/test_runner/test:1232:19)
+      at Test.run (node:internal/test_runner/test:1160:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:785:7) {
+    errno: -4058,
+    code: 'ENOENT',
+    syscall: 'open',
+    path: 'C:\\premium-workflow-create-video\\premium-workflow-create-video\\premium-text-to-video\\videos\\2026-11-24-chart-continuous-canvas-acceptance\\config\\chart-resolved.json'
+  }
+
+test at scripts\title-quality.test.mjs:27:1
+✖ F01/F02/F08 enabled template requires explicit title evidence; legacy remains opt-out (41.2288ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(enabled.failedGates.includes('titleTypographyPass'))
+  
+      at TestContext.<anonymous> (file:///C:/premium-workflow-create-video/premium-workflow-create-video/premium-text-to-video/scripts/title-quality.test.mjs:28:105)
+      at Test.runInAsyncScope (node:async_hooks:214:14)
+      at Test.run (node:internal/test_runner/test:1103:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:785:18)
+      at Test.postRun (node:internal/test_runner/test:1232:19)
+      at Test.run (node:internal/test_runner/test:1160:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:785:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

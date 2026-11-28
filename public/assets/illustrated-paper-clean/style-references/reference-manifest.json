@@ -1,0 +1,41 @@
+{
+  "purpose": "Internal reusable style guidance; no on-screen source or AI labels",
+  "assets": [
+    {
+      "file": "house-car-reference.png",
+      "kind": "user-supplied-style-reference",
+      "role": "Reusable style reference only; never a mandatory video subject or automatic video asset",
+      "sha256": "028f28b280cebd85f01028d4e397040fcefff855186082a7c8768a8450f9e019",
+      "source": "codex-clipboard-9d5b0bde-4a6a-4d3e-aee1-7500829e3f97.png"
+    },
+    {
+      "file": "opening-layout-reference.png",
+      "kind": "user-supplied-style-reference",
+      "role": "Reusable style reference only; never a mandatory video subject or automatic video asset",
+      "sha256": "e725add19e62cc6efeb7d4b56da08b92d1274e0e2a7bac3aa96d8b5351a4727d",
+      "source": "codex-clipboard-874a82b5-0f80-4fe6-8928-15cc1964fa50.png"
+    },
+    {
+      "file": "car-people-reference.png",
+      "kind": "user-supplied-style-reference",
+      "role": "Reusable style reference only; never a mandatory video subject or automatic video asset",
+      "sha256": "54c2f50e33c10efc4703e50bab1e6dd9f111a7d774d3a02de8c41c66293116b4",
+      "source": "codex-clipboard-6a081888-9b95-4a80-9102-c9f087394393.png"
+    },
+    {
+      "file": "research-colored-sketch-sample.png",
+      "kind": "ai-generated",
+      "role": "Reusable style reference only; never a mandatory video subject or automatic video asset",
+      "sha256": "75c28f26be488e9c3736f4adaa83f5be4026a0b91fb984f8b385f1e146d2c795",
+      "source": "Generated in this template update with built-in image_gen",
+      "tool": "image_gen.imagegen",
+      "model": null,
+      "prompt": "Use case: illustration-story. Generate a NEW style demonstration for a clean educational video template, using the attached house-and-car and car-with-people images ONLY as drawing-style references. Do not reproduce their text, logos, UI, subjects or exact composition. Subject: a contemporary Vietnamese university researcher seated at a simple bright desk, studying blank questionnaire sheets next to an open modern slim laptop with a plain unmarked screen; a pencil in hand. The subject should convey thoughtful research and data consultation without a literal chart or any numerical claims. Style: a fairly realistic, delicately hand-drawn colored sketch, fine crisp graphite/ink contour lines, light natural colored-pencil and restrained watercolor shading localized INSIDE the objects. Correct natural anatomy, contemporary clothing and equipment. Natural skin, silver laptop, subtle dark-blue clothing. Isolated on a clean neutral WHITE background with a tiny soft contact shadow under the desk, ample white negative space around the entire group. Preserve material realism like the reference car, with visible sketch linework rather than photoreal photography or flat vector clipart. Do not tint the background or the whole illustration yellow/brown. No parchment, aged paper, sepia filter, paper stains, vintage hardware, dark old library, decorative sketch border, sci-fi holograms, fake SPSS/SmartPLS interface, diagrams, charts, numbers, text, logos, watermark, captions, or writing hand overlay. Single coherent illustration, medium-wide composition, all main objects fully visible. Text will be added separately by video code.",
+      "referenceAssets": [
+        "house-car-reference.png",
+        "car-people-reference.png"
+      ],
+      "recordedAt": "2026-10-14T22:35:41.727Z"
+    }
+  ]
+}

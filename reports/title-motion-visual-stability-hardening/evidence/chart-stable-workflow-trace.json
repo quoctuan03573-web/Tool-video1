@@ -1,0 +1,68 @@
+{
+  "version": "1.1.1",
+  "slug": "2026-11-24-chart-production-stable",
+  "templateId": "creative/template-chart",
+  "requestedMode": null,
+  "resolvedMode": "continuous-canvas",
+  "resolutionSource": "user-template-production-preference",
+  "cachePolicy": {
+    "policy": "auto",
+    "qaEvidenceCache": true,
+    "sceneAssetCache": false
+  },
+  "knowledgeLoaded": {
+    "relevantIssues": 30,
+    "contextBytes": 29677,
+    "historicalReportsLoaded": false
+  },
+  "cacheHit": false,
+  "inputDigest": "f25890955d35d25669a9e63c5a7d53ab33c4531af60e33c6e59ad259cf793a4c",
+  "status": "PASS",
+  "readyBlocked": false,
+  "gates": [
+    {
+      "id": "orchestration-mode-resolution",
+      "stage": "Stage1-Preflight",
+      "status": "PASS",
+      "resolvedMode": "continuous-canvas",
+      "resolutionSource": "user-template-production-preference"
+    },
+    {
+      "id": "evidence-preflight",
+      "stage": "Stage1-Preflight",
+      "status": "NOT_APPLICABLE"
+    },
+    {
+      "id": "template-identity-guard",
+      "stage": "Stage2-SourcePreflight",
+      "status": "PASS",
+      "visualIdentity": "analytical-data-editorial",
+      "findings": []
+    },
+    {
+      "id": "continuous-canvas-bypass-guard",
+      "stage": "Stage2-SourcePreflight",
+      "status": "PASS",
+      "phaseBranches": 0,
+      "hasContentTransition": false,
+      "findings": []
+    },
+    {
+      "id": "title-qa",
+      "stage": "Stage3-VisualQA",
+      "status": "PASS",
+      "checkedTitles": 6,
+      "findings": []
+    },
+    {
+      "id": "stable-layout-qa",
+      "stage": "Stage3-VisualQA",
+      "status": "PASS",
+      "checkedWindows": 0,
+      "sourceChecked": true,
+      "findings": []
+    }
+  ],
+  "blockingErrorCount": 0,
+  "elapsedMs": 23.89
+}

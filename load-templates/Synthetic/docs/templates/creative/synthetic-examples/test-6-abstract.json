@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 2,
+  "template": "creative/synthetic",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "facts": [
+    {"id": "focus_gain", "label": "Mức tăng năng lượng tập trung", "value": 82, "unit": "%", "decimals": 0, "kind": "synthetic", "synthetic": true, "source": "Test 6 Abstract concept visual metaphor"},
+    {"id": "alpha", "label": "Chỉ số ổn định tư duy", "value": 0.88, "decimals": 2, "kind": "synthetic", "synthetic": true, "source": "Test 6 Abstract concept visual metaphor"},
+    {"id": "threshold", "label": "Ngưỡng ổn định chuẩn", "value": 0.70, "decimals": 2, "kind": "synthetic", "synthetic": true, "source": "Test 6 Abstract concept visual metaphor"}
+  ],
+  "publication": {
+    "audience": "demo",
+    "syntheticContext": {"channel": "narration", "text": "Ẩn dụ chuyển hóa nhiễu loạn thành năng lượng tập trung đạt mức 82 phần trăm."}
+  },
+  "scenes": [
+    {
+      "id": "abstract-entropy-chaos",
+      "start": 0,
+      "duration": 5.0,
+      "title": "CHUYỂN HÓA NHIỄU LOẠN THÀNH TRẬT TỰ",
+      "evidence": "synthetic",
+      "narration": {
+        "kind": "authored-demo",
+        "text": "Ẩn dụ chuyển hóa nhiễu loạn thành năng lượng tập trung đạt mức 82 phần trăm: khi tâm trí rối bời đi qua bộ lọc, hỗn độn biến đổi thành lá chắn vững vàng."
+      },
+      "director": {
+        "coreMeaning": "Biến đổi trạng thái hỗn loạn thành cấu trúc trật tự bằng ẩn dụ vật thể và path morphing",
+        "visualIntent": "Card-free FreeComposition mixing Balance Scale, Geometric Morph Node and Energy Idea",
+        "rationale": "Sử dụng morph hình học thật thay vì chỉ nhảy hình.",
+        "beats": [
+          {"at": 0.25, "action": "reveal", "reveal": ["chaos-scale", "morph-core"], "why": "Cân bằng giữa áp lực nhiễu và tâm biến đổi"},
+          {"at": 1.6, "action": "transform", "reveal": ["morph-core", "idea-bulb"], "why": "Hình tròn biến đổi hình học thành chiếc khiên tập trung"},
+          {"at": 3.2, "action": "resolve", "reveal": ["focus-marker"], "why": "Đạt ngưỡng tập trung 82%"}
+        ]
+      },
+      "visuals": [
+        {
+          "id": "chaos-free-stage",
+          "type": "composition",
+          "at": 0.1,
+          "stage": {
+            "height": 840,
+            "nodes": [
+              {"id": "chaos-scale", "kind": "object", "objectKind": "scale-balance", "text": "Áp lực nhiễu", "at": 0.2, "duration": 0.45, "layout": {"x": 40, "y": 50, "width": 250, "height": 270}},
+              {"id": "morph-core", "semanticId": "mind-core", "kind": "morph", "fromPath": "circle", "toPath": "shield", "morphAt": 1.0, "morphDuration": 1.5, "text": "Kết tinh trật tự", "fill": "#CBEAD6", "at": 0.7, "duration": 0.45, "layout": {"x": 343, "y": 50, "width": 250, "height": 270}},
+              {"id": "idea-bulb", "kind": "object", "objectKind": "lightbulb", "text": "Ý tưởng sáng tỏ", "badge": "Eureka!", "at": 1.8, "duration": 0.45, "layout": {"x": 646, "y": 50, "width": 250, "height": 270}},
+              {"id": "arr-a", "kind": "arrow", "from": "chaos-scale", "to": "morph-core", "at": 1.05, "duration": 0.45, "stroke": "#BC623D"},
+              {"id": "arr-b", "kind": "arrow", "from": "morph-core", "to": "idea-bulb", "at": 2.25, "duration": 0.45, "stroke": "#17665D"},
+              {"id": "focus-badge", "kind": "card", "tone": "success", "text": "Hiệu quả tập trung tối ưu", "at": 2.8, "duration": 0.45, "layout": {"x": 180, "y": 410, "width": 380, "height": 120}},
+              {"id": "focus-marker", "kind": "marker", "factRef": "focus_gain", "role": "value", "stroke": "#17665D", "at": 3.25, "duration": 0.55, "layout": {"x": 580, "y": 410, "width": 200, "height": 120}}
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "abstract-stability-dial",
+      "start": 5.0,
+      "duration": 5.0,
+      "title": "ĐỒNG HỒ ĐO ĐỘ ỔN ĐỊNH TƯ DUY",
+      "evidence": "synthetic",
+      "transition": {"kind": "iris-reveal", "duration": 0.65, "reason": "Mở khẩu độ từ phép ẩn dụ sang đồng hồ đo ổn định"},
+      "narration": {
+        "kind": "authored-demo",
+        "text": "Khi hệ thống đi qua bộ lọc, chỉ số ổn định vọt lên 0.88, vượt xa ngưỡng chuẩn 0.70."
+      },
+      "director": {
+        "coreMeaning": "Biểu diễn chỉ số ổn định vượt ngưỡng qua Custom React Gauge an toàn",
+        "visualIntent": "Sandbox-audited custom React component StabilityGauge",
+        "rationale": "Khi biểu đồ cột thông thường chưa truyền cảm giác đồng hồ cơ, dùng Custom React Gauge.",
+        "beats": [
+          {"at": 0.35, "action": "reveal", "reveal": ["stability-custom"], "why": "Kim đồng hồ quét lên 0.88"},
+          {"at": 1.4, "action": "highlight", "reveal": ["stability-custom"], "why": "Hiện vạch ngưỡng 0.70"}
+        ]
+      },
+      "visuals": [
+        {
+          "id": "stability-custom",
+          "type": "custom",
+          "renderer": "StabilityGauge",
+          "description": "Custom semicircular gauge showing stability index climbing past 0.70 threshold to 0.88.",
+          "preferredHeight": 820,
+          "at": 0.1,
+          "actions": [
+            {"purpose": "Sweep stability dial", "at": 0.4, "duration": 0.9},
+            {"purpose": "Reveal threshold and verdict", "at": 1.2, "duration": 0.8},
+            {"purpose": "Highlight stable threshold achievement", "at": 2.7, "duration": 0.8}
+          ],
+          "items": []
+        }
+      ]
+    }
+  ]
+}

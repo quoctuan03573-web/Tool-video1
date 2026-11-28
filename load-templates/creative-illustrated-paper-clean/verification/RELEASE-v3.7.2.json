@@ -1,0 +1,112 @@
+{
+  "version": "3.7.2",
+  "unitTestsPassed": 171,
+  "testFiles": 38,
+  "typeScriptPassed": true,
+  "installedPayloadIdenticalFiles": 48,
+  "repeatSync": "already synced",
+  "rootCause": "Independent flex rows and headers plus variable emoji glyphs and a manually offset red annotation caused inconsistent survey column geometry. Source was recovered read-only from the retained bundle source map because original scene files were no longer present.",
+  "newComponents": [
+    "SurveyTable",
+    "DataFigure"
+  ],
+  "runtimeChecks": [
+    "shared column centers/widths",
+    "cell text overflow/minimum 32px",
+    "round marker aspect ratio/centering",
+    "nonuniform scale",
+    "SVG aspect preservation",
+    "marked label overlap/bounds",
+    "figure overflow",
+    "table/chart requires measurable native geometry"
+  ],
+  "checkTiming": "live scope only after registered motion settles and fonts load",
+  "negativeBrowserVariants": [
+    {
+      "variant": "oval",
+      "blocked": true,
+      "reason": "Data layout oval: mark-0 circular marker is stretched. Reflow/widen/split the data figure; never shrink, crop, stretch or disable the guard."
+    },
+    {
+      "variant": "offset",
+      "blocked": true,
+      "reason": "Data layout offset: mark-0 selection is off its cell center. Reflow/widen/split the data figure; never shrink, crop, stretch or disable the guard."
+    },
+    {
+      "variant": "drift",
+      "blocked": true,
+      "reason": "Data layout misaligned: column 5 header/body centers differ. Reflow/widen/split the data figure; never shrink, crop, stretch or disable the guard."
+    },
+    {
+      "variant": "clip",
+      "blocked": true,
+      "reason": "Data layout clipped: content overflows its allocated figure. Reflow/widen/split the data figure; never shrink, crop, stretch or disable the guard."
+    },
+    {
+      "variant": "small",
+      "blocked": true,
+      "reason": "Data layout small: cell-0 uses unreadably small text (<32px). Reflow/widen/split the data figure; never shrink, crop, stretch or disable the guard."
+    },
+    {
+      "variant": "labels",
+      "blocked": true,
+      "reason": "Data layout labels: labels a/b overlap. Reflow/widen/split the data figure; never shrink, crop, stretch or disable the guard."
+    },
+    {
+      "variant": "svg",
+      "blocked": true,
+      "reason": "Data layout stretched-svg: preserveAspectRatio=none distorts data geometry. Reflow/widen/split the data figure; never shrink, crop, stretch or disable the guard."
+    },
+    {
+      "variant": "missing",
+      "blocked": true,
+      "reason": "Data layout table-qa: table/chart requires a native table or DataFigure with measurable cells/labels; do not relabel data as an illustration to skip QA."
+    },
+    {
+      "variant": "nonuniform",
+      "blocked": true,
+      "reason": "Data layout survey-stable: nonuniform scaling stretches the data figure. Reflow/widen/split the data figure; never shrink, crop, stretch or disable the guard."
+    }
+  ],
+  "positiveFrames": 3,
+  "backwardSeekDeterministic": true,
+  "originalMP4Unchanged": true,
+  "originalMP4Sha256": "51e558bbb4909922eff389fcbdc7d942a8d2c8fa7fb761480a08e8db280fd8f0",
+  "unrelatedPrivateRuntimeUnchanged": [
+    "artwork-policy.d.mts",
+    "artwork-policy.mjs",
+    "artwork-prompt.mjs",
+    "audit-secondary.mjs",
+    "captionFidelity.ts",
+    "Choreography.ts",
+    "HandwrittenTitle.tsx",
+    "hook-choice-cases.json",
+    "hook-choice.mjs",
+    "IdeaMotion.tsx",
+    "modelLabels.ts",
+    "motion-catalog.md",
+    "motion.ts",
+    "OpeningHero.tsx",
+    "openingLayout.ts",
+    "Paper.tsx",
+    "Research.tsx",
+    "secondary-diversity.d.mts",
+    "secondary-diversity.mjs",
+    "sketch-art-guide.md",
+    "SketchReveal.tsx",
+    "sweep.ts",
+    "tokens.ts",
+    "TransitionAudio.tsx",
+    "transitionMotion.ts",
+    "Transitions.tsx",
+    "tts.mjs",
+    "TutorialMedia.tsx",
+    "video-workspace.mjs",
+    "voice-direction.mjs",
+    "voice-profile.json"
+  ],
+  "captionAlignerRepair": "Pre-existing installed file had one extra trailing closing brace. Preserved its current formatting/logic and removed that brace only; caption/critical-numeric tests now pass. No captions or audio regenerated.",
+  "antigravityExecutionTested": false,
+  "limits": "Arbitrary unmarked flex/CSS and bitmap contents still require source and visual QA; the guide requires DataFigure/attributes and honest target classification.",
+  "qaFolder": "videos/2026-10-21-loi-nguyen-nguoi-nha-data-spss/.work/qa/table-layout"
+}

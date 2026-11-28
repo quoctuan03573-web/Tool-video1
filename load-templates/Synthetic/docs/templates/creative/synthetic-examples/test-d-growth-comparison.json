@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 2,
+  "template": "creative/synthetic",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "publication": {
+    "audience": "demo",
+    "syntheticContext": {
+      "channel": "description",
+      "text": "Test D: So sánh tăng trưởng trước và sau tối ưu bằng vật thể mầm cây, cửa hàng và biểu đồ động."
+    }
+  },
+  "facts": [
+    {"id": "rev_before", "label": "Doanh thu trước khi tối ưu", "value": 120, "unit": " tr", "decimals": 0, "kind": "synthetic", "synthetic": true, "source": "Mô phỏng số liệu kỳ trước"},
+    {"id": "rev_after", "label": "Doanh thu sau khi tối ưu", "value": 340, "unit": " tr", "decimals": 0, "kind": "synthetic", "synthetic": true, "source": "Mô phỏng số liệu kỳ sau"},
+    {"id": "growth_pct", "label": "Tốc độ tăng trưởng bứt phá", "value": 183, "unit": "%", "decimals": 0, "kind": "synthetic", "synthetic": true, "source": "Mô phỏng mức tăng trưởng phần trăm"}
+  ],
+  "scenes": [
+    {
+      "id": "growth-object-before-after",
+      "start": 0,
+      "duration": 5.0,
+      "title": "SO SÁNH TĂNG TRƯỞNG: TRƯỚC VÀ SAU TỐI ƯU",
+      "evidence": "synthetic",
+      "narration": {
+        "text": "Trước khi tối ưu, quy mô cửa hàng chỉ đạt 120 triệu; sau khi tái cấu trúc, doanh thu vươn mạnh lên 340 triệu như mầm cây bứt phá.",
+        "kind": "authored-demo"
+      },
+      "director": {
+        "coreMeaning": "Đối chiếu trực quan quy mô trước (120 tr) và sau (340 tr) bằng hình ảnh mầm cây tăng trưởng và cửa hàng mở rộng.",
+        "visualIntent": "Kết hợp Cửa hàng kỳ trước, Mầm cây tăng trưởng và Tòa nhà doanh thu kỳ sau.",
+        "rationale": "Dùng phép ẩn dụ tăng trưởng vật thể kết hợp con số cuộn động.",
+        "beats": [
+          {"at": 0.1, "action": "reveal", "reveal": ["rig-growth"], "why": "Hiện cửa hàng kỳ trước 120 triệu và mầm cây tăng trưởng."},
+          {"at": 1.6, "action": "interact", "reveal": ["g-before", "g-seed"], "why": "Kích hoạt quá trình tăng trưởng +183%."},
+          {"at": 3.1, "action": "resolve", "reveal": ["g-after"], "why": "Doanh thu kỳ sau bứt phá lên 340 triệu."}
+        ]
+      },
+      "visuals": [
+        {
+          "id": "rig-growth",
+          "type": "interaction",
+          "title": "ĐỐI CHIẾU QUY MÔ TRƯỚC & SAU TÁI CẤU TRÚC",
+          "at": 0,
+          "duration": 0.35,
+          "items": [
+            {"id": "g-before", "label": "Kỳ trước (Chưa tối ưu)", "objectKind": "store", "value": 120, "decimals": 0, "unit": " tr", "factRef": "rev_before", "color": "#BC623D", "at": 0.1, "duration": 0.35},
+            {"id": "g-seed", "label": "Động lực Tăng trưởng", "objectKind": "seedling-growth", "value": 183, "decimals": 0, "unit": "%", "factRef": "growth_pct", "numberMotion": "pulse", "color": "#1E7A72", "at": 0.5, "duration": 0.35},
+            {"id": "g-after", "label": "Kỳ sau (Bứt phá!)", "objectKind": "building", "value": 340, "fromValue": 120, "decimals": 0, "unit": " tr", "factRef": "rev_after", "numberMotion": "roll", "color": "#17665D", "at": 0.9, "duration": 0.45}
+          ],
+          "interactions": [
+            {"at": 1.5, "duration": 0.7, "kind": "connect-flow", "from": "g-before", "to": "g-seed", "status": "ok"},
+            {"at": 2.5, "duration": 0.8, "kind": "connect-flow", "from": "g-seed", "to": "g-after", "status": "ok"},
+            {"at": 3.6, "duration": 0.8, "kind": "grow-scale", "from": "g-after", "targets": ["g-after"], "label": "+183%!", "status": "ok"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "growth-chart-bars",
+      "start": 5.0,
+      "duration": 5.0,
+      "title": "BIỂU ĐỒ ĐỘNG ĐỐI CHIẾU TỐC ĐỘ BỨT PHÁ",
+      "transition": {"kind": "object-to-chart", "duration": 0.62, "reason": "Chuyển đổi các vật thể tăng trưởng thành biểu đồ thanh định lượng"},
+      "evidence": "synthetic",
+      "narration": {
+        "text": "Nhìn trên biểu đồ đối chiếu, khoảng cách từ 120 triệu lên 340 triệu tương đương tốc độ tăng trưởng 183 phần trăm vượt xa mốc kỳ vọng.",
+        "kind": "authored-demo"
+      },
+      "director": {
+        "coreMeaning": "Biểu đồ thanh ngang lượng hóa chính xác chênh lệch trước và sau.",
+        "visualIntent": "Biểu đồ thanh ngang với hiệu ứng cuộn số roll và đường ngưỡng kỳ vọng.",
+        "rationale": "Kế thừa sức mạnh biểu đồ định lượng chính xác sau khi đã giới thiệu tình huống bằng đồ vật.",
+        "beats": [
+          {"at": 0.1, "action": "reveal", "reveal": ["bars-growth"], "why": "Hiện biểu đồ so sánh Trước và Sau."},
+          {"at": 1.6, "action": "compare", "reveal": ["b-before", "b-after"], "focus": {"visual": "bars-growth", "targets": ["b-after"], "duration": 1.4}, "why": "Tập trung vào thanh Kỳ sau vươn lên 340 triệu."},
+          {"at": 3.3, "action": "highlight", "reveal": ["b-pct"], "focus": {"visual": "bars-growth", "targets": ["b-pct"], "duration": 1.3}, "why": "Nhấn mạnh mức tăng trưởng 183%."}
+        ]
+      },
+      "visuals": [
+        {
+          "id": "bars-growth",
+          "type": "bars",
+          "title": "CHỈ SỐ TĂNG TRƯỞNG TRƯỚC & SAU TỐI ƯU",
+          "at": 0,
+          "duration": 0.35,
+          "orientation": "horizontal",
+          "unit": " tr",
+          "decimals": 0,
+          "maxValue": 380,
+          "axesAt": 0.05,
+          "threshold": 200,
+          "thresholdAt": 1.2,
+          "items": [
+            {"id": "b-before", "label": "Doanh thu Kỳ trước", "value": 120, "decimals": 0, "unit": " tr", "factRef": "rev_before", "numberMotion": "count", "color": "#BC623D", "at": 0.2, "duration": 0.35},
+            {"id": "b-after", "label": "Doanh thu Kỳ sau (Tối ưu)", "value": 340, "fromValue": 120, "decimals": 0, "unit": " tr", "factRef": "rev_after", "numberMotion": "roll", "color": "#17665D", "at": 0.65, "duration": 0.45, "keyframes": [{"at": 1.8, "duration": 0.4, "highlight": 1}, {"at": 3.2, "duration": 0.4, "highlight": 0}]},
+            {"id": "b-pct", "label": "Tỷ lệ Tăng trưởng (%)", "value": 183, "decimals": 0, "unit": "%", "factRef": "growth_pct", "numberMotion": "pulse", "color": "#4365B0", "at": 1.1, "duration": 0.4, "keyframes": [{"at": 3.3, "duration": 0.4, "highlight": 1}, {"at": 4.5, "duration": 0.4, "highlight": 0}]}
+          ]
+        }
+      ]
+    }
+  ]
+}
+

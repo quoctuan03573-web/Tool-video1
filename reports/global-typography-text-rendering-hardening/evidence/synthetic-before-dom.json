@@ -1,0 +1,6943 @@
+{
+  "ok": true,
+  "evidenceSource": "ACTUAL_DOM",
+  "frames": [
+    {
+      "textObjects": [
+        {
+          "text": "Cấu trúc phía sau",
+          "box": [
+            108.515625,
+            90,
+            473.71875,
+            71.296875
+          ],
+          "font": "\"Times New Roman\", Georgia, serif",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 62,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "html"
+        },
+        {
+          "text": "Alpha và EFA",
+          "box": [
+            597.109375,
+            90,
+            374.375,
+            71.296875
+          ],
+          "font": "\"Times New Roman\", Georgia, serif",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 62,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "html"
+        },
+        {
+          "text": "Q1",
+          "box": [
+            156.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Q2",
+          "box": [
+            336.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Q3",
+          "box": [
+            516.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Q4",
+          "box": [
+            696.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Q5",
+          "box": [
+            876.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Hài lòng",
+          "box": [
+            479.2421875,
+            974,
+            122.0087890625,
+            39
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 35,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Nhân tố tiềm ẩn",
+          "box": [
+            452.390625,
+            1031,
+            174.7060546875,
+            30
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 27,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Hiệp phương sai → Alpha · EFA",
+          "box": [
+            316.2421875,
+            1310,
+            447.9580078125,
+            37
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 34,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "của",
+          "box": [
+            264.5625,
+            1599.40625,
+            69,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "thang",
+          "box": [
+            345.0625,
+            1599.40625,
+            112.484375,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "đo",
+          "box": [
+            469.046875,
+            1599.40625,
+            48.59375,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "phụ",
+          "box": [
+            529.140625,
+            1599.40625,
+            76.75,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "thuộc",
+          "box": [
+            617.390625,
+            1599.40625,
+            109.90625,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "một",
+          "box": [
+            738.796875,
+            1599.40625,
+            76.640625,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        }
+      ],
+      "captionLines": [],
+      "captionText": "của thang đo phụ thuộc một",
+      "cueIds": [],
+      "sceneId": "Video",
+      "frame": 2682,
+      "elementCount": 1,
+      "elements": [
+        {
+          "id": "subtitle-region",
+          "role": "subtitle",
+          "visible": true,
+          "opacity": 1,
+          "effectiveBackgroundColor": null,
+          "computedFont": "\"Times New Roman\"",
+          "fontSize": "46px",
+          "computedColor": "rgb(32, 58, 54)",
+          "computedBackgroundColor": "rgba(0, 0, 0, 0)",
+          "textContent": "của thang đo phụ thuộc một",
+          "clientWidth": 900,
+          "scrollWidth": 900,
+          "clientHeight": 190,
+          "scrollHeight": 190,
+          "box": {
+            "x": 90,
+            "y": 1530,
+            "width": 900,
+            "height": 190
+          }
+        }
+      ],
+      "titleObservations": [],
+      "phase": "requested",
+      "time": 89.4,
+      "evidenceSource": "ACTUAL_DOM"
+    },
+    {
+      "textObjects": [
+        {
+          "text": "Cấu trúc phía sau",
+          "box": [
+            108.515625,
+            90,
+            473.71875,
+            71.296875
+          ],
+          "font": "\"Times New Roman\", Georgia, serif",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 62,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "html"
+        },
+        {
+          "text": "Alpha và EFA",
+          "box": [
+            597.109375,
+            90,
+            374.375,
+            71.296875
+          ],
+          "font": "\"Times New Roman\", Georgia, serif",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 62,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "html"
+        },
+        {
+          "text": "Q1",
+          "box": [
+            156.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Q2",
+          "box": [
+            336.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Q3",
+          "box": [
+            516.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Q4",
+          "box": [
+            696.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Q5",
+          "box": [
+            876.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Hài lòng",
+          "box": [
+            479.2421875,
+            974,
+            122.0087890625,
+            39
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 35,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Nhân tố tiềm ẩn",
+          "box": [
+            452.390625,
+            1031,
+            174.7060546875,
+            30
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 27,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Hiệp phương sai → Alpha · EFA",
+          "box": [
+            316.2421875,
+            1310,
+            447.9580078125,
+            37
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 34,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "của",
+          "box": [
+            264.5625,
+            1599.40625,
+            69,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "thang",
+          "box": [
+            345.0625,
+            1599.40625,
+            112.484375,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "đo",
+          "box": [
+            469.046875,
+            1599.40625,
+            48.59375,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "phụ",
+          "box": [
+            529.140625,
+            1599.40625,
+            76.75,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "thuộc",
+          "box": [
+            617.390625,
+            1599.40625,
+            109.90625,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "một",
+          "box": [
+            738.796875,
+            1599.40625,
+            76.640625,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        }
+      ],
+      "captionLines": [],
+      "captionText": "của thang đo phụ thuộc một",
+      "cueIds": [],
+      "sceneId": "Video",
+      "frame": 2692,
+      "elementCount": 1,
+      "elements": [
+        {
+          "id": "subtitle-region",
+          "role": "subtitle",
+          "visible": true,
+          "opacity": 1,
+          "effectiveBackgroundColor": null,
+          "computedFont": "\"Times New Roman\"",
+          "fontSize": "46px",
+          "computedColor": "rgb(32, 58, 54)",
+          "computedBackgroundColor": "rgba(0, 0, 0, 0)",
+          "textContent": "của thang đo phụ thuộc một",
+          "clientWidth": 900,
+          "scrollWidth": 900,
+          "clientHeight": 190,
+          "scrollHeight": 190,
+          "box": {
+            "x": 90,
+            "y": 1530,
+            "width": 900,
+            "height": 190
+          }
+        }
+      ],
+      "titleObservations": [],
+      "phase": "requested",
+      "time": 89.73333333333333,
+      "evidenceSource": "ACTUAL_DOM"
+    },
+    {
+      "textObjects": [
+        {
+          "text": "Cấu trúc phía sau",
+          "box": [
+            108.515625,
+            90,
+            473.71875,
+            71.296875
+          ],
+          "font": "\"Times New Roman\", Georgia, serif",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 62,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "html"
+        },
+        {
+          "text": "Alpha và EFA",
+          "box": [
+            597.109375,
+            90,
+            374.375,
+            71.296875
+          ],
+          "font": "\"Times New Roman\", Georgia, serif",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 62,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "html"
+        },
+        {
+          "text": "Q1",
+          "box": [
+            156.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Q2",
+          "box": [
+            336.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Q3",
+          "box": [
+            516.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Q4",
+          "box": [
+            696.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Q5",
+          "box": [
+            876.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Hài lòng",
+          "box": [
+            479.2421875,
+            974,
+            122.0087890625,
+            39
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 35,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Nhân tố tiềm ẩn",
+          "box": [
+            452.390625,
+            1031,
+            174.7060546875,
+            30
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 27,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Hiệp phương sai → Alpha · EFA",
+          "box": [
+            316.2421875,
+            1310,
+            447.9580078125,
+            37
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 34,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "của",
+          "box": [
+            264.5625,
+            1599.40625,
+            69,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "thang",
+          "box": [
+            345.0625,
+            1599.40625,
+            112.484375,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "đo",
+          "box": [
+            469.046875,
+            1599.40625,
+            48.59375,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "phụ",
+          "box": [
+            529.140625,
+            1599.40625,
+            76.75,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "thuộc",
+          "box": [
+            617.390625,
+            1599.40625,
+            109.90625,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "một",
+          "box": [
+            738.796875,
+            1599.40625,
+            76.640625,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        }
+      ],
+      "captionLines": [],
+      "captionText": "của thang đo phụ thuộc một",
+      "cueIds": [],
+      "sceneId": "Video",
+      "frame": 2712,
+      "elementCount": 1,
+      "elements": [
+        {
+          "id": "subtitle-region",
+          "role": "subtitle",
+          "visible": true,
+          "opacity": 1,
+          "effectiveBackgroundColor": null,
+          "computedFont": "\"Times New Roman\"",
+          "fontSize": "46px",
+          "computedColor": "rgb(32, 58, 54)",
+          "computedBackgroundColor": "rgba(0, 0, 0, 0)",
+          "textContent": "của thang đo phụ thuộc một",
+          "clientWidth": 900,
+          "scrollWidth": 900,
+          "clientHeight": 190,
+          "scrollHeight": 190,
+          "box": {
+            "x": 90,
+            "y": 1530,
+            "width": 900,
+            "height": 190
+          }
+        }
+      ],
+      "titleObservations": [],
+      "phase": "requested",
+      "time": 90.4,
+      "evidenceSource": "ACTUAL_DOM"
+    },
+    {
+      "textObjects": [
+        {
+          "text": "Cấu trúc phía sau",
+          "box": [
+            108.515625,
+            90,
+            473.71875,
+            71.296875
+          ],
+          "font": "\"Times New Roman\", Georgia, serif",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 62,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "html"
+        },
+        {
+          "text": "Alpha và EFA",
+          "box": [
+            597.109375,
+            90,
+            374.375,
+            71.296875
+          ],
+          "font": "\"Times New Roman\", Georgia, serif",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 62,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "html"
+        },
+        {
+          "text": "Q1",
+          "box": [
+            156.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Q2",
+          "box": [
+            336.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Q3",
+          "box": [
+            516.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Q4",
+          "box": [
+            696.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Q5",
+          "box": [
+            876.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Hài lòng",
+          "box": [
+            479.2421875,
+            974,
+            122.0087890625,
+            39
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 35,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Nhân tố tiềm ẩn",
+          "box": [
+            452.390625,
+            1031,
+            174.7060546875,
+            30
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 27,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Hiệp phương sai → Alpha · EFA",
+          "box": [
+            316.2421875,
+            1310,
+            447.9580078125,
+            37
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 34,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "của",
+          "box": [
+            264.5625,
+            1599.40625,
+            69,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "thang",
+          "box": [
+            345.0625,
+            1599.40625,
+            112.484375,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "đo",
+          "box": [
+            469.046875,
+            1599.40625,
+            48.59375,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "phụ",
+          "box": [
+            529.140625,
+            1599.40625,
+            76.75,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "thuộc",
+          "box": [
+            617.390625,
+            1599.40625,
+            109.90625,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "một",
+          "box": [
+            738.796875,
+            1599.40625,
+            76.640625,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        }
+      ],
+      "captionLines": [],
+      "captionText": "của thang đo phụ thuộc một",
+      "cueIds": [],
+      "sceneId": "Video",
+      "frame": 2713,
+      "elementCount": 1,
+      "elements": [
+        {
+          "id": "subtitle-region",
+          "role": "subtitle",
+          "visible": true,
+          "opacity": 1,
+          "effectiveBackgroundColor": null,
+          "computedFont": "\"Times New Roman\"",
+          "fontSize": "46px",
+          "computedColor": "rgb(32, 58, 54)",
+          "computedBackgroundColor": "rgba(0, 0, 0, 0)",
+          "textContent": "của thang đo phụ thuộc một",
+          "clientWidth": 900,
+          "scrollWidth": 900,
+          "clientHeight": 190,
+          "scrollHeight": 190,
+          "box": {
+            "x": 90,
+            "y": 1530,
+            "width": 900,
+            "height": 190
+          }
+        }
+      ],
+      "titleObservations": [],
+      "phase": "requested",
+      "time": 90.43333333333334,
+      "evidenceSource": "ACTUAL_DOM"
+    },
+    {
+      "textObjects": [
+        {
+          "text": "Cấu trúc phía sau",
+          "box": [
+            108.515625,
+            90,
+            473.71875,
+            71.296875
+          ],
+          "font": "\"Times New Roman\", Georgia, serif",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 62,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "html"
+        },
+        {
+          "text": "Alpha và EFA",
+          "box": [
+            597.109375,
+            90,
+            374.375,
+            71.296875
+          ],
+          "font": "\"Times New Roman\", Georgia, serif",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 62,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "html"
+        },
+        {
+          "text": "Q1",
+          "box": [
+            156.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Q2",
+          "box": [
+            336.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Q3",
+          "box": [
+            516.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Q4",
+          "box": [
+            696.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Q5",
+          "box": [
+            876.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Hài lòng",
+          "box": [
+            479.2421875,
+            974,
+            122.0087890625,
+            39
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 35,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Nhân tố tiềm ẩn",
+          "box": [
+            452.390625,
+            1031,
+            174.7060546875,
+            30
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 27,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Hiệp phương sai → Alpha · EFA",
+          "box": [
+            316.2421875,
+            1310,
+            447.9580078125,
+            37
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 34,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "đo",
+          "box": [
+            229.40625,
+            1599.40625,
+            48.59375,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "phần",
+          "box": [
+            278,
+            1599.40625,
+            99.75,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "quan",
+          "box": [
+            389.25,
+            1599.40625,
+            99.75,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "trọng",
+          "box": [
+            500.5,
+            1599.40625,
+            107.328125,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "vào",
+          "box": [
+            619.328125,
+            1599.40625,
+            69,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "cấu",
+          "box": [
+            699.828125,
+            1599.40625,
+            69,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "trúc",
+          "box": [
+            780.328125,
+            1599.40625,
+            81.75,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        }
+      ],
+      "captionLines": [],
+      "captionText": " đophần quan trọng vào cấu trúc",
+      "cueIds": [],
+      "sceneId": "Video",
+      "frame": 2714,
+      "elementCount": 1,
+      "elements": [
+        {
+          "id": "subtitle-region",
+          "role": "subtitle",
+          "visible": true,
+          "opacity": 1,
+          "effectiveBackgroundColor": null,
+          "computedFont": "\"Times New Roman\"",
+          "fontSize": "46px",
+          "computedColor": "rgb(32, 58, 54)",
+          "computedBackgroundColor": "rgba(0, 0, 0, 0)",
+          "textContent": "đophần quan trọng vào cấu trúc",
+          "clientWidth": 900,
+          "scrollWidth": 900,
+          "clientHeight": 190,
+          "scrollHeight": 190,
+          "box": {
+            "x": 90,
+            "y": 1530,
+            "width": 900,
+            "height": 190
+          }
+        }
+      ],
+      "titleObservations": [],
+      "phase": "requested",
+      "time": 90.46666666666667,
+      "evidenceSource": "ACTUAL_DOM"
+    },
+    {
+      "textObjects": [
+        {
+          "text": "Cấu trúc phía sau",
+          "box": [
+            108.515625,
+            90,
+            473.71875,
+            71.296875
+          ],
+          "font": "\"Times New Roman\", Georgia, serif",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 62,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "html"
+        },
+        {
+          "text": "Alpha và EFA",
+          "box": [
+            597.109375,
+            90,
+            374.375,
+            71.296875
+          ],
+          "font": "\"Times New Roman\", Georgia, serif",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 62,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "html"
+        },
+        {
+          "text": "Q1",
+          "box": [
+            156.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Q2",
+          "box": [
+            336.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Q3",
+          "box": [
+            516.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Q4",
+          "box": [
+            696.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Q5",
+          "box": [
+            876.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Hài lòng",
+          "box": [
+            479.2421875,
+            974,
+            122.0087890625,
+            39
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 35,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Nhân tố tiềm ẩn",
+          "box": [
+            452.390625,
+            1031,
+            174.7060546875,
+            30
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 27,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Hiệp phương sai → Alpha · EFA",
+          "box": [
+            316.2421875,
+            1310,
+            447.9580078125,
+            37
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 34,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "đo",
+          "box": [
+            229.40625,
+            1599.40625,
+            48.59375,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "phần",
+          "box": [
+            278,
+            1599.40625,
+            99.75,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "quan",
+          "box": [
+            389.25,
+            1599.40625,
+            99.75,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "trọng",
+          "box": [
+            500.5,
+            1599.40625,
+            107.328125,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "vào",
+          "box": [
+            619.328125,
+            1599.40625,
+            69,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "cấu",
+          "box": [
+            699.828125,
+            1599.40625,
+            69,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "trúc",
+          "box": [
+            780.328125,
+            1599.40625,
+            81.75,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        }
+      ],
+      "captionLines": [],
+      "captionText": " đophần quan trọng vào cấu trúc",
+      "cueIds": [],
+      "sceneId": "Video",
+      "frame": 2723,
+      "elementCount": 1,
+      "elements": [
+        {
+          "id": "subtitle-region",
+          "role": "subtitle",
+          "visible": true,
+          "opacity": 1,
+          "effectiveBackgroundColor": null,
+          "computedFont": "\"Times New Roman\"",
+          "fontSize": "46px",
+          "computedColor": "rgb(32, 58, 54)",
+          "computedBackgroundColor": "rgba(0, 0, 0, 0)",
+          "textContent": "đophần quan trọng vào cấu trúc",
+          "clientWidth": 900,
+          "scrollWidth": 900,
+          "clientHeight": 190,
+          "scrollHeight": 190,
+          "box": {
+            "x": 90,
+            "y": 1530,
+            "width": 900,
+            "height": 190
+          }
+        }
+      ],
+      "titleObservations": [],
+      "phase": "requested",
+      "time": 90.76666666666667,
+      "evidenceSource": "ACTUAL_DOM"
+    },
+    {
+      "textObjects": [
+        {
+          "text": "Cấu trúc phía sau",
+          "box": [
+            108.515625,
+            90,
+            473.71875,
+            71.296875
+          ],
+          "font": "\"Times New Roman\", Georgia, serif",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 62,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "html"
+        },
+        {
+          "text": "Alpha và EFA",
+          "box": [
+            597.109375,
+            90,
+            374.375,
+            71.296875
+          ],
+          "font": "\"Times New Roman\", Georgia, serif",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 62,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "html"
+        },
+        {
+          "text": "Q1",
+          "box": [
+            156.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Q2",
+          "box": [
+            336.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Q3",
+          "box": [
+            516.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Q4",
+          "box": [
+            696.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Q5",
+          "box": [
+            876.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Hài lòng",
+          "box": [
+            479.2421875,
+            974,
+            122.0087890625,
+            39
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 35,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Nhân tố tiềm ẩn",
+          "box": [
+            452.390625,
+            1031,
+            174.7060546875,
+            30
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 27,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Hiệp phương sai → Alpha · EFA",
+          "box": [
+            316.2421875,
+            1310,
+            447.9580078125,
+            37
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 34,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "đo",
+          "box": [
+            229.40625,
+            1599.40625,
+            48.59375,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "phần",
+          "box": [
+            278,
+            1599.40625,
+            99.75,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "quan",
+          "box": [
+            389.25,
+            1599.40625,
+            99.75,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "trọng",
+          "box": [
+            500.5,
+            1599.40625,
+            107.328125,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "vào",
+          "box": [
+            619.328125,
+            1599.40625,
+            69,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "cấu",
+          "box": [
+            699.828125,
+            1599.40625,
+            69,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "trúc",
+          "box": [
+            780.328125,
+            1599.40625,
+            81.75,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        }
+      ],
+      "captionLines": [],
+      "captionText": " đophần quan trọng vào cấu trúc",
+      "cueIds": [],
+      "sceneId": "Video",
+      "frame": 2724,
+      "elementCount": 1,
+      "elements": [
+        {
+          "id": "subtitle-region",
+          "role": "subtitle",
+          "visible": true,
+          "opacity": 1,
+          "effectiveBackgroundColor": null,
+          "computedFont": "\"Times New Roman\"",
+          "fontSize": "46px",
+          "computedColor": "rgb(32, 58, 54)",
+          "computedBackgroundColor": "rgba(0, 0, 0, 0)",
+          "textContent": "đophần quan trọng vào cấu trúc",
+          "clientWidth": 900,
+          "scrollWidth": 900,
+          "clientHeight": 190,
+          "scrollHeight": 190,
+          "box": {
+            "x": 90,
+            "y": 1530,
+            "width": 900,
+            "height": 190
+          }
+        }
+      ],
+      "titleObservations": [],
+      "phase": "requested",
+      "time": 90.8,
+      "evidenceSource": "ACTUAL_DOM"
+    },
+    {
+      "textObjects": [
+        {
+          "text": "Cấu trúc phía sau",
+          "box": [
+            108.515625,
+            90,
+            473.71875,
+            71.296875
+          ],
+          "font": "\"Times New Roman\", Georgia, serif",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 62,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "html"
+        },
+        {
+          "text": "Alpha và EFA",
+          "box": [
+            597.109375,
+            90,
+            374.375,
+            71.296875
+          ],
+          "font": "\"Times New Roman\", Georgia, serif",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 62,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "html"
+        },
+        {
+          "text": "Q1",
+          "box": [
+            156.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Q2",
+          "box": [
+            336.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Q3",
+          "box": [
+            516.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Q4",
+          "box": [
+            696.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Q5",
+          "box": [
+            876.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Hài lòng",
+          "box": [
+            479.2421875,
+            974,
+            122.0087890625,
+            39
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 35,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Nhân tố tiềm ẩn",
+          "box": [
+            452.390625,
+            1031,
+            174.7060546875,
+            30
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 27,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Hiệp phương sai → Alpha · EFA",
+          "box": [
+            316.2421875,
+            1310,
+            447.9580078125,
+            37
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 34,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "đo",
+          "box": [
+            229.40625,
+            1599.40625,
+            48.59375,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "phần",
+          "box": [
+            278,
+            1599.40625,
+            99.75,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "quan",
+          "box": [
+            389.25,
+            1599.40625,
+            99.75,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "trọng",
+          "box": [
+            500.5,
+            1599.40625,
+            107.328125,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "vào",
+          "box": [
+            619.328125,
+            1599.40625,
+            69,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "cấu",
+          "box": [
+            699.828125,
+            1599.40625,
+            69,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "trúc",
+          "box": [
+            780.328125,
+            1599.40625,
+            81.75,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        }
+      ],
+      "captionLines": [],
+      "captionText": " đophần quan trọng vào cấu trúc",
+      "cueIds": [],
+      "sceneId": "Video",
+      "frame": 2725,
+      "elementCount": 1,
+      "elements": [
+        {
+          "id": "subtitle-region",
+          "role": "subtitle",
+          "visible": true,
+          "opacity": 1,
+          "effectiveBackgroundColor": null,
+          "computedFont": "\"Times New Roman\"",
+          "fontSize": "46px",
+          "computedColor": "rgb(32, 58, 54)",
+          "computedBackgroundColor": "rgba(0, 0, 0, 0)",
+          "textContent": "đophần quan trọng vào cấu trúc",
+          "clientWidth": 900,
+          "scrollWidth": 900,
+          "clientHeight": 190,
+          "scrollHeight": 190,
+          "box": {
+            "x": 90,
+            "y": 1530,
+            "width": 900,
+            "height": 190
+          }
+        }
+      ],
+      "titleObservations": [],
+      "phase": "requested",
+      "time": 90.83333333333333,
+      "evidenceSource": "ACTUAL_DOM"
+    },
+    {
+      "textObjects": [
+        {
+          "text": "Cấu trúc phía sau",
+          "box": [
+            120.12255859375,
+            86.63999938964844,
+            460.9757080078125,
+            69.37898254394531
+          ],
+          "font": "\"Times New Roman\", Georgia, serif",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 60.3322,
+          "scale": [
+            0.9731,
+            0.9731
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "html"
+        },
+        {
+          "text": "Alpha và EFA",
+          "box": [
+            595.5731201171875,
+            86.63999938964844,
+            364.3043212890625,
+            69.37898254394531
+          ],
+          "font": "\"Times New Roman\", Georgia, serif",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 60.3322,
+          "scale": [
+            0.9731,
+            0.9731
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "html"
+        },
+        {
+          "text": "Q1",
+          "box": [
+            156.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Q2",
+          "box": [
+            336.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Q3",
+          "box": [
+            516.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Q4",
+          "box": [
+            696.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Q5",
+          "box": [
+            876.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Hài lòng",
+          "box": [
+            479.2421875,
+            974,
+            122.0087890625,
+            39
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 35,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Nhân tố tiềm ẩn",
+          "box": [
+            452.390625,
+            1031,
+            174.7060546875,
+            30
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 27,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Hiệp phương sai → Alpha · EFA",
+          "box": [
+            316.2421875,
+            1310,
+            447.9580078125,
+            37
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 34,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "đo",
+          "box": [
+            229.40625,
+            1599.40625,
+            48.59375,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "phần",
+          "box": [
+            278,
+            1599.40625,
+            99.75,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "quan",
+          "box": [
+            389.25,
+            1599.40625,
+            99.75,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "trọng",
+          "box": [
+            500.5,
+            1599.40625,
+            107.328125,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "vào",
+          "box": [
+            619.328125,
+            1599.40625,
+            69,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "cấu",
+          "box": [
+            699.828125,
+            1599.40625,
+            69,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "trúc",
+          "box": [
+            780.328125,
+            1599.40625,
+            81.75,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        }
+      ],
+      "captionLines": [],
+      "captionText": " đophần quan trọng vào cấu trúc",
+      "cueIds": [],
+      "sceneId": "Video",
+      "frame": 2746,
+      "elementCount": 1,
+      "elements": [
+        {
+          "id": "subtitle-region",
+          "role": "subtitle",
+          "visible": true,
+          "opacity": 1,
+          "effectiveBackgroundColor": null,
+          "computedFont": "\"Times New Roman\"",
+          "fontSize": "46px",
+          "computedColor": "rgb(32, 58, 54)",
+          "computedBackgroundColor": "rgba(0, 0, 0, 0)",
+          "textContent": "đophần quan trọng vào cấu trúc",
+          "clientWidth": 900,
+          "scrollWidth": 900,
+          "clientHeight": 190,
+          "scrollHeight": 190,
+          "box": {
+            "x": 90,
+            "y": 1530,
+            "width": 900,
+            "height": 190
+          }
+        }
+      ],
+      "titleObservations": [],
+      "phase": "requested",
+      "time": 91.53333333333333,
+      "evidenceSource": "ACTUAL_DOM"
+    },
+    {
+      "textObjects": [
+        {
+          "text": "Cấu trúc phía sau",
+          "box": [
+            122.02110290527344,
+            86.08999633789062,
+            458.891357421875,
+            69.06527709960938
+          ],
+          "font": "\"Times New Roman\", Georgia, serif",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 60.059400000000004,
+          "scale": [
+            0.9687,
+            0.9687
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "html"
+        },
+        {
+          "text": "Alpha và EFA",
+          "box": [
+            595.3218994140625,
+            86.08999633789062,
+            362.65704345703125,
+            69.06527709960938
+          ],
+          "font": "\"Times New Roman\", Georgia, serif",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 60.059400000000004,
+          "scale": [
+            0.9687,
+            0.9687
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "html"
+        },
+        {
+          "text": "Q1",
+          "box": [
+            156.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Q2",
+          "box": [
+            336.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Q3",
+          "box": [
+            516.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Q4",
+          "box": [
+            696.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Q5",
+          "box": [
+            876.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Hài lòng",
+          "box": [
+            479.2421875,
+            974,
+            122.0087890625,
+            39
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 35,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Nhân tố tiềm ẩn",
+          "box": [
+            452.390625,
+            1031,
+            174.7060546875,
+            30
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 27,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Hiệp phương sai → Alpha · EFA",
+          "box": [
+            316.2421875,
+            1310,
+            447.9580078125,
+            37
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 34,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "đo",
+          "box": [
+            229.953125,
+            1599.40625,
+            48.59375,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "hiệp",
+          "box": [
+            278.546875,
+            1599.40625,
+            84.375,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "phương",
+          "box": [
+            374.421875,
+            1599.40625,
+            152.828125,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "sai",
+          "box": [
+            538.75,
+            1599.40625,
+            53.6875,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "giữa",
+          "box": [
+            603.9375,
+            1599.40625,
+            86.390625,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "các",
+          "box": [
+            701.828125,
+            1599.40625,
+            63.84375,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "biến",
+          "box": [
+            777.171875,
+            1599.40625,
+            84.375,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        }
+      ],
+      "captionLines": [],
+      "captionText": " đohiệp phương sai giữa các biến",
+      "cueIds": [],
+      "sceneId": "Video",
+      "frame": 2747,
+      "elementCount": 1,
+      "elements": [
+        {
+          "id": "subtitle-region",
+          "role": "subtitle",
+          "visible": true,
+          "opacity": 1,
+          "effectiveBackgroundColor": null,
+          "computedFont": "\"Times New Roman\"",
+          "fontSize": "46px",
+          "computedColor": "rgb(32, 58, 54)",
+          "computedBackgroundColor": "rgba(0, 0, 0, 0)",
+          "textContent": "đohiệp phương sai giữa các biến",
+          "clientWidth": 900,
+          "scrollWidth": 900,
+          "clientHeight": 190,
+          "scrollHeight": 190,
+          "box": {
+            "x": 90,
+            "y": 1530,
+            "width": 900,
+            "height": 190
+          }
+        }
+      ],
+      "titleObservations": [],
+      "phase": "requested",
+      "time": 91.56666666666666,
+      "evidenceSource": "ACTUAL_DOM"
+    },
+    {
+      "textObjects": [
+        {
+          "text": "Cấu trúc phía sau",
+          "box": [
+            123.9627685546875,
+            85.5199966430664,
+            456.7596435546875,
+            68.74443817138672
+          ],
+          "font": "\"Times New Roman\", Georgia, serif",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 59.7804,
+          "scale": [
+            0.9642,
+            0.9642
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "html"
+        },
+        {
+          "text": "Alpha và EFA",
+          "box": [
+            595.0648803710938,
+            85.5199966430664,
+            360.97235107421875,
+            68.74443817138672
+          ],
+          "font": "\"Times New Roman\", Georgia, serif",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 59.7804,
+          "scale": [
+            0.9642,
+            0.9642
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "html"
+        },
+        {
+          "text": "Q1",
+          "box": [
+            156.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Q2",
+          "box": [
+            336.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Q3",
+          "box": [
+            516.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Q4",
+          "box": [
+            696.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Q5",
+          "box": [
+            876.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Hài lòng",
+          "box": [
+            479.2421875,
+            974,
+            122.0087890625,
+            39
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 35,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Nhân tố tiềm ẩn",
+          "box": [
+            452.390625,
+            1031,
+            174.7060546875,
+            30
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 27,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Hiệp phương sai → Alpha · EFA",
+          "box": [
+            316.2421875,
+            1310,
+            447.9580078125,
+            37
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 34,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "đo",
+          "box": [
+            229.953125,
+            1599.40625,
+            48.59375,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "hiệp",
+          "box": [
+            278.546875,
+            1599.40625,
+            84.375,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "phương",
+          "box": [
+            374.421875,
+            1599.40625,
+            152.828125,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "sai",
+          "box": [
+            538.75,
+            1599.40625,
+            53.6875,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "giữa",
+          "box": [
+            603.9375,
+            1599.40625,
+            86.390625,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "các",
+          "box": [
+            701.828125,
+            1599.40625,
+            63.84375,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "biến",
+          "box": [
+            777.171875,
+            1599.40625,
+            84.375,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        }
+      ],
+      "captionLines": [],
+      "captionText": " đohiệp phương sai giữa các biến",
+      "cueIds": [],
+      "sceneId": "Video",
+      "frame": 2748,
+      "elementCount": 1,
+      "elements": [
+        {
+          "id": "subtitle-region",
+          "role": "subtitle",
+          "visible": true,
+          "opacity": 1,
+          "effectiveBackgroundColor": null,
+          "computedFont": "\"Times New Roman\"",
+          "fontSize": "46px",
+          "computedColor": "rgb(32, 58, 54)",
+          "computedBackgroundColor": "rgba(0, 0, 0, 0)",
+          "textContent": "đohiệp phương sai giữa các biến",
+          "clientWidth": 900,
+          "scrollWidth": 900,
+          "clientHeight": 190,
+          "scrollHeight": 190,
+          "box": {
+            "x": 90,
+            "y": 1530,
+            "width": 900,
+            "height": 190
+          }
+        }
+      ],
+      "titleObservations": [],
+      "phase": "requested",
+      "time": 91.6,
+      "evidenceSource": "ACTUAL_DOM"
+    },
+    {
+      "textObjects": [
+        {
+          "text": "Cấu trúc phía sau",
+          "box": [
+            128.06187438964844,
+            84.33999633789062,
+            452.25927734375,
+            68.06712341308594
+          ],
+          "font": "\"Times New Roman\", Georgia, serif",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 59.1914,
+          "scale": [
+            0.9547,
+            0.9547
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "html"
+        },
+        {
+          "text": "Alpha và EFA",
+          "box": [
+            594.5223388671875,
+            84.33999633789062,
+            357.415771484375,
+            68.06712341308594
+          ],
+          "font": "\"Times New Roman\", Georgia, serif",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 59.1914,
+          "scale": [
+            0.9547,
+            0.9547
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "html"
+        },
+        {
+          "text": "Q1",
+          "box": [
+            156.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Q2",
+          "box": [
+            336.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Q3",
+          "box": [
+            516.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Q4",
+          "box": [
+            696.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Q5",
+          "box": [
+            876.7734375,
+            538,
+            46.453125,
+            42
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 38,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Hài lòng",
+          "box": [
+            479.2421875,
+            974,
+            122.0087890625,
+            39
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 35,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Nhân tố tiềm ẩn",
+          "box": [
+            452.390625,
+            1031,
+            174.7060546875,
+            30
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 27,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "Hiệp phương sai → Alpha · EFA",
+          "box": [
+            316.2421875,
+            1310,
+            447.9580078125,
+            37
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "400",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 34,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "svg"
+        },
+        {
+          "text": "đo",
+          "box": [
+            229.953125,
+            1599.40625,
+            48.59375,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "hiệp",
+          "box": [
+            278.546875,
+            1599.40625,
+            84.375,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "phương",
+          "box": [
+            374.421875,
+            1599.40625,
+            152.828125,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "sai",
+          "box": [
+            538.75,
+            1599.40625,
+            53.6875,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "giữa",
+          "box": [
+            603.9375,
+            1599.40625,
+            86.390625,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "các",
+          "box": [
+            701.828125,
+            1599.40625,
+            63.84375,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        },
+        {
+          "text": "biến",
+          "box": [
+            777.171875,
+            1599.40625,
+            84.375,
+            51
+          ],
+          "font": "\"Times New Roman\"",
+          "weight": "700",
+          "style": "normal",
+          "synthesis": "weight style small-caps",
+          "effectiveSize": 46,
+          "scale": [
+            1,
+            1
+          ],
+          "skew": 0,
+          "lengthAdjust": false,
+          "letterSpacing": 0,
+          "role": "subtitle"
+        }
+      ],
+      "captionLines": [],
+      "captionText": " đohiệp phương sai giữa các biến",
+      "cueIds": [],
+      "sceneId": "Video",
+      "frame": 2750,
+      "elementCount": 1,
+      "elements": [
+        {
+          "id": "subtitle-region",
+          "role": "subtitle",
+          "visible": true,
+          "opacity": 1,
+          "effectiveBackgroundColor": null,
+          "computedFont": "\"Times New Roman\"",
+          "fontSize": "46px",
+          "computedColor": "rgb(32, 58, 54)",
+          "computedBackgroundColor": "rgba(0, 0, 0, 0)",
+          "textContent": "đohiệp phương sai giữa các biến",
+          "clientWidth": 900,
+          "scrollWidth": 900,
+          "clientHeight": 190,
+          "scrollHeight": 190,
+          "box": {
+            "x": 90,
+            "y": 1530,
+            "width": 900,
+            "height": 190
+          }
+        }
+      ],
+      "titleObservations": [],
+      "phase": "requested",
+      "time": 91.66666666666667,
+      "evidenceSource": "ACTUAL_DOM"
+    }
+  ],
+  "totalElements": 12,
+  "fontEvidence": [
+    {
+      "frame": 2682,
+      "faces": [
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 17
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 17
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 12
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 12
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 15
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 37
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 8
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 15
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 28
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 19
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 20
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 18
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 29
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 15
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 17
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 10
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 18
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 29
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 9
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 36
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 31
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 39
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 30
+        }
+      ]
+    },
+    {
+      "frame": 2692,
+      "faces": [
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 17
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 17
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 12
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 12
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 15
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 37
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 8
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 15
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 28
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 19
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 20
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 18
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 29
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 15
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 17
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 10
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 18
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 29
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 9
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 36
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 31
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 39
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 30
+        }
+      ]
+    },
+    {
+      "frame": 2712,
+      "faces": [
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 17
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 17
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 12
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 12
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 15
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 37
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 8
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 15
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 28
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 19
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 20
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 18
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 29
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 15
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 17
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 10
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 18
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 29
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 9
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 36
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 31
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 39
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 30
+        }
+      ]
+    },
+    {
+      "frame": 2713,
+      "faces": [
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 17
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 17
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 12
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 12
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 15
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 37
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 8
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 15
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 28
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 19
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 20
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 18
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 29
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 15
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 17
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 10
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 18
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 29
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 9
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 36
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 31
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 39
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 30
+        }
+      ]
+    },
+    {
+      "frame": 2714,
+      "faces": [
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 17
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 17
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 12
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 12
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 15
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 37
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 8
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 15
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 28
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 19
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 20
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 18
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 29
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 15
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 17
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 10
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 18
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 29
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 9
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 36
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 31
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 39
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 30
+        }
+      ]
+    },
+    {
+      "frame": 2723,
+      "faces": [
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 17
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 17
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 12
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 12
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 15
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 37
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 8
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 15
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 28
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 19
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 20
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 18
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 29
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 15
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 17
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 10
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 18
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 29
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 9
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 36
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 31
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 39
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 30
+        }
+      ]
+    },
+    {
+      "frame": 2724,
+      "faces": [
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 17
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 17
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 12
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 12
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 15
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 37
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 8
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 15
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 28
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 19
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 20
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 18
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 29
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 15
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 17
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 10
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 18
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 29
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 9
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 36
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 31
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 39
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 30
+        }
+      ]
+    },
+    {
+      "frame": 2725,
+      "faces": [
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 17
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 17
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 12
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 12
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 15
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 37
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 8
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 15
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 28
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 19
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 20
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 18
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 29
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 15
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 17
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 10
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 18
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 29
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 9
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 36
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 31
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 39
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 30
+        }
+      ]
+    },
+    {
+      "frame": 2746,
+      "faces": [
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 17
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 17
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 12
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 12
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 15
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 37
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 8
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 15
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 28
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 19
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 20
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 18
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 29
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 15
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 17
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 10
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 18
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 29
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 9
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 36
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 31
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 39
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 30
+        }
+      ]
+    },
+    {
+      "frame": 2747,
+      "faces": [
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 17
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 17
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 12
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 12
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 15
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 37
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 8
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 15
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 28
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 19
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 20
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 18
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 29
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 15
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 17
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 10
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 18
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 29
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 9
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 36
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 31
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 39
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 30
+        }
+      ]
+    },
+    {
+      "frame": 2748,
+      "faces": [
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 17
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 17
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 12
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 12
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 15
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 37
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 8
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 15
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 28
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 19
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 20
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 18
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 29
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 15
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 17
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 10
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 18
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 29
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 9
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 36
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 31
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 39
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 30
+        }
+      ]
+    },
+    {
+      "frame": 2750,
+      "faces": [
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 17
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 17
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 12
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 12
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 15
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 37
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 8
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 15
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 28
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 19
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 20
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 18
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 29
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 15
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 17
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 10
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 18
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 29
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 9
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 36
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 31
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 39
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 30
+        }
+      ]
+    }
+  ],
+  "browserEngine": "chrome.exe",
+  "durationMs": 7140.486
+}

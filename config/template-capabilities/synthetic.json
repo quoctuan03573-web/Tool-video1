@@ -1,0 +1,147 @@
+{
+  "manifestVersion": "1.0.0",
+  "contractVersion": "1.0.0",
+  "templateId": "creative/synthetic",
+  "templateVersion": "2.1.1",
+  "displayName": "Synthetic Visual Storytelling",
+  "supportedOutputModes": [
+    "capcut-draft",
+    "mp4"
+  ],
+  "availableMotionBehaviors": [
+    "filter-reflow",
+    "compare-transform",
+    "group-classify",
+    "reveal-connect",
+    "object-to-data",
+    "focus-explain"
+  ],
+  "supportedRenderTargets": [
+    "remotion-scene-clip",
+    "capcut-hybrid",
+    "capcut-native-preferred"
+  ],
+  "supportedCapCutNativeCapabilities": {
+    "nativeTitles": true,
+    "nativeTheoryBlocks": true,
+    "nativeKaraokeCaptions": true,
+    "nativeKeyframes": true,
+    "paperBackgroundLayer": true
+  },
+  "themeTokenReferences": {
+    "paper": "#F8F4E8",
+    "ink": "#25352E",
+    "teal": "#287F79",
+    "blue": "#586CB3",
+    "amber": "#F3D99B",
+    "accent": "#BC623D"
+  },
+  "templateIdentity": {
+    "visualIdentity": "creative-illustrated-editorial",
+    "motionPersonality": "illustrated-editorial",
+    "titleGrammar": "flexible-typographic-storytelling",
+    "forbidUniformModelHeader": true,
+    "contentTransitionVocabulary": [
+      "local-mask",
+      "scale-handoff",
+      "slide-reflow",
+      "morph-geometry"
+    ],
+    "primaryVisualVocabulary": [
+      "free-composition",
+      "interactive-rig",
+      "morph-shape",
+      "custom-svg-react",
+      "bars",
+      "line",
+      "donut",
+      "number",
+      "model",
+      "grouping",
+      "table",
+      "illustration"
+    ],
+    "secondaryVisualVocabulary": [
+      "contextual-callout",
+      "editorial-accent-line",
+      "karaoke-subtitle"
+    ]
+  },
+  "fontRequirements": {
+    "editorialTitleFont": "Times New Roman",
+    "bodyFont": "Be Vietnam Pro",
+    "vietnameseDiacriticsRequired": true
+  },
+  "assetRequirements": {
+    "supportsCustomSvg": true,
+    "supportsCustomReactComponents": true,
+    "requiresOpeningImage": false,
+    "assetRegistryScript": "scripts/synthetic-assets.mjs"
+  },
+  "qaCapabilities": {
+    "staticPreflight": true,
+    "adaptiveFrameSampling": true,
+    "domLayoutAudit": true,
+    "paperRgbAudit": true,
+    "transitionBoundaryAudit": true,
+    "actualMotionAudit": true,
+    "qaEvidenceCache": true,
+    "crossStageHandoff": true,
+    "textRendering": {
+      "capture": "png",
+      "inventory": true
+    }
+  },
+  "cacheCapabilities": {
+    "sceneAssetCache": true,
+    "qaEvidenceCache": true,
+    "defaultMode": "off",
+    "safePolicy": "auto"
+  },
+  "exportAdapter": {
+    "module": "scripts/template-adapters/synthetic-adapter.mjs",
+    "legacyPrepareEntry": "scripts/synthetic.mjs",
+    "legacyVerifyEntry": "scripts/synthetic-verify.mjs",
+    "renderEntry": "scripts/capcut-render.mjs",
+    "draftEntry": "scripts/capcut-draft.py"
+  },
+  "visualOrchestration": {
+    "mode": "scene-based",
+    "preferredModeForNewJobs": "continuous-canvas",
+    "supportedModes": [
+      "scene-based",
+      "continuous-canvas"
+    ],
+    "persistentObjects": true,
+    "inPlaceTransitions": true,
+    "preserveBackground": true,
+    "checkpointCaching": true,
+    "continuousRenderer": "src/templates/creative/synthetic/ContinuousCanvas.tsx"
+  },
+  "continuousWorkspace": {
+    "version": 1,
+    "enabled": true,
+    "core": "src/motion/continuous-quality.mjs",
+    "prepare": "scripts/continuous-workspace.mjs",
+    "defaultMode": "scene-based",
+    "nativeTitles": false,
+    "nativeKaraoke": true,
+    "customRenderers": true,
+    "compositionModule": "src/templates/creative/synthetic/Scene.tsx",
+    "captionStyle": {
+      "fontFamily": "Times New Roman",
+      "fontSize": 46,
+      "ink": "#22312B",
+      "accent": "#17665D",
+      "maxWidth": 900,
+      "top": 1530,
+      "holdGap": 0.25
+    },
+    "nativeObjectKeyframes": false,
+    "editableSvgPaths": false,
+    "hybridVisuals": true,
+    "supportedSubtitleModes": [
+      "karaoke"
+    ]
+  }
+}

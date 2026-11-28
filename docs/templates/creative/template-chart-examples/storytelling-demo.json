@@ -1,0 +1,1991 @@
+{
+  "schemaVersion": 2,
+  "template": "creative/template-chart",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "publication": {
+    "audience": "demo"
+  },
+  "facts": [
+    {
+      "id": "alpha",
+      "label": "Alpha",
+      "value": 0.4,
+      "decimals": 1,
+      "kind": "synthetic",
+      "source": "Authored test data; not a research finding"
+    },
+    {
+      "id": "threshold",
+      "label": "Mốc kiểm tra",
+      "value": 0.6,
+      "decimals": 1,
+      "kind": "synthetic",
+      "source": "Authored test criterion, not a universal cutoff"
+    },
+    {
+      "id": "a",
+      "label": "Nhóm A",
+      "value": 40,
+      "unit": "%",
+      "kind": "synthetic",
+      "source": "Authored test data"
+    },
+    {
+      "id": "b",
+      "label": "Nhóm B",
+      "value": 70,
+      "unit": "%",
+      "kind": "synthetic",
+      "source": "Authored test data"
+    },
+    {
+      "id": "r",
+      "label": "Tương quan",
+      "value": 0.62,
+      "decimals": 2,
+      "kind": "correlation",
+      "synthetic": true,
+      "source": "Hypothetical correlation for visual QA"
+    },
+    {
+      "id": "sample",
+      "label": "Phiếu",
+      "value": 500,
+      "kind": "synthetic",
+      "source": "Authored scenario"
+    },
+    {
+      "id": "q1",
+      "label": "Tải Q1",
+      "value": 0.81,
+      "decimals": 2,
+      "kind": "synthetic",
+      "source": "Authored example loadings"
+    },
+    {
+      "id": "q2",
+      "label": "Tải Q2",
+      "value": 0.42,
+      "decimals": 2,
+      "kind": "synthetic",
+      "source": "Authored example loadings"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "abstract",
+      "title": "Lọc ≠ tạo cấu trúc",
+      "start": 0,
+      "duration": 5,
+      "evidence": "conceptual",
+      "narration": {
+        "text": "Lọc phiếu chỉ loại câu trả lời bất thường. Nó không tự tạo ra cấu trúc tương quan.",
+        "kind": "authored-demo"
+      },
+      "director": {
+        "coreMeaning": "Lọc câu trả lời và cải thiện cấu trúc đo lường là hai vấn đề khác nhau.",
+        "visualIntent": "Tờ phiếu đi qua bộ lọc; các nút đích vẫn rời rạc.",
+        "rationale": "Ẩn dụ xử lý bề mặt đối lập với quan hệ giữa biến; không dùng đoạn văn.",
+        "beats": [
+          {
+            "at": 0,
+            "reveal": [
+              "records"
+            ],
+            "why": "Cho thấy đối tượng bị xử lý"
+          },
+          {
+            "at": 0.7,
+            "reveal": [
+              "filter"
+            ],
+            "why": "Thao tác lọc"
+          },
+          {
+            "at": 1.6,
+            "reveal": [
+              "latent"
+            ],
+            "why": "Các biến vẫn chưa được kết nối"
+          },
+          {
+            "at": 2.8,
+            "reveal": [
+              "question"
+            ],
+            "why": "Đặt vấn đề về cấu trúc bên trong"
+          }
+        ]
+      },
+      "visuals": [
+        {
+          "id": "abstract-stage",
+          "type": "composition",
+          "at": 0,
+          "items": [],
+          "stage": {
+            "height": 980,
+            "nodes": [
+              {
+                "id": "records",
+                "kind": "group",
+                "at": 0,
+                "layout": {
+                  "x": 35,
+                  "y": 180,
+                  "width": 270,
+                  "height": 360
+                },
+                "padding": 0,
+                "children": [
+                  {
+                    "id": "sheet",
+                    "kind": "shape",
+                    "shape": "rect",
+                    "at": 0,
+                    "fill": "#FFFDF8",
+                    "stroke": "#25352E",
+                    "layout": {
+                      "x": 0,
+                      "y": 0,
+                      "width": 270,
+                      "height": 360
+                    }
+                  },
+                  {
+                    "id": "record0",
+                    "kind": "path",
+                    "d": "M10 10 L210 10",
+                    "viewBox": [
+                      0,
+                      0,
+                      220,
+                      20
+                    ],
+                    "at": 0.1,
+                    "layout": {
+                      "x": 25,
+                      "y": 35,
+                      "width": 220,
+                      "height": 20
+                    },
+                    "stroke": "#287F79",
+                    "enter": "draw",
+                    "overlapWith": [
+                      "sheet"
+                    ],
+                    "overlapReason": "Nét ghi nằm bên trong tờ phiếu."
+                  },
+                  {
+                    "id": "record1",
+                    "kind": "path",
+                    "d": "M10 10 L210 10",
+                    "viewBox": [
+                      0,
+                      0,
+                      220,
+                      20
+                    ],
+                    "at": 0.15000000000000002,
+                    "layout": {
+                      "x": 25,
+                      "y": 80,
+                      "width": 220,
+                      "height": 20
+                    },
+                    "stroke": "#287F79",
+                    "enter": "draw",
+                    "overlapWith": [
+                      "sheet"
+                    ],
+                    "overlapReason": "Nét ghi nằm bên trong tờ phiếu."
+                  },
+                  {
+                    "id": "record2",
+                    "kind": "path",
+                    "d": "M10 10 L210 10",
+                    "viewBox": [
+                      0,
+                      0,
+                      220,
+                      20
+                    ],
+                    "at": 0.2,
+                    "layout": {
+                      "x": 25,
+                      "y": 125,
+                      "width": 220,
+                      "height": 20
+                    },
+                    "stroke": "#287F79",
+                    "enter": "draw",
+                    "overlapWith": [
+                      "sheet"
+                    ],
+                    "overlapReason": "Nét ghi nằm bên trong tờ phiếu."
+                  },
+                  {
+                    "id": "record3",
+                    "kind": "path",
+                    "d": "M10 10 L210 10",
+                    "viewBox": [
+                      0,
+                      0,
+                      220,
+                      20
+                    ],
+                    "at": 0.25,
+                    "layout": {
+                      "x": 25,
+                      "y": 170,
+                      "width": 220,
+                      "height": 20
+                    },
+                    "stroke": "#287F79",
+                    "enter": "draw",
+                    "overlapWith": [
+                      "sheet"
+                    ],
+                    "overlapReason": "Nét ghi nằm bên trong tờ phiếu."
+                  },
+                  {
+                    "id": "record4",
+                    "kind": "path",
+                    "d": "M10 10 L210 10",
+                    "viewBox": [
+                      0,
+                      0,
+                      220,
+                      20
+                    ],
+                    "at": 0.30000000000000004,
+                    "layout": {
+                      "x": 25,
+                      "y": 215,
+                      "width": 220,
+                      "height": 20
+                    },
+                    "stroke": "#287F79",
+                    "enter": "draw",
+                    "overlapWith": [
+                      "sheet"
+                    ],
+                    "overlapReason": "Nét ghi nằm bên trong tờ phiếu."
+                  },
+                  {
+                    "id": "record5",
+                    "kind": "path",
+                    "d": "M10 10 L210 10",
+                    "viewBox": [
+                      0,
+                      0,
+                      220,
+                      20
+                    ],
+                    "at": 0.35,
+                    "layout": {
+                      "x": 25,
+                      "y": 260,
+                      "width": 220,
+                      "height": 20
+                    },
+                    "stroke": "#287F79",
+                    "enter": "draw",
+                    "overlapWith": [
+                      "sheet"
+                    ],
+                    "overlapReason": "Nét ghi nằm bên trong tờ phiếu."
+                  }
+                ]
+              },
+              {
+                "id": "filter",
+                "kind": "icon",
+                "icon": "Funnel",
+                "at": 0.7,
+                "stroke": "#287F79",
+                "layout": {
+                  "x": 385,
+                  "y": 270,
+                  "width": 155,
+                  "height": 155
+                }
+              },
+              {
+                "id": "latent",
+                "kind": "group",
+                "at": 0,
+                "layout": {
+                  "x": 665,
+                  "y": 250,
+                  "width": 240,
+                  "height": 260
+                },
+                "padding": 0,
+                "children": [
+                  {
+                    "id": "p1",
+                    "kind": "icon",
+                    "icon": "Circle",
+                    "at": 1.6,
+                    "stroke": "#287F79",
+                    "layout": {
+                      "x": 10,
+                      "y": 10,
+                      "width": 70,
+                      "height": 70
+                    }
+                  },
+                  {
+                    "id": "p2",
+                    "kind": "icon",
+                    "icon": "Circle",
+                    "at": 1.8,
+                    "stroke": "#287F79",
+                    "layout": {
+                      "x": 150,
+                      "y": 20,
+                      "width": 70,
+                      "height": 70
+                    }
+                  },
+                  {
+                    "id": "p3",
+                    "kind": "icon",
+                    "icon": "Circle",
+                    "at": 2,
+                    "stroke": "#287F79",
+                    "layout": {
+                      "x": 75,
+                      "y": 160,
+                      "width": 70,
+                      "height": 70
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "records-label",
+                "kind": "label",
+                "text": "Phiếu khảo sát",
+                "at": 0.1,
+                "layout": {
+                  "x": 30,
+                  "y": 590,
+                  "width": 290,
+                  "height": 64
+                }
+              },
+              {
+                "id": "filter-label",
+                "kind": "label",
+                "text": "Lọc phiếu",
+                "at": 0.7,
+                "layout": {
+                  "x": 340,
+                  "y": 590,
+                  "width": 260,
+                  "height": 64
+                }
+              },
+              {
+                "id": "latent-label",
+                "kind": "label",
+                "text": "Cấu trúc?",
+                "at": 2,
+                "layout": {
+                  "x": 650,
+                  "y": 590,
+                  "width": 270,
+                  "height": 64
+                }
+              },
+              {
+                "id": "flow1",
+                "kind": "connector",
+                "to": "filter",
+                "at": 0.8,
+                "enter": "draw",
+                "duration": 0.7,
+                "relation": "sequence",
+                "from": "records"
+              },
+              {
+                "id": "flow2",
+                "kind": "connector",
+                "to": "latent",
+                "at": 1.7,
+                "enter": "draw",
+                "duration": 0.7,
+                "relation": "sequence",
+                "from": "filter"
+              },
+              {
+                "id": "question",
+                "kind": "icon",
+                "icon": "CircleHelp",
+                "at": 2.8,
+                "stroke": "#BC623D",
+                "layout": {
+                  "x": 730,
+                  "y": 700,
+                  "width": 110,
+                  "height": 110
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "process",
+      "title": "Thiết kế từ đầu",
+      "start": 5,
+      "duration": 5,
+      "evidence": "conceptual",
+      "narration": {
+        "text": "Thiết kế bảng hỏi cần rõ nghĩa, chọn đúng đối tượng khảo sát và kiểm tra độ tin cậy.",
+        "kind": "authored-demo"
+      },
+      "director": {
+        "coreMeaning": "Ba điều kiện của một khảo sát được chuẩn bị tốt.",
+        "visualIntent": "Ba biểu tượng có quan hệ trình tự, nhãn gọn theo từ khóa.",
+        "rationale": "Hình ảnh thay thế toàn câu; từng bước được tiết lộ theo cue.",
+        "beats": [
+          {
+            "at": 0.1,
+            "reveal": [
+              "questionnaire"
+            ],
+            "why": "Nghĩa câu hỏi"
+          },
+          {
+            "at": 1.3,
+            "reveal": [
+              "participants"
+            ],
+            "why": "Đối tượng phù hợp"
+          },
+          {
+            "at": 2.6,
+            "reveal": [
+              "reliability"
+            ],
+            "why": "Kiểm tra tính nhất quán"
+          }
+        ]
+      },
+      "visuals": [
+        {
+          "id": "process-stage",
+          "type": "composition",
+          "at": 0,
+          "items": [],
+          "stage": {
+            "height": 980,
+            "nodes": [
+              {
+                "id": "questionnaire",
+                "kind": "icon",
+                "icon": "ClipboardList",
+                "at": 0.1,
+                "stroke": "#287F79",
+                "layout": {
+                  "x": 70,
+                  "y": 270,
+                  "width": 180,
+                  "height": 180
+                }
+              },
+              {
+                "id": "participants",
+                "kind": "icon",
+                "icon": "UsersRound",
+                "at": 1.3,
+                "stroke": "#287F79",
+                "layout": {
+                  "x": 380,
+                  "y": 270,
+                  "width": 180,
+                  "height": 180
+                }
+              },
+              {
+                "id": "reliability",
+                "kind": "icon",
+                "icon": "ShieldCheck",
+                "at": 2.6,
+                "stroke": "#287F79",
+                "layout": {
+                  "x": 690,
+                  "y": 270,
+                  "width": 180,
+                  "height": 180
+                }
+              },
+              {
+                "id": "clear",
+                "kind": "label",
+                "text": "Rõ nghĩa",
+                "at": 0.1,
+                "layout": {
+                  "x": 30,
+                  "y": 500,
+                  "width": 260,
+                  "height": 64
+                }
+              },
+              {
+                "id": "right-people",
+                "kind": "label",
+                "text": "Đúng đối tượng",
+                "at": 1.3,
+                "layout": {
+                  "x": 335,
+                  "y": 500,
+                  "width": 270,
+                  "height": 64
+                }
+              },
+              {
+                "id": "consistent",
+                "kind": "label",
+                "text": "Độ tin cậy",
+                "at": 2.6,
+                "layout": {
+                  "x": 650,
+                  "y": 500,
+                  "width": 280,
+                  "height": 64
+                }
+              },
+              {
+                "id": "p12",
+                "kind": "connector",
+                "to": "participants",
+                "at": 1.3,
+                "enter": "draw",
+                "duration": 0.7,
+                "relation": "sequence",
+                "from": "questionnaire"
+              },
+              {
+                "id": "p23",
+                "kind": "connector",
+                "to": "reliability",
+                "at": 2.6,
+                "enter": "draw",
+                "duration": 0.7,
+                "relation": "sequence",
+                "from": "participants"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "statistical-result",
+      "title": "Dưới mốc kiểm tra",
+      "start": 10,
+      "duration": 5,
+      "evidence": "synthetic",
+      "narration": {
+        "text": "Trong ví dụ giả định, Alpha bằng 0.4, thấp hơn mốc 0.6. Cần xem lại thang đo.",
+        "kind": "authored-demo"
+      },
+      "director": {
+        "coreMeaning": "Đặt một hệ số cạnh tiêu chí đánh giá đã khai báo.",
+        "visualIntent": "Đồng hồ bán nguyệt tự viết cho ví dụ này, không phải preset chart.",
+        "rationale": "Cùng giá trị có thể minh họa bằng cách khác; ở đây khoảng cách tới mốc là trọng tâm.",
+        "beats": [
+          {
+            "at": 0,
+            "reveal": [
+              "custom-dial"
+            ],
+            "why": "Hiện thang đo"
+          },
+          {
+            "at": 0.8,
+            "reveal": [
+              "custom-dial"
+            ],
+            "why": "Kim chuyển đến giá trị nguồn"
+          },
+          {
+            "at": 2.1,
+            "reveal": [
+              "custom-dial"
+            ],
+            "why": "Đối chiếu mốc nguồn"
+          }
+        ]
+      },
+      "visuals": [
+        {
+          "id": "custom-dial",
+          "type": "custom",
+          "at": 0,
+          "items": [],
+          "renderer": "EvidenceDial",
+          "description": "Một đồng hồ tự vẽ bằng SVG, kim và mốc lấy từ facts.",
+          "preferredHeight": 980
+        }
+      ]
+    },
+    {
+      "id": "two-groups",
+      "title": "Cùng một thang đo",
+      "start": 15,
+      "duration": 5,
+      "evidence": "synthetic",
+      "narration": {
+        "text": "Ví dụ giả định: nhóm A đạt 40%, nhóm B đạt 70%. Hai độ dài được tính trên cùng thang từ 0 đến 100%.",
+        "kind": "authored-demo"
+      },
+      "director": {
+        "coreMeaning": "So sánh hai đại lượng bằng tỷ lệ nhất quán.",
+        "visualIntent": "Ghép hình chữ nhật, nhãn và data marker; độ rộng là ánh xạ tuyến tính từ facts.",
+        "rationale": "Không cần gọi component bars cố định để diễn đạt phép so sánh.",
+        "beats": [
+          {
+            "at": 0.2,
+            "reveal": [
+              "bar-a"
+            ],
+            "why": "Mở nhóm A"
+          },
+          {
+            "at": 1.6,
+            "reveal": [
+              "bar-b"
+            ],
+            "why": "Mở nhóm B"
+          }
+        ]
+      },
+      "visuals": [
+        {
+          "id": "comparison-stage",
+          "type": "composition",
+          "at": 0,
+          "items": [],
+          "stage": {
+            "height": 980,
+            "nodes": [
+              {
+                "id": "group-a",
+                "kind": "label",
+                "text": "Nhóm A",
+                "at": 0.2,
+                "layout": {
+                  "x": 20,
+                  "y": 210,
+                  "width": 180,
+                  "height": 80
+                }
+              },
+              {
+                "id": "bar-a",
+                "kind": "shape",
+                "shape": "rect",
+                "at": 0.2,
+                "fill": "#287F79",
+                "stroke": "#25352E",
+                "layout": {
+                  "x": 230,
+                  "y": 210,
+                  "width": 500,
+                  "height": 90
+                },
+                "factRef": "a",
+                "binding": {
+                  "property": "width",
+                  "factRef": "a",
+                  "domain": [
+                    0,
+                    100
+                  ],
+                  "range": [
+                    0,
+                    500
+                  ]
+                },
+                "tracks": [
+                  {
+                    "property": "value",
+                    "at": 0.2,
+                    "duration": 0,
+                    "to": 0
+                  },
+                  {
+                    "property": "value",
+                    "at": 0.30000000000000004,
+                    "duration": 0.8,
+                    "to": {
+                      "factRef": "a"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "value-a",
+                "kind": "marker",
+                "factRef": "a",
+                "role": "title",
+                "at": 1.1,
+                "layout": {
+                  "x": 760,
+                  "y": 210,
+                  "width": 160,
+                  "height": 90
+                }
+              },
+              {
+                "id": "group-b",
+                "kind": "label",
+                "text": "Nhóm B",
+                "at": 1.6,
+                "layout": {
+                  "x": 20,
+                  "y": 480,
+                  "width": 180,
+                  "height": 80
+                }
+              },
+              {
+                "id": "bar-b",
+                "kind": "shape",
+                "shape": "rect",
+                "at": 1.6,
+                "fill": "#BC623D",
+                "stroke": "#25352E",
+                "layout": {
+                  "x": 230,
+                  "y": 480,
+                  "width": 500,
+                  "height": 90
+                },
+                "factRef": "b",
+                "binding": {
+                  "property": "width",
+                  "factRef": "b",
+                  "domain": [
+                    0,
+                    100
+                  ],
+                  "range": [
+                    0,
+                    500
+                  ]
+                },
+                "tracks": [
+                  {
+                    "property": "value",
+                    "at": 1.6,
+                    "duration": 0,
+                    "to": 0
+                  },
+                  {
+                    "property": "value",
+                    "at": 1.7000000000000002,
+                    "duration": 0.8,
+                    "to": {
+                      "factRef": "b"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "value-b",
+                "kind": "marker",
+                "factRef": "b",
+                "role": "title",
+                "at": 2.5,
+                "layout": {
+                  "x": 760,
+                  "y": 480,
+                  "width": 160,
+                  "height": 90
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "association",
+      "title": "Liên hệ giữa hai biến",
+      "start": 20,
+      "duration": 5,
+      "evidence": "synthetic",
+      "narration": {
+        "text": "Ví dụ giả định cho thấy tương quan r bằng 0.62 giữa chất lượng và ý định. Kết quả này không tự chứng minh quan hệ nhân quả.",
+        "kind": "authored-demo"
+      },
+      "director": {
+        "coreMeaning": "Tương quan mô tả liên hệ chứ không chứng minh nhân quả.",
+        "visualIntent": "Hai biểu tượng nối bằng đường không mũi tên, hệ số nguồn xuất hiện sau.",
+        "rationale": "Không thể hiện quan hệ nhân quả không có bằng chứng.",
+        "beats": [
+          {
+            "at": 0.2,
+            "reveal": [
+              "quality"
+            ],
+            "why": "Biến thứ nhất"
+          },
+          {
+            "at": 0.8,
+            "reveal": [
+              "intention"
+            ],
+            "why": "Biến thứ hai"
+          },
+          {
+            "at": 1.3,
+            "reveal": [
+              "association-line"
+            ],
+            "why": "Chỉ biểu diễn liên hệ"
+          },
+          {
+            "at": 2.7,
+            "reveal": [
+              "no-causality"
+            ],
+            "why": "Phân biệt với nhân quả"
+          }
+        ]
+      },
+      "visuals": [
+        {
+          "id": "association-stage",
+          "type": "composition",
+          "at": 0,
+          "items": [],
+          "stage": {
+            "height": 980,
+            "nodes": [
+              {
+                "id": "quality",
+                "kind": "group",
+                "at": 0,
+                "layout": {
+                  "x": 50,
+                  "y": 220,
+                  "width": 270,
+                  "height": 280
+                },
+                "padding": 0,
+                "children": [
+                  {
+                    "id": "quality-icon",
+                    "kind": "icon",
+                    "icon": "Sparkles",
+                    "at": 0.2,
+                    "stroke": "#287F79",
+                    "layout": {
+                      "x": 55,
+                      "y": 0,
+                      "width": 160,
+                      "height": 160
+                    }
+                  },
+                  {
+                    "id": "quality-label",
+                    "kind": "label",
+                    "text": "Chất lượng",
+                    "at": 0.2,
+                    "layout": {
+                      "x": 0,
+                      "y": 190,
+                      "width": 270,
+                      "height": 64
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "intention",
+                "kind": "group",
+                "at": 0.8,
+                "layout": {
+                  "x": 620,
+                  "y": 220,
+                  "width": 270,
+                  "height": 280
+                },
+                "padding": 0,
+                "children": [
+                  {
+                    "id": "intention-icon",
+                    "kind": "icon",
+                    "icon": "Repeat2",
+                    "at": 0.8,
+                    "stroke": "#287F79",
+                    "layout": {
+                      "x": 55,
+                      "y": 0,
+                      "width": 160,
+                      "height": 160
+                    }
+                  },
+                  {
+                    "id": "intention-label",
+                    "kind": "label",
+                    "text": "Ý định",
+                    "at": 0.8,
+                    "layout": {
+                      "x": 0,
+                      "y": 190,
+                      "width": 270,
+                      "height": 64
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "association-line",
+                "kind": "connector",
+                "to": "intention",
+                "at": 1.3,
+                "enter": "draw",
+                "duration": 0.7,
+                "relation": "association",
+                "factRef": "r",
+                "from": "quality"
+              },
+              {
+                "id": "r-symbol",
+                "kind": "label",
+                "text": "r =",
+                "at": 1.8,
+                "layout": {
+                  "x": 335,
+                  "y": 550,
+                  "width": 110,
+                  "height": 80
+                }
+              },
+              {
+                "id": "r-value",
+                "kind": "marker",
+                "factRef": "r",
+                "role": "title",
+                "at": 1.8,
+                "layout": {
+                  "x": 460,
+                  "y": 550,
+                  "width": 190,
+                  "height": 80
+                }
+              },
+              {
+                "id": "no-causality",
+                "kind": "label",
+                "text": "Tương quan ≠ nhân quả",
+                "at": 2.7,
+                "layout": {
+                  "x": 190,
+                  "y": 760,
+                  "width": 560,
+                  "height": 80
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "concrete-example",
+      "title": "Một câu hỏi, hai trạng thái",
+      "start": 25,
+      "duration": 5,
+      "evidence": "conceptual",
+      "narration": {
+        "text": "Một câu hỏi mơ hồ khiến người trả lời hiểu khác nhau. Chỉnh lại cách diễn đạt để câu hỏi rõ nghĩa hơn.",
+        "kind": "authored-demo"
+      },
+      "director": {
+        "coreMeaning": "Sửa từ ngữ trước khi tăng số phiếu.",
+        "visualIntent": "Mô phỏng một màn hình khảo sát chuyển từ dấu hỏi sang dấu kiểm.",
+        "rationale": "Một tình huống cụ thể được thể hiện bằng thay đổi trạng thái, không bằng đoạn văn.",
+        "beats": [
+          {
+            "at": 0.2,
+            "reveal": [
+              "unclear"
+            ],
+            "why": "Trạng thái gây hiểu nhầm"
+          },
+          {
+            "at": 1.3,
+            "reveal": [
+              "edit"
+            ],
+            "why": "Can thiệp vào câu hỏi"
+          },
+          {
+            "at": 2.1,
+            "reveal": [
+              "clear-question"
+            ],
+            "why": "Giữ điện thoại, đổi trạng thái nghĩa"
+          }
+        ]
+      },
+      "visuals": [
+        {
+          "id": "phone-stage",
+          "type": "composition",
+          "at": 0,
+          "items": [],
+          "stage": {
+            "height": 980,
+            "nodes": [
+              {
+                "id": "phone",
+                "kind": "group",
+                "at": 0,
+                "layout": {
+                  "x": 285,
+                  "y": 100,
+                  "width": 360,
+                  "height": 600
+                },
+                "padding": 0,
+                "children": [
+                  {
+                    "id": "phone-frame",
+                    "kind": "shape",
+                    "shape": "rect",
+                    "at": 0,
+                    "layout": {
+                      "x": 0,
+                      "y": 0,
+                      "width": 360,
+                      "height": 600
+                    },
+                    "fill": "#FFFDF8",
+                    "stroke": "#25352E",
+                    "radius": 40
+                  },
+                  {
+                    "id": "unclear",
+                    "kind": "label",
+                    "text": "Câu hỏi mơ hồ",
+                    "at": 0.2,
+                    "layout": {
+                      "x": 30,
+                      "y": 120,
+                      "width": 300,
+                      "height": 110
+                    },
+                    "end": 2,
+                    "overlapWith": [
+                      "phone-frame"
+                    ],
+                    "overlapReason": "Nội dung nằm trong màn hình điện thoại."
+                  },
+                  {
+                    "id": "clear-question",
+                    "kind": "label",
+                    "text": "Câu hỏi rõ nghĩa",
+                    "at": 2.1,
+                    "layout": {
+                      "x": 30,
+                      "y": 120,
+                      "width": 300,
+                      "height": 110
+                    },
+                    "overlapWith": [
+                      "phone-frame"
+                    ],
+                    "overlapReason": "Nội dung nằm trong màn hình điện thoại."
+                  },
+                  {
+                    "id": "old-state",
+                    "kind": "icon",
+                    "icon": "CircleHelp",
+                    "at": 0.2,
+                    "stroke": "#BC623D",
+                    "layout": {
+                      "x": 110,
+                      "y": 290,
+                      "width": 140,
+                      "height": 140
+                    },
+                    "end": 2,
+                    "overlapWith": [
+                      "phone-frame"
+                    ],
+                    "overlapReason": "Nội dung nằm trong màn hình điện thoại."
+                  },
+                  {
+                    "id": "new-state",
+                    "kind": "icon",
+                    "icon": "CircleCheck",
+                    "at": 2.1,
+                    "stroke": "#287F79",
+                    "layout": {
+                      "x": 110,
+                      "y": 290,
+                      "width": 140,
+                      "height": 140
+                    },
+                    "overlapWith": [
+                      "phone-frame"
+                    ],
+                    "overlapReason": "Nội dung nằm trong màn hình điện thoại."
+                  }
+                ]
+              },
+              {
+                "id": "edit",
+                "kind": "icon",
+                "icon": "PencilLine",
+                "at": 1.3,
+                "stroke": "#287F79",
+                "layout": {
+                  "x": 40,
+                  "y": 330,
+                  "width": 150,
+                  "height": 150
+                }
+              },
+              {
+                "id": "edit-flow",
+                "kind": "connector",
+                "to": "phone",
+                "at": 1.4,
+                "enter": "draw",
+                "duration": 0.7,
+                "relation": "sequence",
+                "from": "edit"
+              },
+              {
+                "id": "clarify",
+                "kind": "label",
+                "text": "Chỉnh câu hỏi",
+                "at": 2.1,
+                "layout": {
+                  "x": 270,
+                  "y": 770,
+                  "width": 400,
+                  "height": 80
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "long-argument",
+      "title": "Nhiều phiếu ≠ đo tốt",
+      "start": 30,
+      "duration": 5,
+      "evidence": "synthetic",
+      "narration": {
+        "text": "Một mẫu lớn không tự sửa được câu hỏi kém. Trong ví dụ giả định có 500 phiếu, người nghiên cứu vẫn cần xem lại thiết kế và chất lượng đo lường.",
+        "kind": "authored-demo"
+      },
+      "director": {
+        "coreMeaning": "Quy mô và chất lượng đo lường là những yếu tố khác nhau.",
+        "visualIntent": "Đám đông tăng dần trong khi tờ khảo sát cần được chỉnh; giữ các đối tượng xuyên nhịp.",
+        "rationale": "Lập luận dài được chia thành nhịp hình ảnh, không làm một khối theory.",
+        "beats": [
+          {
+            "at": 0.1,
+            "reveal": [
+              "crowd"
+            ],
+            "why": "Mở dần số người"
+          },
+          {
+            "at": 0.8,
+            "reveal": [
+              "sample-count"
+            ],
+            "why": "Quy mô giả định"
+          },
+          {
+            "at": 1.4,
+            "reveal": [
+              "bad-design"
+            ],
+            "why": "Nêu vấn đề thiết kế"
+          },
+          {
+            "at": 3.3,
+            "reveal": [
+              "better-design"
+            ],
+            "why": "Đổi trạng thái nguyên nhân có thể can thiệp"
+          }
+        ]
+      },
+      "visuals": [
+        {
+          "id": "argument-stage",
+          "type": "composition",
+          "at": 0,
+          "items": [],
+          "stage": {
+            "height": 980,
+            "nodes": [
+              {
+                "id": "crowd",
+                "kind": "group",
+                "at": 0,
+                "layout": {
+                  "x": 140,
+                  "y": 70,
+                  "width": 660,
+                  "height": 240
+                },
+                "padding": 0,
+                "children": [
+                  {
+                    "id": "person0",
+                    "kind": "icon",
+                    "icon": "UserRound",
+                    "at": 0.1,
+                    "stroke": "#586CB3",
+                    "layout": {
+                      "x": 20,
+                      "y": 20,
+                      "width": 65,
+                      "height": 65
+                    }
+                  },
+                  {
+                    "id": "person1",
+                    "kind": "icon",
+                    "icon": "UserRound",
+                    "at": 0.16,
+                    "stroke": "#586CB3",
+                    "layout": {
+                      "x": 125,
+                      "y": 20,
+                      "width": 65,
+                      "height": 65
+                    }
+                  },
+                  {
+                    "id": "person2",
+                    "kind": "icon",
+                    "icon": "UserRound",
+                    "at": 0.22,
+                    "stroke": "#586CB3",
+                    "layout": {
+                      "x": 230,
+                      "y": 20,
+                      "width": 65,
+                      "height": 65
+                    }
+                  },
+                  {
+                    "id": "person3",
+                    "kind": "icon",
+                    "icon": "UserRound",
+                    "at": 0.28,
+                    "stroke": "#586CB3",
+                    "layout": {
+                      "x": 335,
+                      "y": 20,
+                      "width": 65,
+                      "height": 65
+                    }
+                  },
+                  {
+                    "id": "person4",
+                    "kind": "icon",
+                    "icon": "UserRound",
+                    "at": 0.33999999999999997,
+                    "stroke": "#586CB3",
+                    "layout": {
+                      "x": 440,
+                      "y": 20,
+                      "width": 65,
+                      "height": 65
+                    }
+                  },
+                  {
+                    "id": "person5",
+                    "kind": "icon",
+                    "icon": "UserRound",
+                    "at": 0.4,
+                    "stroke": "#586CB3",
+                    "layout": {
+                      "x": 545,
+                      "y": 20,
+                      "width": 65,
+                      "height": 65
+                    }
+                  },
+                  {
+                    "id": "person6",
+                    "kind": "icon",
+                    "icon": "UserRound",
+                    "at": 0.45999999999999996,
+                    "stroke": "#586CB3",
+                    "layout": {
+                      "x": 20,
+                      "y": 120,
+                      "width": 65,
+                      "height": 65
+                    }
+                  },
+                  {
+                    "id": "person7",
+                    "kind": "icon",
+                    "icon": "UserRound",
+                    "at": 0.52,
+                    "stroke": "#586CB3",
+                    "layout": {
+                      "x": 125,
+                      "y": 120,
+                      "width": 65,
+                      "height": 65
+                    }
+                  },
+                  {
+                    "id": "person8",
+                    "kind": "icon",
+                    "icon": "UserRound",
+                    "at": 0.58,
+                    "stroke": "#586CB3",
+                    "layout": {
+                      "x": 230,
+                      "y": 120,
+                      "width": 65,
+                      "height": 65
+                    }
+                  },
+                  {
+                    "id": "person9",
+                    "kind": "icon",
+                    "icon": "UserRound",
+                    "at": 0.64,
+                    "stroke": "#586CB3",
+                    "layout": {
+                      "x": 335,
+                      "y": 120,
+                      "width": 65,
+                      "height": 65
+                    }
+                  },
+                  {
+                    "id": "person10",
+                    "kind": "icon",
+                    "icon": "UserRound",
+                    "at": 0.7,
+                    "stroke": "#586CB3",
+                    "layout": {
+                      "x": 440,
+                      "y": 120,
+                      "width": 65,
+                      "height": 65
+                    }
+                  },
+                  {
+                    "id": "person11",
+                    "kind": "icon",
+                    "icon": "UserRound",
+                    "at": 0.7599999999999999,
+                    "stroke": "#586CB3",
+                    "layout": {
+                      "x": 545,
+                      "y": 120,
+                      "width": 65,
+                      "height": 65
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "sample-count",
+                "kind": "marker",
+                "factRef": "sample",
+                "role": "title",
+                "at": 0.8,
+                "layout": {
+                  "x": 365,
+                  "y": 365,
+                  "width": 230,
+                  "height": 100
+                }
+              },
+              {
+                "id": "sample-unit",
+                "kind": "label",
+                "text": "phiếu",
+                "at": 0.8,
+                "layout": {
+                  "x": 405,
+                  "y": 475,
+                  "width": 150,
+                  "height": 60
+                }
+              },
+              {
+                "id": "bad-design",
+                "kind": "icon",
+                "icon": "ClipboardX",
+                "at": 1.4,
+                "stroke": "#BC623D",
+                "layout": {
+                  "x": 130,
+                  "y": 650,
+                  "width": 160,
+                  "height": 160
+                },
+                "end": 3.2
+              },
+              {
+                "id": "better-design",
+                "kind": "icon",
+                "icon": "ClipboardCheck",
+                "at": 3.3,
+                "stroke": "#287F79",
+                "layout": {
+                  "x": 130,
+                  "y": 650,
+                  "width": 160,
+                  "height": 160
+                }
+              },
+              {
+                "id": "result",
+                "kind": "icon",
+                "icon": "ShieldQuestion",
+                "at": 2,
+                "stroke": "#287F79",
+                "layout": {
+                  "x": 650,
+                  "y": 650,
+                  "width": 160,
+                  "height": 160
+                }
+              },
+              {
+                "id": "reasoning",
+                "kind": "connector",
+                "to": "result",
+                "at": 2.2,
+                "enter": "draw",
+                "duration": 0.7,
+                "relation": "sequence",
+                "end": 3.2,
+                "from": "bad-design"
+              },
+              {
+                "id": "improve",
+                "kind": "connector",
+                "to": "result",
+                "at": 3.3,
+                "enter": "draw",
+                "duration": 0.7,
+                "relation": "sequence",
+                "from": "better-design"
+              },
+              {
+                "id": "design-keyword",
+                "kind": "label",
+                "text": "Thiết kế",
+                "at": 1.4,
+                "layout": {
+                  "x": 80,
+                  "y": 850,
+                  "width": 260,
+                  "height": 60
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "example-to-table",
+      "title": "Từ quan sát đến bảng",
+      "start": 35,
+      "duration": 5,
+      "evidence": "synthetic",
+      "narration": {
+        "text": "Ví dụ giả định: Q1 có tải 0.81, Q2 có tải 0.42. Hai kết quả được tổ chức thành bảng để đối chiếu.",
+        "kind": "authored-demo"
+      },
+      "director": {
+        "coreMeaning": "Bảng là cách tổ chức các kết quả đã được giới thiệu.",
+        "visualIntent": "Các thẻ di chuyển về vùng bảng và chuyển thành hàng, vẫn cùng giá trị nguồn.",
+        "rationale": "Liên tục từ ví dụ sang dữ liệu; không tạo ảnh bảng có toàn bộ thông tin từ đầu.",
+        "beats": [
+          {
+            "at": 0.2,
+            "reveal": [
+              "card1"
+            ],
+            "why": "Kết quả thứ nhất"
+          },
+          {
+            "at": 0.7,
+            "reveal": [
+              "card2"
+            ],
+            "why": "Kết quả thứ hai"
+          },
+          {
+            "at": 1.3,
+            "reveal": [
+              "card1",
+              "card2"
+            ],
+            "why": "Đưa dữ liệu về cùng một vùng"
+          },
+          {
+            "at": 2.1,
+            "reveal": [
+              "results"
+            ],
+            "why": "Tổ chức kết quả thành bảng"
+          }
+        ]
+      },
+      "visuals": [
+        {
+          "id": "evidence",
+          "type": "composition",
+          "at": 0,
+          "items": [],
+          "stage": {
+            "height": 980,
+            "nodes": [
+              {
+                "id": "card1",
+                "kind": "group",
+                "at": 0.2,
+                "layout": {
+                  "x": 50,
+                  "y": 100,
+                  "width": 280,
+                  "height": 130
+                },
+                "padding": 0,
+                "children": [
+                  {
+                    "id": "card1-label",
+                    "kind": "label",
+                    "text": "Q1",
+                    "at": 0.2,
+                    "layout": {
+                      "x": 0,
+                      "y": 0,
+                      "width": 120,
+                      "height": 100
+                    },
+                    "end": 2.1
+                  },
+                  {
+                    "id": "card1-number",
+                    "kind": "marker",
+                    "factRef": "q1",
+                    "role": "value",
+                    "at": 0.2,
+                    "layout": {
+                      "x": 130,
+                      "y": 0,
+                      "width": 150,
+                      "height": 100
+                    },
+                    "end": 2.1
+                  }
+                ],
+                "end": 2.1,
+                "tracks": [
+                  {
+                    "property": "y",
+                    "at": 1.3,
+                    "duration": 0.6,
+                    "to": 330
+                  },
+                  {
+                    "property": "opacity",
+                    "at": 1.8,
+                    "duration": 0.3,
+                    "to": 0
+                  }
+                ]
+              },
+              {
+                "id": "card2",
+                "kind": "group",
+                "at": 0.7,
+                "layout": {
+                  "x": 590,
+                  "y": 100,
+                  "width": 280,
+                  "height": 130
+                },
+                "padding": 0,
+                "children": [
+                  {
+                    "id": "card2-label",
+                    "kind": "label",
+                    "text": "Q2",
+                    "at": 0.7,
+                    "layout": {
+                      "x": 0,
+                      "y": 0,
+                      "width": 120,
+                      "height": 100
+                    },
+                    "end": 2.1
+                  },
+                  {
+                    "id": "card2-number",
+                    "kind": "marker",
+                    "factRef": "q2",
+                    "role": "value",
+                    "at": 0.7,
+                    "layout": {
+                      "x": 130,
+                      "y": 0,
+                      "width": 150,
+                      "height": 100
+                    },
+                    "end": 2.1
+                  }
+                ],
+                "end": 2.1,
+                "tracks": [
+                  {
+                    "property": "y",
+                    "at": 1.3,
+                    "duration": 0.6,
+                    "to": 330
+                  },
+                  {
+                    "property": "opacity",
+                    "at": 1.8,
+                    "duration": 0.3,
+                    "to": 0
+                  }
+                ]
+              },
+              {
+                "id": "results",
+                "kind": "group",
+                "at": 2.1,
+                "layout": {
+                  "x": 170,
+                  "y": 300,
+                  "width": 600,
+                  "height": 330
+                },
+                "padding": 0,
+                "children": [
+                  {
+                    "id": "column-item",
+                    "kind": "label",
+                    "text": "Biến",
+                    "at": 2.1,
+                    "layout": {
+                      "x": 10,
+                      "y": 10,
+                      "width": 220,
+                      "height": 70
+                    }
+                  },
+                  {
+                    "id": "column-value",
+                    "kind": "label",
+                    "text": "Tải",
+                    "at": 2.1,
+                    "layout": {
+                      "x": 300,
+                      "y": 10,
+                      "width": 220,
+                      "height": 70
+                    }
+                  },
+                  {
+                    "id": "row-q1",
+                    "kind": "label",
+                    "text": "Q1",
+                    "at": 2.1,
+                    "layout": {
+                      "x": 10,
+                      "y": 110,
+                      "width": 220,
+                      "height": 70
+                    }
+                  },
+                  {
+                    "id": "load-q1",
+                    "kind": "marker",
+                    "factRef": "q1",
+                    "role": "value",
+                    "at": 2.1,
+                    "layout": {
+                      "x": 300,
+                      "y": 110,
+                      "width": 220,
+                      "height": 70
+                    }
+                  },
+                  {
+                    "id": "row-q2",
+                    "kind": "label",
+                    "text": "Q2",
+                    "at": 2.1,
+                    "layout": {
+                      "x": 10,
+                      "y": 210,
+                      "width": 220,
+                      "height": 70
+                    }
+                  },
+                  {
+                    "id": "load-q2",
+                    "kind": "marker",
+                    "factRef": "q2",
+                    "role": "value",
+                    "at": 2.1,
+                    "layout": {
+                      "x": 300,
+                      "y": 210,
+                      "width": 220,
+                      "height": 70
+                    }
+                  }
+                ],
+                "fill": "#F5F1E7",
+                "enter": "none"
+              },
+              {
+                "id": "organize",
+                "kind": "icon",
+                "icon": "TableProperties",
+                "at": 2.1,
+                "stroke": "#287F79",
+                "layout": {
+                  "x": 395,
+                  "y": 750,
+                  "width": 130,
+                  "height": 130
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "table-to-conclusion",
+      "title": "Từ bảng đến quyết định",
+      "start": 40,
+      "duration": 5,
+      "evidence": "synthetic",
+      "narration": {
+        "text": "Trong ví dụ này, Q2 là biến cần xem lại. Kết quả trong bảng hỗ trợ bước kiểm tra tiếp theo, không thay thế đánh giá lý thuyết.",
+        "kind": "authored-demo"
+      },
+      "director": {
+        "coreMeaning": "Từ dữ liệu đi tới hành động đánh giá, không tự động loại biến theo một con số.",
+        "visualIntent": "Bảng được giữ qua cảnh, chuyển sang trái để nhường chỗ cho biểu tượng kiểm tra và sách.",
+        "rationale": "Giữ tính liên tục và tránh kết luận vượt quá bằng chứng.",
+        "beats": [
+          {
+            "at": 0,
+            "reveal": [
+              "results"
+            ],
+            "why": "Giữ lại bảng từ cảnh trước"
+          },
+          {
+            "at": 1,
+            "reveal": [
+              "review"
+            ],
+            "why": "Hướng sự chú ý về Q2"
+          },
+          {
+            "at": 2.8,
+            "reveal": [
+              "theory-check"
+            ],
+            "why": "Giữ vai trò của đánh giá lý thuyết"
+          }
+        ]
+      },
+      "visuals": [
+        {
+          "id": "next-evidence",
+          "type": "composition",
+          "at": 0,
+          "items": [],
+          "stage": {
+            "height": 980,
+            "nodes": [
+              {
+                "id": "results",
+                "kind": "group",
+                "at": 0,
+                "layout": {
+                  "x": 20,
+                  "y": 170,
+                  "width": 580,
+                  "height": 330
+                },
+                "padding": 0,
+                "children": [
+                  {
+                    "id": "column-item",
+                    "kind": "label",
+                    "text": "Biến",
+                    "at": 0,
+                    "layout": {
+                      "x": 10,
+                      "y": 10,
+                      "width": 220,
+                      "height": 70
+                    },
+                    "enter": "none"
+                  },
+                  {
+                    "id": "column-value",
+                    "kind": "label",
+                    "text": "Tải",
+                    "at": 0,
+                    "layout": {
+                      "x": 300,
+                      "y": 10,
+                      "width": 220,
+                      "height": 70
+                    },
+                    "enter": "none"
+                  },
+                  {
+                    "id": "row-q1",
+                    "kind": "label",
+                    "text": "Q1",
+                    "at": 0,
+                    "layout": {
+                      "x": 10,
+                      "y": 110,
+                      "width": 220,
+                      "height": 70
+                    },
+                    "enter": "none"
+                  },
+                  {
+                    "id": "load-q1",
+                    "kind": "marker",
+                    "factRef": "q1",
+                    "role": "value",
+                    "at": 0,
+                    "layout": {
+                      "x": 300,
+                      "y": 110,
+                      "width": 220,
+                      "height": 70
+                    },
+                    "enter": "none"
+                  },
+                  {
+                    "id": "row-q2",
+                    "kind": "label",
+                    "text": "Q2",
+                    "at": 0,
+                    "layout": {
+                      "x": 10,
+                      "y": 210,
+                      "width": 220,
+                      "height": 70
+                    },
+                    "enter": "none"
+                  },
+                  {
+                    "id": "load-q2",
+                    "kind": "marker",
+                    "factRef": "q2",
+                    "role": "value",
+                    "at": 0,
+                    "layout": {
+                      "x": 300,
+                      "y": 210,
+                      "width": 220,
+                      "height": 70
+                    },
+                    "enter": "none"
+                  }
+                ],
+                "fill": "#F5F1E7",
+                "enter": "none"
+              },
+              {
+                "id": "review",
+                "kind": "icon",
+                "icon": "SearchCheck",
+                "at": 1,
+                "stroke": "#287F79",
+                "layout": {
+                  "x": 690,
+                  "y": 220,
+                  "width": 180,
+                  "height": 180
+                }
+              },
+              {
+                "id": "review-q2",
+                "kind": "label",
+                "text": "Xem lại Q2",
+                "at": 1.8,
+                "layout": {
+                  "x": 590,
+                  "y": 500,
+                  "width": 330,
+                  "height": 90
+                }
+              },
+              {
+                "id": "decision",
+                "kind": "connector",
+                "to": "review",
+                "at": 1.3,
+                "enter": "draw",
+                "duration": 0.7,
+                "relation": "sequence",
+                "from": "results"
+              },
+              {
+                "id": "theory-check",
+                "kind": "icon",
+                "icon": "BookOpenCheck",
+                "at": 2.8,
+                "stroke": "#287F79",
+                "layout": {
+                  "x": 700,
+                  "y": 710,
+                  "width": 150,
+                  "height": 150
+                }
+              }
+            ]
+          },
+          "carryFrom": "evidence",
+          "carryDuration": 0.7
+        }
+      ]
+    }
+  ]
+}

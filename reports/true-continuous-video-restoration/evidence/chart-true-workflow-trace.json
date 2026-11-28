@@ -1,0 +1,81 @@
+{
+  "version": "1.2.0",
+  "slug": "2026-11-24-chart-production-true",
+  "templateId": "creative/template-chart",
+  "requestedMode": null,
+  "resolvedMode": "continuous-canvas",
+  "resolutionSource": "user-template-production-preference",
+  "cachePolicy": {
+    "policy": "auto",
+    "qaEvidenceCache": true,
+    "sceneAssetCache": false
+  },
+  "knowledgeLoaded": {
+    "relevantIssues": 35,
+    "contextBytes": 34988,
+    "historicalReportsLoaded": false
+  },
+  "cacheHit": false,
+  "inputDigest": "f06548f0ac87031439cb9f613b3b00c9134e02f591c9720da6ddacc026e1d618",
+  "status": "PASS",
+  "readyBlocked": false,
+  "gates": [
+    {
+      "id": "orchestration-mode-resolution",
+      "stage": "Stage1-Preflight",
+      "status": "PASS",
+      "resolvedMode": "continuous-canvas",
+      "resolutionSource": "user-template-production-preference"
+    },
+    {
+      "id": "evidence-preflight",
+      "stage": "Stage1-Preflight",
+      "status": "NOT_APPLICABLE"
+    },
+    {
+      "id": "template-identity-guard",
+      "stage": "Stage2-SourcePreflight",
+      "status": "PASS",
+      "visualIdentity": "analytical-data-editorial",
+      "findings": []
+    },
+    {
+      "id": "continuous-canvas-bypass-guard",
+      "stage": "Stage2-SourcePreflight",
+      "status": "PASS",
+      "phaseBranches": 0,
+      "hasContentTransition": true,
+      "findings": []
+    },
+    {
+      "id": "title-qa",
+      "stage": "Stage3-VisualQA",
+      "status": "PASS",
+      "checkedTitles": 7,
+      "findings": []
+    },
+    {
+      "id": "stable-layout-qa",
+      "stage": "Stage3-VisualQA",
+      "status": "PASS",
+      "checkedWindows": 0,
+      "sourceChecked": true,
+      "findings": []
+    },
+    {
+      "id": "canonical-timeline-qa",
+      "stage": "Stage2-SourcePreflight",
+      "status": "PASS",
+      "findings": []
+    },
+    {
+      "id": "audio-policy-qa",
+      "stage": "Stage2-SourcePreflight",
+      "status": "PASS",
+      "audioMode": "voice-only",
+      "findings": []
+    }
+  ],
+  "blockingErrorCount": 0,
+  "elapsedMs": 26.48
+}

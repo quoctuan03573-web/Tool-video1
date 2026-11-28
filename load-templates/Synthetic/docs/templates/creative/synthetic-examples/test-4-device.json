@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 2,
+  "template": "creative/synthetic",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "facts": [
+    {"id": "purity", "label": "Tỉ lệ tinh khiết sau màng lọc RO", "value": 99.4, "unit": "%", "decimals": 1, "kind": "measurement", "source": "Test 4 Device RO engineering spec"},
+    {"id": "tds_out", "label": "Chỉ số TDS đầu ra", "value": 12, "unit": " ppm", "decimals": 0, "kind": "measurement", "source": "Test 4 Device RO engineering spec"}
+  ],
+  "publication": {
+    "audience": "demo"
+  },
+  "scenes": [
+    {
+      "id": "ro-intake-pressurize",
+      "start": 0,
+      "duration": 5.2,
+      "title": "NGUYÊN LÝ MÁY LỌC NƯỚC RO GIA ĐÌNH",
+      "titleStyle": "handwritten",
+      "evidence": "source",
+      "source": "Test 4 Device RO engineering spec",
+      "narration": {
+        "kind": "authored-demo",
+        "text": "Nước thô từ bình chứa được bơm tăng áp đẩy qua màng lọc RO siêu nhỏ với kích thước 0.0001 micron."
+      },
+      "director": {
+        "coreMeaning": "Giải thích cơ chế vận hành 3 bộ phận máy lọc RO bằng SVG động sinh mới hoàn toàn",
+        "visualIntent": "Card-free dynamic SVG device parts connected cleanly on warm paper",
+        "rationale": "Sử dụng asset mới water-tank, pressure-pump và ro-membrane chưa có trong 30 đồ vật gốc.",
+        "beats": [
+          {"at": 0.2, "action": "reveal", "reveal": ["tank", "pump"], "why": "Xuất hiện bình chứa nước thô và bơm tăng áp"},
+          {"at": 1.7, "action": "interact", "reveal": ["ro-core"], "why": "Nối dòng chảy áp lực cao vào màng lọc RO"},
+          {"at": 3.2, "action": "open", "reveal": ["ro-core"], "why": "Mở lớp màng RO hé lộ khe lọc siêu mịn"}
+        ]
+      },
+      "visuals": [
+        {
+          "id": "ro-mechanism-rig",
+          "type": "scene-story",
+          "presentation": "free",
+          "at": 0,
+          "title": "DÒNG CHẢY ÁP LỰC QUA MÀNG RO",
+          "items": [
+            {"id": "tank", "assetId": "water-tank", "label": "Bình nước thô", "color": "#4365B0", "at": 0.2, "duration": 0.45},
+            {"id": "pump", "assetId": "pressure-pump", "label": "Bơm tăng áp", "badge": "Áp lực cao", "color": "#B86B14", "at": 0.75, "duration": 0.45},
+            {"id": "ro-core", "semanticId": "ro-core", "assetId": "ro-membrane", "label": "Màng lọc RO", "badge": "0.0001μm", "color": "#17665D", "at": 1.45, "duration": 0.45}
+          ],
+          "interactions": [
+            {"kind": "connect-flow", "from": "tank", "to": "pump", "at": 1.15, "duration": 0.55},
+            {"kind": "connect-flow", "from": "pump", "to": "ro-core", "at": 2.0, "duration": 0.65, "status": "ok"},
+            {"kind": "open", "from": "ro-core", "at": 3.1, "duration": 0.6},
+            {"kind": "reveal-content", "from": "ro-core", "at": 3.7, "duration": 0.5, "revealText": "Giữ lại vi khuẩn!"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ro-membrane-zoom",
+      "start": 5.2,
+      "duration": 5.2,
+      "title": "ĐẦU RA TINH KHIẾT ĐẠT 99.4%",
+      "evidence": "source",
+      "source": "Test 4 Device RO engineering spec",
+      "transition": {"kind": "camera-zoom", "focusId": "ro-core", "duration": 0.65, "reason": "Phóng cận cảnh từ lõi lọc RO sang đầu ra nước sạch"},
+      "narration": {
+        "kind": "authored-demo",
+        "text": "Qua màng lọc RO, cảm biến TDS đo chất lượng xuống chỉ còn 12 ppm và vòi nước tinh khiết đạt độ sạch 99.4 phần trăm."
+      },
+      "director": {
+        "coreMeaning": "Biến đổi giọt nước thô thành giọt tinh khiết đạt 99.4% và 12 ppm",
+        "visualIntent": "Card-free FreeComposition with generated SVG assets and real geometric path morphing",
+        "rationale": "Chứng minh kết hợp Dynamic SVG assets + Geometric Path Morphing trong cảnh tự do.",
+        "beats": [
+          {"at": 0.25, "action": "reveal", "reveal": ["ro-core", "ro-morph"], "why": "Màng RO dẫn sang khối biến hình giọt nước"},
+          {"at": 1.7, "action": "transform", "reveal": ["ro-morph", "tds"], "why": "Morph đường bao giọt thành khiên bảo vệ và cảm biến TDS"},
+          {"at": 3.1, "action": "resolve", "reveal": ["faucet", "purity-marker"], "why": "Xuất nước sạch 99.4% qua vòi"}
+        ]
+      },
+      "visuals": [
+        {
+          "id": "ro-output-stage",
+          "type": "composition",
+          "at": 0.1,
+          "stage": {
+            "height": 880,
+            "nodes": [
+              {"id": "ro-core", "semanticId": "ro-core", "kind": "asset", "assetId": "ro-membrane", "text": "Màng RO", "at": 0.2, "duration": 0.45, "layout": {"x": 40, "y": 40, "width": 250, "height": 270}},
+              {"id": "ro-morph", "kind": "morph", "fromPath": "droplet", "toPath": "shield", "morphAt": 1.1, "morphDuration": 1.2, "text": "Biến đổi tinh khiết", "fill": "#CBEAD6", "at": 0.7, "duration": 0.45, "layout": {"x": 343, "y": 40, "width": 250, "height": 270}},
+              {"id": "faucet", "kind": "asset", "assetId": "clean-faucet", "text": "Vòi tinh khiết", "at": 1.6, "duration": 0.45, "layout": {"x": 646, "y": 40, "width": 250, "height": 270}},
+              {"id": "flow-1", "kind": "arrow", "from": "ro-core", "to": "ro-morph", "at": 1.0, "duration": 0.45, "stroke": "#17665D"},
+              {"id": "flow-2", "kind": "arrow", "from": "ro-morph", "to": "faucet", "at": 2.05, "duration": 0.45, "stroke": "#17665D"},
+              {"id": "tds", "kind": "asset", "assetId": "tds-sensor", "text": "Cảm biến TDS", "at": 2.4, "duration": 0.45, "layout": {"x": 150, "y": 380, "width": 260, "height": 270}},
+              {"id": "tds-marker", "kind": "marker", "factRef": "tds_out", "role": "value", "stroke": "#4365B0", "at": 2.8, "duration": 0.45, "layout": {"x": 150, "y": 670, "width": 260, "height": 80}},
+              {"id": "purity-card", "kind": "card", "tone": "success", "text": "Độ tinh khiết đạt chuẩn", "at": 3.1, "duration": 0.45, "layout": {"x": 490, "y": 410, "width": 320, "height": 110}},
+              {"id": "purity-marker", "kind": "marker", "factRef": "purity", "role": "value", "stroke": "#17665D", "at": 3.5, "duration": 0.55, "layout": {"x": 520, "y": 540, "width": 260, "height": 95}}
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
+

@@ -1,0 +1,177 @@
+{
+  "manifestVersion": "1.0.0",
+  "contractVersion": "1.0.0",
+  "templateId": "creative/research-model-intro-flow",
+  "templateVersion": "1.1.1",
+  "displayName": "Research Model Intro Flow (SPSS & SmartPLS)",
+  "supportedOutputModes": [
+    "capcut-draft"
+  ],
+  "visualOrchestration": {
+    "mode": "continuous-canvas",
+    "supportedModes": [
+      "continuous-canvas",
+      "scene-based"
+    ],
+    "persistentObjects": true,
+    "inPlaceTransitions": true,
+    "preserveBackground": true,
+    "checkpointCaching": true,
+    "crossBoundaryQa": true,
+    "noPageTransitionPolicy": true
+  },
+  "secondaryMotionCapabilities": {
+    "supported": true,
+    "directorVersion": "1.0.0",
+    "motionPersonality": "academic-research",
+    "maxConcurrentSecondary": 2,
+    "multiStageSummaryStrip": true,
+    "anchoredCallouts": true,
+    "persistentSecondaryReuse": true
+  },
+  "availableMotionBehaviors": [
+    "filter-reflow",
+    "compare-transform",
+    "group-classify",
+    "reveal-connect",
+    "object-to-data",
+    "focus-explain"
+  ],
+  "supportedRenderTargets": [
+    "remotion-video",
+    "capcut-draft"
+  ],
+  "supportedCapCutNativeCapabilities": {
+    "nativeTitles": true,
+    "nativeTheoryBlocks": false,
+    "nativeKaraokeCaptions": true,
+    "nativeKeyframes": true,
+    "paperBackgroundLayer": false
+  },
+  "customCompositionSupport": {
+    "supportsCustomSvg": true,
+    "supportsCustomReactComponents": true,
+    "creativeFallbackPolicy": "defer-to-visual-qa"
+  },
+  "themeTokenReferences": {
+    "bg": "#F5F0DF",
+    "surface": "#FFF9EB",
+    "primary": "#147D78",
+    "accent": "#E5B548",
+    "text": "#203239",
+    "muted": "#526A6E",
+    "description": "Vàng ngà ấm #F5F0DF, kem sáng #FFF9EB, xanh than #203239, teal #147D78, vàng mật ong #E5B548, xanh lam #4D83AC, cam đất #CC7752."
+  },
+  "qualityProfiles": [
+    "LIGHT_BACKGROUND",
+    "MODEL_DIAGRAM_HEAVY",
+    "TYPOGRAPHY_HEAVY"
+  ],
+  "subtitlePolicy": {
+    "preset": "academic-karaoke",
+    "backgroundTone": "LIGHT_BACKGROUND",
+    "backgroundColor": "#F5F0DF",
+    "strategy": "LIGHT_PLATE",
+    "textColor": "#203239",
+    "textColorAlt": "#1F2A30",
+    "highlightColor": "#006C65",
+    "highlightBgColor": "#F7D773",
+    "highlightBgAlpha": 0.78,
+    "plateColor": "#FFF9EB",
+    "plateAlpha": 0.94,
+    "karaokeMode": "word",
+    "phraseWindowMaxWords": 5,
+    "minContrastRatio": 4.5,
+    "graphemeSafe": true,
+    "wordBoundarySafe": true,
+    "semanticWrapping": true,
+    "fontAwareWrapping": true,
+    "fontFamily": "Times New Roman",
+    "fontFile": "timesbd.ttf",
+    "fontSizePx": 46,
+    "fontSizeCapCut": 8.8,
+    "fontWeight": 700,
+    "maxLines": 2,
+    "maxLinesFallback": 3,
+    "maxWidthPx": 840,
+    "maxLineWidthRatio": 0.86,
+    "capcutTransformY": -0.68
+  },
+  "fontRequirements": {
+    "editorialTitleFont": "Be Vietnam Pro",
+    "bodyFont": "Be Vietnam Pro",
+    "vietnameseDiacriticsRequired": true
+  },
+  "layoutCapabilities": {
+    "aspectRatio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "subtitleSafeBandY": [
+      1520,
+      1780
+    ]
+  },
+  "transitionCapabilities": [
+    "smooth-focus-pan",
+    "layered-crossfade"
+  ],
+  "assetRequirements": {
+    "supportsCustomSvg": true,
+    "supportsCustomReactComponents": true,
+    "requiresOpeningImage": false,
+    "assetRegistryScript": null
+  },
+  "qaCapabilities": {
+    "staticPreflight": true,
+    "adaptiveFrameSampling": true,
+    "domLayoutAudit": true,
+    "paperRgbAudit": false,
+    "transitionBoundaryAudit": true,
+    "actualMotionAudit": true,
+    "qaEvidenceCache": true,
+    "crossStageHandoff": true,
+    "defaultProfile": "standard"
+  },
+  "cacheCapabilities": {
+    "sceneAssetCache": true,
+    "qaEvidenceCache": true,
+    "defaultMode": "off"
+  },
+  "fallbackBehavior": "creative-path-remotion-clip",
+  "exportAdapter": {
+    "module": "scripts/template-adapters/research-model-intro-flow-adapter.mjs",
+    "renderEntry": "scripts/capcut-render.mjs",
+    "draftEntry": "scripts/capcut-draft.py"
+  },
+  "renderTargetKind": "react-dom",
+  "unsupportedRequestedCapabilities": [],
+  "motionQualityCapabilities": {
+    "supported": true,
+    "enabled": true,
+    "version": "1.0.0",
+    "absoluteTime": true,
+    "punctuationResets": false,
+    "handoff": "sampled-state-and-velocity",
+    "titleGrammar": true,
+    "adaptiveLayout": true,
+    "stableSubtitleRegion": true,
+    "boundarySampling": [
+      -3,
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      3
+    ],
+    "subjectiveReviewRequired": true
+  },
+  "titleQualityPolicy": {
+    "enabled": true,
+    "version": "1.0.0",
+    "fontAware": true,
+    "semanticGroups": true,
+    "defaultEmphasis": "none",
+    "actualDomRequired": true
+  }
+}

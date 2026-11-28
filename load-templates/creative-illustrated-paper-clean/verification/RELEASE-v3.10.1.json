@@ -1,0 +1,73 @@
+{
+  "templateId": "creative/illustrated-paper-clean",
+  "version": "3.10.1",
+  "scope": "Full private-template review,35 registered document inventory,4 deeper design/runtime comparisons,new sample generation through the normal pipeline",
+  "sample": {
+    "folder": "videos/2026-10-22-gioi-thieu-spss-smartpls",
+    "durationSeconds": 70.144,
+    "width": 1080,
+    "height": 1920,
+    "fps": "30/1",
+    "frames": 2104,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "audioSampleRate": "48000",
+    "bytes": 6752355,
+    "fullDecode": "passed",
+    "outputDirectory": [
+      "video.mp4"
+    ],
+    "sha256": "1d772a7b9a4a06f3a9c7a7b3cf7ac99948c0aa6c29b34189197c2ce2938effec"
+  },
+  "tests": {
+    "passed": 300,
+    "files": 48,
+    "typeScript": "passed"
+  },
+  "visual": {
+    "scenes": 6,
+    "riskFrames": 140,
+    "failed": 0,
+    "selectedFramesManuallyInspected": 16,
+    "decodedFinalSceneFrames": 6,
+    "decodedMotionPhases": 14,
+    "mainSketches": 4,
+    "supportingFamilies": [
+      "slide",
+      "outline",
+      "edge",
+      "stagger"
+    ],
+    "transitionFamilies": [
+      "slide",
+      "page",
+      "wipe",
+      "roll"
+    ],
+    "contentEmphasis": 0
+  },
+  "caption": {
+    "status": "passed",
+    "verbatim": true,
+    "rawASRPreserved": true,
+    "oneIndependentAudioReviewCorrection": true,
+    "pronunciationVerified": false,
+    "fullAudioModelReview": ".work/audio-review/final-full-review.json"
+  },
+  "reusableRepairs": [
+    "Readable horizontal entrances fit the72px margins",
+    "Unfold-down text enters from below, avoiding the preceding block",
+    "Supporting visibility checked during entrance,not only after settlement",
+    "Artwork prompt accepts the documented generatedArtwork envelope",
+    "Bounded alternate recognizer available when configured first model is already large-v3"
+  ],
+  "synchronizedPayloadFiles": 66,
+  "commonRuntimeOrOtherTemplatesModified": false,
+  "priorDeliveredVideoOverwritten": false,
+  "cleanup": {
+    "status": "blocked-by-policy",
+    "action": "Remove owned render scratch and redundant ImageGen copy",
+    "reason": "Automatic approval review returned blocked by policy; no cleanup was performed",
+    "finalVideoUnaffected": true
+  }
+}

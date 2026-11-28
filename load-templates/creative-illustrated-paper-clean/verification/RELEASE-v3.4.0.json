@@ -1,0 +1,19 @@
+{
+  "version": "3.4.0",
+  "unitTestsPassed": 153,
+  "testFiles": 33,
+  "typeScriptPassed": true,
+  "installedPayloadIdenticalFiles": 37,
+  "installedDecisionCasesPassed": 16,
+  "repeatSync": "already synced",
+  "mandatoryReferenceStyleOpeningImage": true,
+  "textCodeSufficiencyCannotSkipImage": true,
+  "unavailableGenerationWithoutSketchStopsBeforeRender": true,
+  "matchingSuppliedSketchCanBeReused": true,
+  "actualOpeningMediaCheckedByMidpoint": true,
+  "exceptionsRequireActualLaterUserRequest": true,
+  "bodySketchAndTransitionsRetained": true,
+  "newMediaGeneratedThisUpdate": false,
+  "existingVideosEdited": false,
+  "antigravityExecutionTested": false
+}

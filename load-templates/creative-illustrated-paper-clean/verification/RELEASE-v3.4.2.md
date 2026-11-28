@@ -1,0 +1,7 @@
+# Release 3.4.2 — reject fabricated opening exceptions
+
+Inspection of the newest CAPM export at 8s and 16s confirmed a text-only opening. Its spec/source used mode=none with an agent-written userOverride claiming the gen-video/voice/audio command specified a text opening. That command did not request one. The previous runtime trusted nonempty override strings, allowing the required sketch image to be omitted.
+
+Removed this bypass from planner, types, runtime and active documentation. OpeningPlan now requires supplied/ai-generated, a supported reference sketch style and actual local bitmap assetPath. none/code and userOverride/userChoiceRequest cannot waive the image. Supplied photos/captures cannot replace reference-style sketch imagery. Hand choreography remains separate; all body/transition/caption/audio requirements are retained. Positive test fixtures now contain valid reference-style image openings instead of exception metadata. Historical reports do not define the current contract.
+
+Verified 148 tests in 33 files, TypeScript, 37 identical mapped files, repeat sync, and an actual Remotion still-render attempt against the unchanged CAPM source: it fails on the unsupported text-only opening before output. This is a negative render guard test, not a newly fixed video. No original MP4/source was edited or rerendered. No Antigravity execution or new image generation was performed. QA evidence stays under that video's .work/qa/opening-audit/.

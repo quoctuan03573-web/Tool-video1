@@ -1,0 +1,26 @@
+[
+  {
+    "name": "default",
+    "settings": {},
+    "seconds": 4.806294099999999,
+    "bytes": 156579
+  },
+  {
+    "name": "png18",
+    "settings": {
+      "imageFormat": "png",
+      "crf": 18
+    },
+    "seconds": 7.847909999999998,
+    "bytes": 198254
+  },
+  {
+    "name": "png16",
+    "settings": {
+      "imageFormat": "png",
+      "crf": 16
+    },
+    "seconds": 7.926652900000001,
+    "bytes": 261977
+  }
+]

@@ -1,0 +1,9 @@
+# Release 3.6.0 — centered title, centered image, normal information
+
+OpeningHero now owns the required video title above the large illustration, followed by the existing information area. The title prop is required. Each of at most two title lines is centered; the illustration is centered and retains its aspect ratio. Information stays in its normal left/role-based alignment with planned supporting entrances. Other scene titles retain the previous left alignment by default. Hand position follows each centered line and moves between their offsets.
+
+Consolidated canonical opening instructions and JSX; removed the previous external-title example and duplicate DOM observation effect. Geometry checks now include title order, line centering, fit/gap and image centering. First capture waits for both font measurement and image dimensions. All existing required artwork, main-body sketch, secondary reveal, transition, caption and audio contracts remain.
+
+Automatic approval review rejected deletion of the old verification artifacts with blocked by policy. 53 historical files remain; deletion was not retried by an alternative route. The verification README and current package instructions explicitly direct agents to the current canonical contract and RELEASE-v3.6.0 only. Historical reports/scripts are not current instructions. No claim is made that these files were deleted.
+
+Validation: 154 tests in 34 files passed, TypeScript passed, 39 mapped files byte-identical and repeat sync already synced. A real Remotion still with a two-line centered title and existing illustration passed; forced left-aligned title and displaced image variants failed their intended guards. Preview/fixture/evidence are under the existing video's .work/qa/centered-opening/. Original video source and MP4 were unchanged, no new illustration was generated, and Antigravity was not directly executed.

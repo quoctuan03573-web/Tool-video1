@@ -1,0 +1,57 @@
+{
+  "version": "3.8.0",
+  "scope": "all private template runtime, guides and six-scene latest-video comparison",
+  "unitTestsPassed": 179,
+  "testFiles": 42,
+  "typeScriptPassed": true,
+  "nodeModulesSyntaxChecked": 10,
+  "installedPayloadIdenticalFiles": 55,
+  "repeatSync": "already synced",
+  "riskFrameAudit": {
+    "scenes": 6,
+    "frames": 138,
+    "failed": 0,
+    "runtimeIntegritySha256": "441b6960f8e0701a21c4b72ea9124bbcbafec6fe07bbbe2bbbbbe85a0d34c231"
+  },
+  "completeCustomMatchesUnmaskedPixels": true,
+  "autoHeightAndOverbudgetBrowserRegression": [
+    {
+      "variant": "reference",
+      "status": "rendered",
+      "sha256": "b69a21563288d78fe33470b88508c735c5741ac78ba93ccb6483fe094c3fcc96"
+    },
+    {
+      "variant": "custom",
+      "status": "rendered",
+      "sha256": "b69a21563288d78fe33470b88508c735c5741ac78ba93ccb6483fe094c3fcc96"
+    },
+    {
+      "variant": "auto",
+      "status": "rendered",
+      "sha256": "1d9d37db70ee4b202c7e96e48d3f2b80b833ed5144157989b3253d18465fb548"
+    },
+    {
+      "variant": "budget",
+      "status": "blocked",
+      "reason": "Sketch content height 794px exceeds its 200px budget or is empty. Reflow/split; do not crop/shrink."
+    }
+  ],
+  "boundaryContinuousFrames": 141,
+  "fullContinuousRender": {
+    "frames": 4903,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "originalFilesUnchanged": true,
+    "previewSha256": "74ad70340040a78566855ef0c6ead391a7dc28d1a893c8250b5018c832fba5cd",
+    "voiceRegenerated": false,
+    "captionsRegenerated": false
+  },
+  "originalProtectedFiles": 13,
+  "originalProtectedFilesUnchanged": true,
+  "manualReview": "All six original final frames compared with corrected finals; intermediate main/secondary and transition frames reviewed. Corrected full MP4 decoded for final keyframes.",
+  "antigravityExecutionTested": false,
+  "pronunciationVerified": false,
+  "approvedScriptOrVoiceRegenerated": false,
+  "qaFolder": "videos/2026-10-21-loi-nguyen-nguoi-nha-data-spss/.work/qa/full-audit"
+}

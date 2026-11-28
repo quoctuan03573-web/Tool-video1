@@ -1,0 +1,20 @@
+{
+  "version": "3.8.2",
+  "privateCaptionRecoveryOnly": true,
+  "privateCliRequiresSelectedTemplate": true,
+  "commonBehaviorRestored": true,
+  "unchangedUnrelatedFiles": 226,
+  "installedPayloadIdenticalFiles": 59,
+  "runtimeIntegrity": "passed",
+  "syntaxChecks": "passed",
+  "registeredOtherTemplatesTested": 34,
+  "futureTemplateFixtures": 1,
+  "realSTTCalls": 0,
+  "ttsCalls": 0,
+  "unitTestsPassed": 281,
+  "testFiles": 44,
+  "scopeTestsPassed": 42,
+  "typeScriptPassed": true,
+  "httpIntegration": "mocked",
+  "pronunciationVerified": false
+}

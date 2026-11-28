@@ -1,0 +1,21 @@
+{
+  "version": "3.3.7",
+  "unitTestFiles": 31,
+  "unitTestsPassed": 135,
+  "typescriptPassed": true,
+  "runtimeRenderCasesPassed": 11,
+  "videoSourceTypecheckPassed": true,
+  "currentVideoFullRenderPassed": true,
+  "installedPayloadIdenticalFiles": 30,
+  "repeatSync": "already synced, no mutation",
+  "newGuards": [
+    "Opening code/none checks actual img, SVG image, video and CSS background URLs; observes delayed insertions",
+    "Exact approved hand asset remains exempt",
+    "Legacy UI tech-ping and cursor-click files rejected by native transition audio"
+  ],
+  "limitations": [
+    "Not a pixel-semantic detector; canvas and arbitrary custom rendering still require visual QA",
+    "No Antigravity session was executed",
+    "Audio quality measurements do not replace listening"
+  ]
+}

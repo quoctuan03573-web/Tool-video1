@@ -1,0 +1,17 @@
+{
+  "version": "3.3.9",
+  "unitTestsPassed": 143,
+  "testFiles": 32,
+  "typeScriptPassed": true,
+  "installedPayloadIdenticalFiles": 30,
+  "repeatSync": "already synced",
+  "centralAuthorPortraitPriority": true,
+  "textSufficiencyDoesNotRemoveCentralPortrait": true,
+  "centralPortraitMainRevealDefault": "sketch",
+  "modernPortraitStyleSupported": true,
+  "explicitUserNoImageNoHandChoicesRespected": true,
+  "briefMentionsDoNotForcePortraits": true,
+  "generatedNewMedia": false,
+  "existingVideosEdited": false,
+  "antigravityExecutionTested": false
+}

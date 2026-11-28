@@ -1,0 +1,16 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {verifyStorySources} from '../../../scripts/template-chart-source-contract.mjs';
+const fact={id:'sample',label:'Cỡ mẫu',value:500,kind:'measurement',source:'Approved script',quote:'Có 500 phiếu.'};
+const plan=()=>({schemaVersion:2,facts:[fact],scenes:[{id:'one',narration:{text:'Có 500 phiếu.'}}]});
+const script={script:[{type:'body',text:'Có 500 phiếu.'}]};
+test('matches exact quantitative evidence in the approved script',()=>assert.equal(verifyStorySources(plan(),{script}).status,'matched-approved-input'));
+test('does not accept 500 as evidence from the numeral 5000',()=>{const p=plan();p.facts=[{...fact,quote:'Có 5000 phiếu.'}];p.scenes[0].narration.text='Có 5000 phiếu.';assert.throws(()=>verifyStorySources(p,{script:{script:[{text:'Có 5000 phiếu.'}]}}),/SOURCE_FACT_EVIDENCE/);});
+test('cannot rewrite approved narration metadata',()=>{const p=plan();p.scenes[0].narration.text='Có 600 phiếu.';assert.throws(()=>verifyStorySources(p,{script}),/NARRATION_SOURCE_MISMATCH/);});
+test('cannot change a checked source value',()=>{const p=plan();p.facts=[{...fact,value:600}];assert.throws(()=>verifyStorySources(p,{script,inputFacts:[fact]}),/SOURCE_FACT_MISMATCH/);});
+test('cannot silently change units',()=>{const p=plan();p.facts=[{...fact,unit:'%'}];assert.throws(()=>verifyStorySources(p,{script,inputFacts:[fact]}),/SOURCE_FACT_MISMATCH/);});
+test('cannot remove synthetic status from checked inputs',()=>{const p=plan();const source={...fact,synthetic:true};assert.throws(()=>verifyStorySources(p,{script,inputFacts:[source]}),/SOURCE_FACT_MISMATCH/);});
+test('cannot change a source association into causal evidence',()=>{const p=plan();p.facts=[{...fact,kind:'causal'}];assert.throws(()=>verifyStorySources(p,{script,inputFacts:[{...fact,kind:'correlation'}]}),/SOURCE_FACT_MISMATCH/);});
+test('ambiguous duplicate source ids are rejected',()=>assert.throws(()=>verifyStorySources(plan(),{script,inputFacts:[fact,fact]}),/SOURCE_FACTS_SCHEMA/));
+test('authored silent fixtures are identified, not claimed as audio-verified',()=>{const p=plan();p.scenes[0].narration.kind='authored-demo';assert.deepEqual(verifyStorySources(p,{demo:true}),{status:'authored-demo',audioAlignmentVerified:false});});
+test('demo exemption is not accepted for approved narration metadata',()=>assert.throws(()=>verifyStorySources(plan(),{demo:true}),/DEMO_NARRATION_STATUS/));

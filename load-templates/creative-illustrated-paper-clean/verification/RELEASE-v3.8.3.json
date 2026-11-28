@@ -1,0 +1,25 @@
+{
+  "version": "3.8.3",
+  "sharedCoreApi": 1,
+  "commonAlignerSha256": "66d0868e5175917627b4ed45adb9fbb34b8466def64deca67a03f0cdd9a5f780",
+  "commonDefaultCompatibilityCases": [
+    "single configured model",
+    "API-error fallback only",
+    "stop on alignment error"
+  ],
+  "privateWrapperLines": 17,
+  "installedPayloadIdenticalFiles": 61,
+  "runtimeIntegrity": "passed",
+  "syntaxChecks": "passed",
+  "unitTestsPassed": 288,
+  "testFiles": 45,
+  "scopeTestsPassed": 44,
+  "corePolicyTestsPassed": 5,
+  "otherRegisteredTemplatesTested": 34,
+  "futureTemplateFixtures": 1,
+  "typeScriptPassed": true,
+  "httpIntegration": "mocked",
+  "realSTTCalls": 0,
+  "ttsCalls": 0,
+  "pronunciationVerified": false
+}

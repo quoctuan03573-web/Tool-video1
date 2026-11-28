@@ -1,0 +1,37 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {auditStory,duplicatesNarration,isDefaultEvidenceLabel} from '../../../src/templates/creative/template-chart/director.mjs';
+import {validatePlan,resolvePlan} from '../../../src/templates/creative/template-chart/timing.mjs';
+const primitive=()=>({id:'idea',kind:'icon',icon:'ShieldCheck',at:0,layout:{x:100,y:100,width:180,height:180}});
+const plan=()=>({schemaVersion:2,template:'creative/template-chart',fps:30,width:1080,height:1920,facts:[],publication:{audience:'demo'},scenes:[{id:'new-idea',title:'Ý tưởng mới',start:0,duration:5,evidence:'conceptual',narration:{text:'Thiết kế bảng hỏi cần rõ nghĩa, chọn đúng đối tượng khảo sát và kiểm tra độ tin cậy.'},director:{coreMeaning:'Chuẩn bị trước khảo sát',visualIntent:'Một hình thức minh họa mới chưa có tên trong danh mục',rationale:'Hình ảnh phục vụ ý nghĩa',beats:[{at:0,reveal:['idea'],why:'Đưa đối tượng vào hình'}]},visuals:[{id:'free',type:'composition',at:0,items:[],stage:{height:900,nodes:[primitive()]}}]}]});
+const fact={id:'alpha',label:'Alpha',value:.4,kind:'synthetic',source:'Authored example'};
+test('an original visual expression needs no scene/preset enum',()=>assert.equal(validatePlan(plan()).schemaVersion,2));
+test('narration stays metadata; short semantic keywords pass',()=>{const p=plan();p.scenes[0].visuals[0].stage.nodes.push({id:'keyword',kind:'label',text:'Rõ nghĩa',at:.5});assert.equal(auditStory(p).status,'passed');});
+test('copied narration in visual text is rejected',()=>{const p=plan();p.scenes[0].theory=[{id:'copy',text:p.scenes[0].narration.text,at:0,end:5}];assert.throws(()=>validatePlan(p),/NARRATION_AS_VISUAL/);});
+test('custom literal text is detectable by the same narration heuristic',()=>assert.equal(duplicatesNarration('Thiết kế bảng hỏi cần rõ nghĩa, chọn đúng đối tượng khảo sát và kiểm tra độ tin cậy.','Thiết kế bảng hỏi cần rõ nghĩa, chọn đúng đối tượng khảo sát và kiểm tra độ tin cậy.'),true));
+test('long exact terminology can have an explicit justified exception',()=>{const p=plan();p.scenes[0].theory=[{id:'quote',text:p.scenes[0].narration.text,at:0,end:5}];p.scenes[0].director.textExceptions=[{target:'quote',kind:'quotation',reason:'Cần đối chiếu nguyên văn định nghĩa được trích dẫn'}];assert.equal(auditStory(p).status,'passed');});
+test('explanation cannot silently become a text-only scene',()=>{const p=plan();p.scenes[0].visuals[0].stage.nodes=[{id:'idea',kind:'text',text:'Nội dung',at:0}];assert.throws(()=>validatePlan(p),/TEXT_ONLY_SCENE/);});
+test('a purposeful typographic question is allowed',()=>{const p=plan();p.scenes[0].director.textOnly={purpose:'question',reason:'Dừng một nhịp đặt câu hỏi'};p.scenes[0].visuals[0].stage.nodes=[{id:'idea',kind:'text',text:'Vì sao?',at:0}];assert.equal(auditStory(p).status,'passed');});
+test('v2 has no arbitrary four-visual cap',()=>{const p=plan();p.scenes[0].visuals=Array.from({length:5},(_,i)=>({id:'v'+i,type:'composition',at:0,items:[],stage:{height:100,nodes:[{...primitive(),id:'n'+i}]}}));p.scenes[0].director.beats[0].reveal=['n0'];assert.equal(validatePlan(p),p);});
+test('unknown custom components are not silently replaced with a standard chart',()=>{const p=plan();p.scenes[0].visuals=[{id:'idea',type:'custom',renderer:'EntirelyNewDrawing',description:'A new graphic implemented in this video',preferredHeight:900,at:0,items:[]}];assert.equal(validatePlan(p),p);});
+test('custom visuals still need a measurable stage contract',()=>{const p=plan();p.scenes[0].visuals=[{id:'idea',type:'custom',renderer:'X',at:0,items:[]}];assert.throws(()=>validatePlan(p),/CUSTOM/);});
+test('bound values cannot disagree with their source facts',()=>{const p=plan();p.facts=[fact];p.scenes[0].visuals=[{id:'idea',type:'number',at:0,items:[{id:'a',at:0,label:'Alpha',value:.9,factRef:'alpha'}]}];assert.throws(()=>validatePlan(p),/DATA_MISMATCH/);});
+test('numeric markers cannot invent source-less statistics',()=>{const p=plan();p.scenes[0].visuals[0].stage.nodes=[{...primitive(),kind:'marker',factRef:'missing'}];assert.throws(()=>validatePlan(p),/FACT_REFERENCE/);});
+test('correlation is not accepted as causal evidence',()=>{const p=plan();p.facts=[{...fact,kind:'correlation'}];p.scenes[0].visuals[0].stage.nodes.push({...primitive(),id:'second',at:0},{id:'edge',kind:'connector',from:'idea',to:'second',at:1,relation:'causal',factRef:'alpha'});assert.throws(()=>validatePlan(p),/FALSE_CAUSALITY/);});
+test('public synthetic values need contextual provenance without a footer',()=>{const p=plan();p.facts=[fact];p.publication={audience:'public'};assert.throws(()=>validatePlan(p),/PUBLIC_SYNTHETIC_CONTEXT/);p.publication.syntheticContext={channel:'description',text:'Đây là một tình huống giả định.'};assert.equal(validatePlan(p),p);});
+test('the old provenance overlay and diacritic variants are rejected as visual labels',()=>{for(const text of ['SỐ LIỆU MINH HỌA','so lieu minh hoa','Dữ liệu minh họa'])assert.equal(isDefaultEvidenceLabel(text),true);const p=plan();p.scenes[0].theory=[{id:'footer',text:'SỐ LIỆU MINH HỌA',at:0,end:5}];assert.throws(()=>validatePlan(p),/DEFAULT_EVIDENCE_OVERLAY/);});
+test('unbounded remote image dependencies are rejected',()=>{const p=plan();p.scenes[0].visuals[0].stage.nodes=[{...primitive(),kind:'image',src:'https://example.com/image.png'}];assert.throws(()=>validatePlan(p),/LOCAL_IMAGE_REQUIRED/);});
+test('JSON cannot inject arbitrary HTML/SVG scripts',()=>{const p=plan();p.scenes[0].visuals[0].stage.nodes=[{...primitive(),kind:'svg',paths:[{d:'<script>steal()</script>'}]}];assert.throws(()=>validatePlan(p),/SVG_PATH_DATA/);});
+test('connectors cannot arrive before referenced objects',()=>{const p=plan();p.scenes[0].visuals[0].stage.nodes.push({...primitive(),id:'second',at:2},{id:'edge',kind:'connector',from:'idea',to:'second',at:1});assert.throws(()=>validatePlan(p),/CONNECTOR_BEFORE_OBJECT/);});
+test('intentional overlaps need explicit targets and a reason',()=>{const p=plan();p.scenes[0].visuals[0].stage.nodes[0].overlapWith=['other'];assert.throws(()=>validatePlan(p),/INTENTIONAL_OVERLAP/);});
+test('a data scale cannot reverse its domain accidentally',()=>{const p=plan();p.facts=[fact];p.scenes[0].visuals[0].stage.nodes[0].binding={property:'width',factRef:'alpha',domain:[1,0],range:[0,500]};assert.throws(()=>validatePlan(p),/DATA_BINDING_SCALE/);});
+test('primitive beats can be anchored to approved audio words',()=>{const p=plan();p.scenes[0].visuals[0].stage.nodes[0].at={phrase:'rõ nghĩa'};p.scenes[0].director.beats[0].at={phrase:'rõ nghĩa'};const r=resolvePlan(p,{words:[{word:'rõ',start:1,end:1.2},{word:'nghĩa',start:1.2,end:1.6}]});assert.equal(r.scenes[0].visuals[0].stage.nodes[0].at,1);assert.equal(r.timingEvidence.precision,'word');});
+
+test('approved production opening requires illustration, not just an icon',()=>{
+ const p=plan();p.scenes[0].narration.kind='approved';
+ assert.throws(()=>validatePlan(p),/OPENING_ILLUSTRATION/);
+ p.scenes[0].visuals.push({id:'opening-art',type:'artwork',src:'illustrations/opening.jpg',at:2,items:[]});
+ assert.throws(()=>validatePlan(p),/OPENING_ILLUSTRATION/);
+ p.scenes[0].visuals[p.scenes[0].visuals.length-1].at=0;
+ assert.doesNotThrow(()=>validatePlan(p));
+});

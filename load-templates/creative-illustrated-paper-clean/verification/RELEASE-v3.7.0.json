@@ -1,0 +1,102 @@
+{
+  "version": "3.7.0",
+  "unitTestsPassed": 160,
+  "testFiles": 36,
+  "typeScriptPassed": true,
+  "installedPayloadIdenticalFiles": 41,
+  "repeatSync": "already synced",
+  "transitionModes": 17,
+  "newTransitionModes": [
+    "page-up",
+    "page-down",
+    "roll-up",
+    "roll-down",
+    "peel-top-right",
+    "peel-bottom-left",
+    "wipe-up",
+    "wipe-down"
+  ],
+  "newSecondaryModes": [
+    "reveal-center",
+    "reveal-diagonal",
+    "iris-reveal",
+    "pop-up",
+    "unfold-down",
+    "unfold-right"
+  ],
+  "renderedFrames": 47,
+  "renderedVariants": [
+    "page-up",
+    "page-down",
+    "roll-up",
+    "roll-down",
+    "peel-top-right",
+    "peel-bottom-left",
+    "wipe-up",
+    "wipe-down",
+    "page-left"
+  ],
+  "backwardSeekDeterministic": true,
+  "visualInspection": "Opening, both vertical flips, both roll directions, both peel directions, main drawing hand, partial and completed supporting entrances inspected. No full production video rendered.",
+  "highlightDefaultOff": true,
+  "highlightBudget": "at most 1 justified phrase <=8 words per scene",
+  "manualCssEmphasisNeedsSourceAndVisualReview": true,
+  "criticalNumericSymbolsCheckedIncludingSeparateTokens": true,
+  "captionTextFromApprovedScript": true,
+  "pronunciationVerified": false,
+  "pronunciationReviewRequired": "Listen to names, terms, numbers and correction passages. Text/STT tests are not proof of spoken pronunciation.",
+  "protectedFilesUnchanged": [
+    {
+      "file": "src/templates/creative/illustrated-paper-clean/OpeningHero.tsx",
+      "sha256": "aabb2c9aa0a6033db1c3a201cb6891f51f9c68bebc9a5ee75ed93e1712d5e177"
+    },
+    {
+      "file": "src/templates/creative/illustrated-paper-clean/openingLayout.ts",
+      "sha256": "6ff92b436146746040d3bb21105734924009b009678d75f6a46c8e3cce799b5d"
+    },
+    {
+      "file": "src/templates/creative/illustrated-paper-clean/HandwrittenTitle.tsx",
+      "sha256": "211320128153282715952c49a39ec32c650fcf728742ac655abd4a7dfb0554cc"
+    },
+    {
+      "file": "src/templates/creative/illustrated-paper-clean/voice-profile.json",
+      "sha256": "d75a02798cb09a955ee59dab503e0eb88b202bf353d0f2d054daacdfe27fc4e3"
+    },
+    {
+      "file": "src/templates/creative/illustrated-paper-clean/voice-direction.mjs",
+      "sha256": "d64ebaa51ece3654e7c705f5c56707bcee725b19fcef0fa767a954d18389c6fd"
+    },
+    {
+      "file": "src/templates/creative/illustrated-paper-clean/tts.mjs",
+      "sha256": "4db3fe8e1c3c37d8f8b53dbd70d755d5ab8a0c24940f22219bc120c6081355ba"
+    },
+    {
+      "file": "src/templates/creative/illustrated-paper-clean/TransitionAudio.tsx",
+      "sha256": "54226bfa1515db9a6981c0d2f6ce58c4e16cc350064b74265b087deaef80ea87"
+    },
+    {
+      "file": "src/templates/creative/illustrated-paper-clean/sweep.ts",
+      "sha256": "fec2cca3322c0d5a3cc5a86828c34126654b06f36d99317dc6ac56c2b9e148fa"
+    },
+    {
+      "file": "src/templates/creative/illustrated-paper-clean/captionFidelity.ts",
+      "sha256": "d181f64ec303405314967329acc1acd54e924c8c18b311b973a46e24a541dc5a"
+    },
+    {
+      "file": "src/templates/creative/illustrated-paper-clean/Paper.tsx",
+      "sha256": "eccbefd8200a80c5972f8061a15cad51b7dbdaec95b673368e30db342ae7a0de"
+    },
+    {
+      "file": "src/templates/creative/illustrated-paper-clean/SketchContract.tsx",
+      "sha256": "935f994903d6d25bff526b56c3ff811d92e495282886b0e47f8399a5f21e95b9"
+    }
+  ],
+  "originalVideoSourceChanged": false,
+  "originalMP4Rerendered": false,
+  "antigravityExecutionTested": false,
+  "qaLocation": "videos/2026-10-15-mo-hinh-tam-1989-davis/.work/qa/motion-expansion",
+  "capcutSources": [
+    "https://www.capcut.com/explore/page-transition-effect",
+    "https://www.capcut.com/help/transitions-in-capcut"
+  ]
+}

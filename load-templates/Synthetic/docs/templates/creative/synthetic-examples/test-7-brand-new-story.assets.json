@@ -1,0 +1,110 @@
+{
+  "assets": [
+    {
+      "id": "solar-panel",
+      "name": "Tấm pin năng lượng mặt trời",
+      "description": "Photovoltaic roof solar array collecting sunlight rays",
+      "viewBox": [0, 0, 180, 180],
+      "tags": ["solar panel", "tam pin", "pin mat troi", "quang dien"],
+      "semanticRoles": ["source", "energy-capture"],
+      "layers": [
+        {
+          "part": "sun-rays",
+          "motion": "pulse",
+          "shapes": [
+            {"tag": "circle", "cx": 140, "cy": 38, "r": 16, "fill": "warm", "stroke": "#B86B14", "strokeWidth": 2.4},
+            {"tag": "line", "x1": 114, "y1": 54, "x2": 96, "y2": 68, "stroke": "#B86B14", "strokeWidth": 3, "dash": "4 4"},
+            {"tag": "line", "x1": 130, "y1": 62, "x2": 116, "y2": 80, "stroke": "#B86B14", "strokeWidth": 3, "dash": "4 4"}
+          ]
+        },
+        {
+          "part": "pv-array",
+          "shapes": [
+            {"tag": "polygon", "points": "26,128 58,64 148,64 118,128", "fill": "blue", "stroke": "ink"},
+            {"tag": "line", "x1": 42, "y1": 96, "x2": 133, "y2": 96, "stroke": "paper", "strokeWidth": 2},
+            {"tag": "line", "x1": 88, "y1": 64, "x2": 58, "y2": 128, "stroke": "paper", "strokeWidth": 2},
+            {"tag": "line", "x1": 118, "y1": 64, "x2": 88, "y2": 128, "stroke": "paper", "strokeWidth": 2},
+            {"tag": "line", "x1": 68, "y1": 128, "x2": 68, "y2": 152, "stroke": "ink", "strokeWidth": 4},
+            {"tag": "line", "x1": 102, "y1": 128, "x2": 102, "y2": 152, "stroke": "ink", "strokeWidth": 4}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inverter-box",
+      "name": "Bộ hòa lưới Inverter",
+      "description": "DC-to-AC solar hybrid inverter converting DC solar energy into usable AC electricity",
+      "viewBox": [0, 0, 180, 180],
+      "tags": ["inverter box", "bo hoa luoi", "inverter", "bien tan"],
+      "semanticRoles": ["converter", "mechanism"],
+      "layers": [
+        {
+          "part": "chassis",
+          "shapes": [
+            {"tag": "rect", "x": 38, "y": 32, "width": 104, "height": 118, "rx": 14, "fill": "paper", "stroke": "ink"},
+            {"tag": "rect", "x": 52, "y": 46, "width": 76, "height": 42, "rx": 8, "fill": "teal", "stroke": "ink", "strokeWidth": 2}
+          ]
+        },
+        {
+          "part": "sine-wave",
+          "motion": "bob",
+          "shapes": [
+            {"tag": "path", "d": "M 62 67 Q 76 50 90 67 T 118 67", "fill": "none", "stroke": "#17665D", "strokeWidth": 3.5},
+            {"tag": "circle", "cx": 66, "cy": 114, "r": 8, "fill": "warm", "stroke": "ink", "strokeWidth": 2},
+            {"tag": "circle", "cx": 114, "cy": 114, "r": 8, "fill": "#17665D", "stroke": "ink", "strokeWidth": 2},
+            {"tag": "text", "x": 90, "y": 140, "fontSize": 16, "fill": "ink", "text": "AC"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grid-meter",
+      "name": "Công tơ điện 2 chiều",
+      "description": "Smart bidirectional utility grid meter",
+      "viewBox": [0, 0, 180, 180],
+      "tags": ["grid meter", "cong to dien", "dong ho dien", "luoi dien"],
+      "semanticRoles": ["meter", "interface"],
+      "layers": [
+        {
+          "part": "dial",
+          "shapes": [
+            {"tag": "circle", "cx": 90, "cy": 88, "r": 54, "fill": "paper", "stroke": "ink"},
+            {"tag": "rect", "x": 54, "y": 66, "width": 72, "height": 28, "rx": 5, "fill": "warm", "stroke": "ink", "strokeWidth": 2},
+            {"tag": "text", "x": 90, "y": 86, "fontSize": 16, "fill": "ink", "text": "kWh"}
+          ]
+        },
+        {
+          "part": "bidirectional-arrow",
+          "motion": "pulse",
+          "shapes": [
+            {"tag": "path", "d": "M 58 112 L 122 112", "stroke": "#17665D", "strokeWidth": 3.5}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "home-appliances",
+      "name": "Thiết bị điện gia đình",
+      "description": "Household electrical load powered cleanly",
+      "viewBox": [0, 0, 180, 180],
+      "tags": ["home appliances", "thiet bi gia dinh", "ngoai nha", "tieu thu dien"],
+      "semanticRoles": ["target", "consumer"],
+      "layers": [
+        {
+          "part": "house",
+          "shapes": [
+            {"tag": "polygon", "points": "28,84 90,32 152,84", "fill": "coral", "stroke": "ink"},
+            {"tag": "rect", "x": 42, "y": 84, "width": 96, "height": 64, "rx": 6, "fill": "paper", "stroke": "ink"}
+          ]
+        },
+        {
+          "part": "power-flow",
+          "motion": "pulse",
+          "shapes": [
+            {"tag": "polygon", "points": "92,94 78,118 92,118 86,138 106,112 92,112", "fill": "warm", "stroke": "ink", "strokeWidth": 2}
+          ]
+        }
+      ]
+    }
+  ]
+}

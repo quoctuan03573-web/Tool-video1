@@ -1,0 +1,11 @@
+✔ aligned duplicate timestamps are valid, altered text or word order is detected (8.6229ms)
+Typography fixture evidence: C:\premium-workflow-create-video\premium-workflow-create-video\premium-text-to-video\.test-work\text-rendering-QnwHRo
+✔ real Chromium karaoke stays exact across duplicate timestamps and custom SVG reports distortion (5192.3001ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5581.4756

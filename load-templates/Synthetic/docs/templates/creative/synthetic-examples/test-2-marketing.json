@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 2,
+  "template": "creative/synthetic",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "facts": [
+    {"id": "conv_before", "label": "Tỉ lệ chốt đơn khi chọn bừa", "value": 42, "unit": "%", "decimals": 0, "kind": "synthetic", "synthetic": true, "source": "Test 2 Marketing simulation"},
+    {"id": "conv_after", "label": "Tỉ lệ chốt đơn khi tối ưu trải nghiệm", "value": 78, "unit": "%", "decimals": 0, "kind": "synthetic", "synthetic": true, "source": "Test 2 Marketing simulation"},
+    {"id": "beta_exp", "label": "Tác động trải nghiệm", "value": 0.54, "decimals": 2, "kind": "synthetic", "synthetic": true, "source": "Test 2 Marketing simulation"}
+  ],
+  "publication": {
+    "audience": "demo",
+    "syntheticContext": {"channel": "narration", "text": "Số liệu mô phỏng tình huống mua trà sữa để minh họa hành vi tiêu dùng."}
+  },
+  "scenes": [
+    {
+      "id": "mkt-customer-store",
+      "start": 0,
+      "duration": 5.5,
+      "title": "KHÁCH HÀNG CHỌN MÓN VÀ BỎ VÀO GIỎ",
+      "titleStyle": "handwritten",
+      "evidence": "synthetic",
+      "narration": {
+        "kind": "authored-demo",
+        "text": "Số liệu mô phỏng tình huống mua trà sữa: khách hàng ghé cửa hàng, nhấc ly trà sữa yêu thích bỏ thẳng vào giỏ hàng và mở hộp ưu đãi đi kèm."
+      },
+      "director": {
+        "coreMeaning": "Mô phỏng hành vi chọn sản phẩm và thêm vào giỏ hàng thực tế",
+        "visualIntent": "Card-free InteractiveRig with true full-trajectory move-into containment",
+        "rationale": "Người xem thấy đồ vật di chuyển trọn vẹn vào giỏ hàng thay vì đứng im tách rời.",
+        "beats": [
+          {"at": 0.2, "action": "reveal", "reveal": ["buyer", "tea-cup"], "why": "Khách hàng đứng trước sản phẩm trà sữa"},
+          {"at": 1.6, "action": "interact", "reveal": ["cart-box"], "why": "Ly trà sữa đi trọn quỹ đạo vào giỏ hàng"},
+          {"at": 3.4, "action": "open", "reveal": ["gift-box"], "why": "Mở hộp quà ưu đãi giúp tỉ lệ chốt đạt 78%"}
+        ]
+      },
+      "visuals": [
+        {
+          "id": "rig-mkt-shop",
+          "type": "scene-story",
+          "presentation": "free",
+          "at": 0,
+          "title": "TRẢI NGHIỆM CHỐT ĐƠN TRỰC QUAN",
+          "items": [
+            {"id": "buyer", "objectKind": "customer", "pose": "choosing", "label": "Khách hàng", "color": "#4365B0", "at": 0.15, "duration": 0.45},
+            {"id": "tea-cup", "semanticId": "hero-product", "objectKind": "milk-tea", "label": "Ly trà sữa", "badge": "Best Seller", "color": "#BC623D", "at": 0.5, "duration": 0.45},
+            {"id": "cart-box", "semanticId": "shop-cart", "objectKind": "shopping-cart", "label": "Giỏ hàng", "color": "#17665D", "at": 0.9, "duration": 0.45},
+            {"id": "gift-box", "objectKind": "product-box", "label": "Combo ưu đãi", "value": 78, "unit": "%", "factRef": "conv_after", "color": "#B86B14", "at": 2.3, "duration": 0.45}
+          ],
+          "interactions": [
+            {"kind": "pick-up", "from": "tea-cup", "at": 1.3, "duration": 0.45},
+            {"kind": "move-into", "from": "tea-cup", "to": "cart-box", "at": 1.85, "duration": 0.95, "label": "Đã thêm!"},
+            {"kind": "open", "from": "gift-box", "at": 3.4, "duration": 0.6},
+            {"kind": "connect-flow", "from": "cart-box", "to": "gift-box", "at": 4.0, "duration": 0.5, "status": "ok"}
+          ],
+          "summary": {"at": 4.5, "duration": 0.45, "label": "Tỉ lệ chốt đơn đạt:", "value": 78, "unit": "%", "factRef": "conv_after", "decimals": 0, "color": "#17665D"}
+        }
+      ]
+    },
+    {
+      "id": "mkt-conversion-bars",
+      "start": 5.5,
+      "duration": 4.5,
+      "title": "SO SÁNH TỈ LỆ CHỐT ĐƠN TRƯỚC & SAU",
+      "evidence": "synthetic",
+      "transition": {"kind": "object-to-chart", "duration": 0.65, "reason": "Tổ chức kết quả giỏ hàng thành biểu đồ cột so sánh"},
+      "narration": {
+        "kind": "authored-demo",
+        "text": "Biểu đồ cột cho thấy tỉ lệ chốt đơn tăng từ 42 phần trăm lên 78 phần trăm khi tối ưu điểm chạm."
+      },
+      "director": {
+        "coreMeaning": "So sánh chênh lệch chốt đơn giữa hai kịch bản",
+        "visualIntent": "Vertical bars with threshold and zoom highlight",
+        "rationale": "Chứng minh hiệu quả bằng số liệu đo.",
+        "beats": [
+          {"at": 0.3, "action": "reveal", "reveal": ["c-before", "c-after"], "why": "Vẽ 2 cột so sánh"},
+          {"at": 2.0, "action": "highlight", "reveal": ["c-after"], "why": "Nhấn mạnh mức 78% vượt trội"}
+        ]
+      },
+      "visuals": [
+        {
+          "id": "mkt-bars",
+          "type": "bars",
+          "at": 0.15,
+          "axesAt": 0.2,
+          "orientation": "vertical",
+          "minValue": 0,
+          "maxValue": 100,
+          "unit": "%",
+          "items": [
+            {"id": "c-before", "label": "Chưa tối ưu", "value": 42, "factRef": "conv_before", "color": "#BC623D", "at": 0.45, "duration": 0.65},
+            {"id": "c-after", "label": "Tối ưu điểm chạm", "value": 78, "factRef": "conv_after", "color": "#17665D", "at": 0.9, "duration": 0.65}
+          ],
+          "zoomFocus": [{"at": 2.1, "duration": 0.6, "targets": ["c-after"], "scale": 1.15}]
+        }
+      ]
+    },
+    {
+      "id": "mkt-loyalty-model",
+      "start": 10.0,
+      "duration": 4.5,
+      "title": "MÔ HÌNH HÀNH VI MUA LẶP LẠI",
+      "evidence": "synthetic",
+      "transition": {"kind": "camera-pan", "direction": "left", "duration": 0.62},
+      "narration": {
+        "kind": "authored-demo",
+        "text": "Trải nghiệm cửa hàng thuận tiện thúc đẩy sự hài lòng và tăng trung thành với hệ số tác động 0.54."
+      },
+      "director": {
+        "coreMeaning": "Chuỗi nhân quả từ trải nghiệm mua đến lòng trung thành",
+        "visualIntent": "Path model diagram with animated causal arrows",
+        "rationale": "Khép lại bằng cơ chế hành vi.",
+        "beats": [
+          {"at": 0.3, "action": "reveal", "reveal": ["n-exp", "n-sat", "n-loy"], "why": "Hiển thị 3 biến hành vi"},
+          {"at": 1.8, "action": "highlight", "reveal": ["n-loy"], "why": "Chốt đích lòng trung thành"}
+        ]
+      },
+      "visuals": [
+        {
+          "id": "mkt-path",
+          "type": "model",
+          "at": 0.15,
+          "items": [
+            {"id": "n-exp", "label": "Trải nghiệm mua", "color": "#4365B0", "at": 0.25},
+            {"id": "n-sat", "label": "Hài lòng", "color": "#17665D", "at": 0.65},
+            {"id": "n-loy", "label": "Quay lại", "color": "#B86B14", "at": 1.05}
+          ],
+          "edges": [
+            {"id": "e1", "from": "n-exp", "to": "n-sat", "at": 1.35, "label": "β = 0.54"},
+            {"id": "e2", "from": "n-sat", "to": "n-loy", "at": 2.15, "label": "Mua lặp lại"}
+          ]
+        }
+      ]
+    }
+  ]
+}
+

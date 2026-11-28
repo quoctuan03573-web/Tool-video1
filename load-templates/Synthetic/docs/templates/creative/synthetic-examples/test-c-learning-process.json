@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 2,
+  "template": "creative/synthetic",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "publication": {
+    "audience": "demo",
+    "syntheticContext": {
+      "channel": "description",
+      "text": "Test C: Quy trình học tập chủ động từ Đọc tài liệu, Ghi nhớ, Luyện tập đến Đánh giá kết quả."
+    }
+  },
+  "facts": [
+    {"id": "passive_retain", "label": "Tỷ lệ nhớ khi chỉ đọc thụ động", "value": 20, "unit": "%", "decimals": 0, "kind": "synthetic", "synthetic": true, "source": "Mô phỏng tỷ lệ ghi nhớ thụ động"},
+    {"id": "active_retain", "label": "Tỷ lệ nhớ khi luyện tập chủ động", "value": 85, "unit": "%", "decimals": 0, "kind": "synthetic", "synthetic": true, "source": "Mô phỏng tỷ lệ ghi nhớ chủ động"},
+    {"id": "goal_score", "label": "Điểm đánh giá mục tiêu đầu ra", "value": 95, "unit": " điểm", "decimals": 0, "kind": "synthetic", "synthetic": true, "source": "Mô phỏng điểm đánh giá kết quả"}
+  ],
+  "scenes": [
+    {
+      "id": "learn-read-memorize",
+      "start": 0,
+      "duration": 5.0,
+      "title": "BƯỚC 1 & 2: ĐỌC TÀI LIỆU VÀ KÍCH HOẠT GHI NHỚ",
+      "evidence": "synthetic",
+      "narration": {
+        "text": "Học tập hiệu quả bắt đầu từ việc đọc tài liệu có chọn lọc, dùng bút ghi chú từ khóa để kích hoạt vùng ghi nhớ trong não bộ.",
+        "kind": "authored-demo"
+      },
+      "director": {
+        "coreMeaning": "Kết hợp đọc sách với ghi chép từ khóa giúp chuyển thông tin vào bộ nhớ não bộ.",
+        "visualIntent": "Dùng hình minh họa Sách giáo trình, Cây bút ghi chép và Não bộ phát sáng khi kết nối.",
+        "rationale": "Thể hiện trực quan các vật thể học tập và tương tác truyền kiến thức.",
+        "beats": [
+          {"at": 0.1, "action": "reveal", "reveal": ["rig-learn-1"], "why": "Hiện Sách tài liệu, Bút ghi chú và Não bộ."},
+          {"at": 1.5, "action": "interact", "reveal": ["l-book", "l-pen"], "why": "Bút trích xuất ý chính từ sách tài liệu."},
+          {"at": 2.9, "action": "interact", "reveal": ["l-brain"], "why": "Luồng kiến thức nạp vào não bộ ghi nhớ."}
+        ]
+      },
+      "visuals": [
+        {
+          "id": "rig-learn-1",
+          "type": "interaction",
+          "title": "TƯƠNG TÁC ĐỌC TÀI LIỆU & GHI NHỚ SÂU",
+          "at": 0,
+          "duration": 0.35,
+          "items": [
+            {"id": "l-book", "label": "1. Đọc tài liệu gốc", "objectKind": "book", "value": 20, "decimals": 0, "unit": "%", "factRef": "passive_retain", "at": 0.1, "duration": 0.35},
+            {"id": "l-pen", "label": "2. Ghi chú từ khóa", "objectKind": "pen", "badge": "Active Recall", "color": "#B86B14", "at": 0.5, "duration": 0.35},
+            {"id": "l-brain", "label": "3. Kích hoạt Ghi nhớ", "objectKind": "brain", "value": 85, "decimals": 0, "unit": "%", "factRef": "active_retain", "numberMotion": "roll", "color": "#17665D", "at": 0.9, "duration": 0.35}
+          ],
+          "interactions": [
+            {"at": 1.4, "duration": 0.7, "kind": "connect-flow", "from": "l-book", "to": "l-pen", "status": "ok"},
+            {"at": 2.4, "duration": 0.8, "kind": "move-into", "from": "l-pen", "to": "l-brain", "label": "Nhớ 85%!", "status": "ok"},
+            {"at": 3.6, "duration": 0.8, "kind": "pulse-highlight", "from": "l-brain", "targets": ["l-brain"], "label": "Ghi nhớ sâu", "status": "ok"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "learn-practice-evaluate",
+      "start": 5.0,
+      "duration": 5.2,
+      "title": "BƯỚC 3 & 4: LUYỆN TẬP & ĐÁNH GIÁ KẾT QUẢ",
+      "transition": {"kind": "paper-slide", "duration": 0.62, "direction": "left", "reason": "Trượt trang giấy sang giai đoạn luyện tập và đánh giá"},
+      "evidence": "synthetic",
+      "narration": {
+        "text": "Tiếp theo, người học luyện tập thực hành theo đồng hồ bấm giờ và kiểm tra độ chính xác trên bảng mục tiêu để đạt 95 điểm.",
+        "kind": "authored-demo"
+      },
+      "director": {
+        "coreMeaning": "Luyện tập có giới hạn thời gian và đánh giá phản hồi giúp tối ưu kết quả đầu ra.",
+        "visualIntent": "Kết hợp Nhân vật học viên, Đồng hồ luyện tập, Bia mục tiêu đánh giá và Cúp hoàn thành.",
+        "rationale": "Hoàn thiện chu trình 4 bước học tập bằng đồ vật và nhân vật minh họa sinh động.",
+        "beats": [
+          {"at": 0.1, "action": "reveal", "reveal": ["rig-learn-2"], "why": "Hiện học viên, đồng hồ luyện tập, bia mục tiêu và cúp kết quả."},
+          {"at": 1.6, "action": "interact", "reveal": ["l-student", "l-clock"], "why": "Học viên luyện tập theo đồng hồ bấm giờ."},
+          {"at": 3.1, "action": "resolve", "reveal": ["l-target", "l-trophy"], "why": "Đánh giá kết quả đạt 95 điểm trên mục tiêu."}
+        ]
+      },
+      "visuals": [
+        {
+          "id": "rig-learn-2",
+          "type": "scene-story",
+          "title": "LUYỆN TẬP THỰC HÀNH & ĐÁNH GIÁ ĐẦU RA",
+          "at": 0,
+          "duration": 0.35,
+          "items": [
+            {"id": "l-student", "label": "Học viên thực hành", "objectKind": "student", "pose": "presenting", "badge": "Chủ động", "at": 0.1, "duration": 0.35},
+            {"id": "l-clock", "label": "Luyện tập bấm giờ", "objectKind": "clock", "badge": "Pomodoro", "color": "#B86B14", "at": 0.45, "duration": 0.35},
+            {"id": "l-target", "label": "Đánh giá Mục tiêu", "objectKind": "target", "value": 85, "decimals": 0, "unit": "%", "factRef": "active_retain", "color": "#BC623D", "at": 0.8, "duration": 0.35},
+            {"id": "l-trophy", "label": "Kết quả Đầu ra", "objectKind": "trophy", "value": 95, "decimals": 0, "unit": " điểm", "factRef": "goal_score", "numberMotion": "roll", "color": "#17665D", "at": 1.15, "duration": 0.35}
+          ],
+          "interactions": [
+            {"at": 1.5, "duration": 0.7, "kind": "connect-flow", "from": "l-student", "to": "l-clock", "status": "ok"},
+            {"at": 2.4, "duration": 0.7, "kind": "connect-flow", "from": "l-clock", "to": "l-target", "status": "ok"},
+            {"at": 3.3, "duration": 0.8, "kind": "move-into", "from": "l-target", "to": "l-trophy", "label": "95 điểm!", "status": "ok"}
+          ],
+          "summary": {
+            "at": 4.1,
+            "duration": 0.35,
+            "label": "Điểm đánh giá năng lực sau 4 bước:",
+            "value": 95,
+            "decimals": 0,
+            "unit": " điểm",
+            "factRef": "goal_score",
+            "color": "#17665D"
+          }
+        }
+      ]
+    }
+  ]
+}
+

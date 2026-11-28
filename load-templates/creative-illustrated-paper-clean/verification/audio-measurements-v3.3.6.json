@@ -1,0 +1,39 @@
+{
+  "legacy": {
+    "file": "C:\\premium-workflow-create-video\\premium-workflow-create-video\\premium-text-to-video\\public\\assets\\creative\\sfx\\soft-whoosh.wav",
+    "sha256": "dbd141074db66af1f957fe05db3ee028548753603596a0e9bc0fbc0885a36a08",
+    "durationSeconds": 0.22,
+    "peak": 0.12496641278266907,
+    "peakDbfs": -18.06413393235293,
+    "rmsDbfs": -22.835298007324138,
+    "samplesAtOrAboveFullScale": 0,
+    "energyExplainedBy180HzSinusoid": 0.8435746413099683
+  },
+  "candidate": {
+    "file": "C:\\Users\\Admin\\.agents\\skills\\media-use\\audio\\assets\\sfx\\whoosh-short.mp3",
+    "sha256": "c2efd9d902a59bf9ec5019035d7deadd17762136896b6e3cb6dd99ea50997a30",
+    "durationSeconds": 0.5746938775510204,
+    "peak": 1.086173415184021,
+    "peakDbfs": 0.7179833788141019,
+    "rmsDbfs": -16.205547283620035,
+    "samplesAtOrAboveFullScale": 7
+  },
+  "voice": {
+    "file": "C:\\premium-workflow-create-video\\premium-workflow-create-video\\premium-text-to-video\\videos\\2026-10-15-kmo-duoi-0-5-trong-efa\\public\\voice.mp3",
+    "sha256": "b9d456605d992518ee976b784a1d72b3ffd1f54fb96bba1aa78ef31dc4a1c6ce",
+    "durationSeconds": 67.01097505668935,
+    "peak": 0.8520276546478271,
+    "peakDbfs": -1.3909261782332052,
+    "rmsDbfs": -20.452131296311546,
+    "samplesAtOrAboveFullScale": 0
+  },
+  "rendered": {
+    "file": "C:\\premium-workflow-create-video\\premium-workflow-create-video\\premium-text-to-video\\videos\\2026-10-15-kmo-duoi-0-5-trong-efa\\output\\video.mp4",
+    "sha256": "338590d09d3e1e1a02f62c7f64b0e4d7a66f59676779130c8abef4cdd5c19bb3",
+    "durationSeconds": 69.05600907029478,
+    "peak": 0.8288015723228455,
+    "peakDbfs": -1.6309886739245314,
+    "rmsDbfs": -20.58344247455996,
+    "samplesAtOrAboveFullScale": 0
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 2,
+  "template": "creative/synthetic",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "publication": {
+    "audience": "demo",
+    "syntheticContext": {
+      "channel": "description",
+      "text": "Test E: Minh họa khái niệm trừu tượng (Cân bằng năng lượng nhận thức & Hệ thống lọc nhiễu thông tin) không thuộc SPSS hay kinh doanh."
+    }
+  },
+  "facts": [
+    {"id": "noise_load", "label": "Lượng nhiễu thông tin mỗi ngày", "value": 90, "unit": "%", "decimals": 0, "kind": "synthetic", "synthetic": true, "source": "Mô phỏng áp lực nhiễu thông tin"},
+    {"id": "focus_energy", "label": "Năng lượng tập trung cốt lõi", "value": 82, "unit": "%", "decimals": 0, "kind": "synthetic", "synthetic": true, "source": "Mô phỏng mức năng lượng sau khi lọc nhiễu"},
+    {"id": "alpha", "label": "Chỉ số cân bằng hệ thống", "value": 0.88, "unit": "", "decimals": 2, "kind": "synthetic", "synthetic": true, "source": "Mô phỏng độ ổn định nhận thức"},
+    {"id": "threshold", "label": "Ngưỡng cân bằng tối thiểu", "value": 0.7, "unit": "", "decimals": 2, "kind": "synthetic", "synthetic": true, "source": "Ngưỡng ổn định hệ thống"}
+  ],
+  "scenes": [
+    {
+      "id": "abstract-entropy-filter",
+      "start": 0,
+      "duration": 5.2,
+      "title": "LỌC NHIỄU THÔNG TIN & TÁI TẠO NĂNG LƯỢNG TẬP TRUNG",
+      "evidence": "synthetic",
+      "narration": {
+        "text": "Giữa 90 phần trăm nhiễu loạn thông tin bủa vây mỗi ngày, một chiếc phễu tư duy sẽ gạt bỏ tạp âm để giữ lại 82 phần trăm năng lượng sáng tạo.",
+        "kind": "authored-demo"
+      },
+      "director": {
+        "coreMeaning": "Hệ thống lọc nhiễu giúp chuyển hóa sự quá tải thông tin thành năng lượng sáng tạo có ích.",
+        "visualIntent": "Kết hợp Chiếc cân đối trọng, Phễu lọc nhiễu, Pin năng lượng tập trung và Bóng đèn ý tưởng.",
+        "rationale": "Tự sáng tạo phép ẩn dụ cơ học cho một khái niệm tâm lý & triết học trừu tượng.",
+        "beats": [
+          {"at": 0.1, "action": "reveal", "reveal": ["rig-abstract"], "why": "Hiện cân đối trọng, phễu lọc, pin năng lượng và bóng đèn ý tưởng."},
+          {"at": 1.6, "action": "interact", "reveal": ["ab-scale", "ab-funnel"], "why": "Cân nhắc và đưa dòng nhiễu 90% qua phễu lọc."},
+          {"at": 3.2, "action": "resolve", "reveal": ["ab-battery", "ab-bulb"], "why": "Sạc đầy 82% pin tập trung để thắp sáng ý tưởng."}
+        ]
+      },
+      "visuals": [
+        {
+          "id": "rig-abstract",
+          "type": "interaction",
+          "title": "CƠ CHẾ CHUYỂN HÓA NHIỄU LOẠN THÀNH SÁNG TẠO",
+          "at": 0,
+          "duration": 0.35,
+          "items": [
+            {"id": "ab-scale", "label": "Áp lực Nhiễu thông tin", "objectKind": "scale-balance", "value": 90, "decimals": 0, "unit": "%", "factRef": "noise_load", "color": "#BC623D", "at": 0.1, "duration": 0.35},
+            {"id": "ab-funnel", "label": "Phễu Lọc Tư duy", "objectKind": "funnel", "badge": "Deep Filter", "color": "#4365B0", "at": 0.45, "duration": 0.35},
+            {"id": "ab-battery", "label": "Pin Năng lượng Tập trung", "objectKind": "battery-meter", "value": 82, "decimals": 0, "unit": "%", "factRef": "focus_energy", "numberMotion": "roll", "color": "#17665D", "at": 0.8, "duration": 0.35},
+            {"id": "ab-bulb", "label": "Bùng nổ Ý tưởng Sáng tạo", "objectKind": "lightbulb", "badge": "Eureka!", "color": "#B86B14", "at": 1.15, "duration": 0.35}
+          ],
+          "interactions": [
+            {"at": 1.5, "duration": 0.7, "kind": "move-into", "from": "ab-scale", "to": "ab-funnel", "label": "Lọc tạp âm", "status": "warn"},
+            {"at": 2.5, "duration": 0.7, "kind": "connect-flow", "from": "ab-funnel", "to": "ab-battery", "status": "ok"},
+            {"at": 3.5, "duration": 0.8, "kind": "connect-flow", "from": "ab-battery", "to": "ab-bulb", "label": "Thắp sáng!", "status": "ok"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "abstract-stability-gauge",
+      "start": 5.2,
+      "duration": 4.8,
+      "title": "ĐỒNG HỒ ĐO ĐỘ ỔN ĐỊNH HỆ THỐNG TƯ DUY",
+      "transition": {"kind": "iris-reveal", "duration": 0.65, "reason": "Mở vòng tròn iris vào đồng hồ đo trạng thái cân bằng nội tại"},
+      "evidence": "synthetic",
+      "narration": {
+        "text": "Khi tạp âm bị loại bỏ, kim đồng hồ ổn định hệ thống vượt qua ngưỡng 0.70 và đạt trạng thái cân bằng bền vững ở mức 0.88.",
+        "kind": "authored-demo"
+      },
+      "director": {
+        "coreMeaning": "Trạng thái cân bằng nhận thức được lượng hóa qua đồng hồ đo độ ổn định.",
+        "visualIntent": "Sử dụng Custom Visual StabilityGauge với kim đồng hồ quay mượt vượt ngưỡng 0.70 lên 0.88.",
+        "rationale": "Chứng minh khả năng kết hợp custom component độc lập vào luồng kể chuyện.",
+        "beats": [
+          {"at": 0.1, "action": "reveal", "reveal": ["custom-gauge"], "why": "Hiện đồng hồ đo độ ổn định hệ thống."},
+          {"at": 1.2, "action": "highlight", "reveal": ["custom-gauge"], "why": "Kim đồng hồ vượt qua mốc ngưỡng chuẩn 0.70."},
+          {"at": 2.4, "action": "resolve", "reveal": ["custom-gauge"], "why": "Chốt chỉ số ổn định 0.88 và thông điệp kết luận."}
+        ]
+      },
+      "visuals": [
+        {
+          "id": "custom-gauge",
+          "type": "custom",
+          "renderer": "StabilityGauge",
+          "description": "Đồng hồ bán nguyệt đo độ ổn định hệ thống với kim quay động",
+          "preferredHeight": 820,
+          "at": 0,
+          "duration": 0.4,
+          "items": [],
+          "actions": [
+            {"at": 0.4, "duration": 0.9, "purpose": "Kim đồng hồ quay lên 0.88"},
+            {"at": 1.2, "duration": 0.5, "purpose": "Hiện vạch mốc ngưỡng 0.70"},
+            {"at": 1.9, "duration": 0.5, "purpose": "Hiện thông điệp đạt độ ổn định"}
+          ]
+        }
+      ]
+    }
+  ]
+}
+

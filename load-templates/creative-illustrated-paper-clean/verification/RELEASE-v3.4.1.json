@@ -1,0 +1,16 @@
+{
+  "version": "3.4.1",
+  "unitTestsPassed": 150,
+  "testFiles": 33,
+  "typeScriptPassed": true,
+  "installedPayloadIdenticalFiles": 37,
+  "installedDecisionCasesPassed": 13,
+  "repeatSync": "already synced",
+  "retiredFieldsInActivePayload": 0,
+  "retiredDemoFilesRemoved": 7,
+  "emptyExamplesDirectoryRemoval": "blocked by automatic approval policy; no alternative deletion attempted",
+  "historicalVerificationRecords": "retained as audit logs with non-instruction README",
+  "mandatoryOpeningImageRetained": true,
+  "existingVideosEdited": false,
+  "antigravityExecutionTested": false
+}

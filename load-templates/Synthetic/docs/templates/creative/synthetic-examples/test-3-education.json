@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 2,
+  "template": "creative/synthetic",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "facts": [
+    {"id": "active_d1", "label": "Ghi nhớ chủ động ngày 1", "value": 92, "unit": "%", "decimals": 0, "kind": "synthetic", "synthetic": true, "source": "Test 3 Education simulation"},
+    {"id": "active_d3", "label": "Ghi nhớ chủ động ngày 3", "value": 88, "unit": "%", "decimals": 0, "kind": "synthetic", "synthetic": true, "source": "Test 3 Education simulation"},
+    {"id": "active_mem", "label": "Ghi nhớ khi luyện tập chủ động ngày 7", "value": 84, "unit": "%", "decimals": 0, "kind": "synthetic", "synthetic": true, "source": "Test 3 Education simulation"},
+    {"id": "passive_d1", "label": "Ghi nhớ thụ động ngày 1", "value": 75, "unit": "%", "decimals": 0, "kind": "synthetic", "synthetic": true, "source": "Test 3 Education simulation"},
+    {"id": "passive_d3", "label": "Ghi nhớ thụ động ngày 3", "value": 40, "unit": "%", "decimals": 0, "kind": "synthetic", "synthetic": true, "source": "Test 3 Education simulation"},
+    {"id": "passive_mem", "label": "Ghi nhớ khi đọc thụ động ngày 7", "value": 22, "unit": "%", "decimals": 0, "kind": "synthetic", "synthetic": true, "source": "Test 3 Education simulation"}
+  ],
+  "publication": {
+    "audience": "demo",
+    "syntheticContext": {"channel": "narration", "text": "Minh họa mô phỏng đường cong ghi nhớ sau 7 ngày giữa học thụ động và chủ động."}
+  },
+  "scenes": [
+    {
+      "id": "edu-active-recall",
+      "start": 0,
+      "duration": 5.0,
+      "title": "ĐỌC THỤ ĐỘNG HAY GỢI NHỚ CHỦ ĐỘNG?",
+      "titleStyle": "handwritten",
+      "evidence": "synthetic",
+      "narration": {
+        "kind": "authored-demo",
+        "text": "Thay vì đọc lướt trang sách, việc tự kiểm tra lại kiến thức giúp não bộ củng cố liên kết thần kinh bền vững."
+      },
+      "director": {
+        "coreMeaning": "Ghi nhớ chủ động nối sách, bút ghi chú và trí não thành vòng lặp luyện tập",
+        "visualIntent": "Card-free objects on warm paper showing active recall flow",
+        "rationale": "Vật thể học tập trực quan thay vì gạch đầu dòng khô khan.",
+        "beats": [
+          {"at": 0.2, "action": "reveal", "reveal": ["edu-book", "edu-brain"], "why": "Sách kiến thức và não bộ"},
+          {"at": 1.6, "action": "interact", "reveal": ["edu-pen"], "why": "Ghi chú chủ động"},
+          {"at": 3.0, "action": "highlight", "reveal": ["edu-clock"], "why": "Lặp lại ngắt quãng theo lịch"}
+        ]
+      },
+      "visuals": [
+        {
+          "id": "rig-edu",
+          "type": "scene-story",
+          "presentation": "free",
+          "at": 0,
+          "items": [
+            {"id": "edu-book", "objectKind": "book", "label": "Đọc hiểu cốt lõi", "color": "#4365B0", "at": 0.2, "duration": 0.45},
+            {"id": "edu-pen", "objectKind": "pen", "label": "Tự viết gợi nhớ", "color": "#B86B14", "at": 0.65, "duration": 0.45},
+            {"id": "edu-brain", "semanticId": "learner-brain", "objectKind": "brain", "label": "Củng cố trí nhớ", "value": 84, "unit": "%", "factRef": "active_mem", "color": "#17665D", "at": 1.15, "duration": 0.45},
+            {"id": "edu-clock", "objectKind": "clock", "label": "Ôn tập ngày 1-3-7", "color": "#7C549E", "at": 2.4, "duration": 0.45}
+          ],
+          "interactions": [
+            {"kind": "connect-flow", "from": "edu-book", "to": "edu-pen", "at": 1.2, "duration": 0.55},
+            {"kind": "connect-flow", "from": "edu-pen", "to": "edu-brain", "at": 1.9, "duration": 0.55},
+            {"kind": "reveal-content", "from": "edu-brain", "at": 3.1, "duration": 0.6, "revealText": "Bền vững x3.8!"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edu-forgetting-curve",
+      "start": 5.0,
+      "duration": 5.0,
+      "title": "ĐƯỜNG CONG GHI NHỚ SAU 7 NGÀY",
+      "evidence": "synthetic",
+      "transition": {"kind": "paper-slide", "direction": "left", "duration": 0.62},
+      "narration": {
+        "kind": "authored-demo",
+        "text": "Đường cong mô phỏng cho thấy học thụ động tụt xuống 22 phần trăm ở ngày thứ 7, trong khi gợi nhớ chủ động giữ được 84 phần trăm."
+      },
+      "director": {
+        "coreMeaning": "So sánh xu hướng ghi nhớ theo thời gian giữa hai phương pháp",
+        "visualIntent": "Animated multi-series line chart with axes draw and endpoint zoom",
+        "rationale": "Diễn biến theo ngày phù hợp nhất với biểu đồ đường liên tục.",
+        "beats": [
+          {"at": 0.3, "action": "reveal", "reveal": ["a1", "p1"], "why": "Vẽ hai đường từ ngày 1"},
+          {"at": 2.0, "action": "highlight", "reveal": ["a3", "p3"], "why": "Nhấn chênh lệch ở ngày thứ 7"}
+        ]
+      },
+      "visuals": [
+        {
+          "id": "edu-line",
+          "type": "line",
+          "at": 0.15,
+          "axesAt": 0.2,
+          "minValue": 0,
+          "maxValue": 100,
+          "unit": "%",
+          "items": [
+            {"id": "a1", "series": "Chủ động", "label": "Ngày 1", "x": 1, "value": 92, "factRef": "active_d1", "color": "#17665D", "at": 0.35, "duration": 0.5},
+            {"id": "a2", "series": "Chủ động", "label": "Ngày 3", "x": 3, "value": 88, "factRef": "active_d3", "color": "#17665D", "at": 0.95, "duration": 0.5},
+            {"id": "a3", "series": "Chủ động", "label": "Ngày 7", "x": 7, "value": 84, "factRef": "active_mem", "color": "#17665D", "at": 1.6, "duration": 0.55},
+            {"id": "p1", "series": "Thụ động", "label": "Ngày 1", "x": 1, "value": 75, "factRef": "passive_d1", "color": "#BC623D", "at": 0.45, "duration": 0.5},
+            {"id": "p2", "series": "Thụ động", "label": "Ngày 3", "x": 3, "value": 40, "factRef": "passive_d3", "color": "#BC623D", "at": 1.05, "duration": 0.5},
+            {"id": "p3", "series": "Thụ động", "label": "Ngày 7", "x": 7, "value": 22, "factRef": "passive_mem", "color": "#BC623D", "at": 1.7, "duration": 0.55}
+          ],
+          "zoomFocus": [{"at": 2.8, "duration": 0.55, "targets": ["a3"], "scale": 1.15}]
+        }
+      ]
+    }
+  ]
+}

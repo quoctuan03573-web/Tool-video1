@@ -1,0 +1,587 @@
+{
+  "template": "creative/template-chart",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "captionWords": 3,
+  "scenes": [
+    {
+      "id": "efa",
+      "start": 0,
+      "duration": 8,
+      "title": "EFA · Từ biến đến nhóm",
+      "evidence": "illustrative",
+      "visuals": [
+        {
+          "id": "factors",
+          "type": "grouping",
+          "at": 0,
+          "items": [
+            {
+              "id": "TS1",
+              "label": "TS1",
+              "at": 0.8,
+              "decimals": 2,
+              "keyframes": [
+                {
+                  "at": 1.5,
+                  "duration": 1,
+                  "group": "milk"
+                }
+              ],
+              "value": 0.82
+            },
+            {
+              "id": "TS2",
+              "label": "TS2",
+              "at": 2,
+              "decimals": 2,
+              "keyframes": [
+                {
+                  "at": 2.8,
+                  "duration": 1,
+                  "group": "milk"
+                }
+              ],
+              "value": 0.79
+            },
+            {
+              "id": "G1",
+              "label": "G1",
+              "at": 4,
+              "decimals": 2,
+              "keyframes": [
+                {
+                  "at": 4.7,
+                  "duration": 1,
+                  "group": "price"
+                }
+              ],
+              "value": 0.84
+            },
+            {
+              "id": "TH1",
+              "label": "TH1",
+              "at": 5.8,
+              "decimals": 2,
+              "keyframes": [
+                {
+                  "at": 6.5,
+                  "duration": 1,
+                  "group": "brand"
+                }
+              ],
+              "value": 0.76
+            }
+          ],
+          "groups": [
+            {
+              "id": "milk",
+              "label": "Trà sữa",
+              "at": 0.3
+            },
+            {
+              "id": "price",
+              "label": "Giá",
+              "at": 3.6
+            },
+            {
+              "id": "brand",
+              "label": "Thương hiệu",
+              "at": 5.5
+            }
+          ]
+        }
+      ],
+      "theory": [
+        {
+          "id": "idea",
+          "text": "TS1, TS2 cùng nhóm Trà sữa",
+          "at": 1.5,
+          "end": 3.5
+        },
+        {
+          "id": "price",
+          "text": "G1 thuộc nhóm Giá",
+          "at": 4.7,
+          "end": 5.5
+        },
+        {
+          "id": "brand",
+          "text": "TH1 thuộc nhóm Thương hiệu",
+          "at": 6.5,
+          "end": 7.9
+        }
+      ]
+    },
+    {
+      "id": "paths",
+      "start": 8,
+      "duration": 7,
+      "title": "Bốn yếu tố · Một kết quả",
+      "evidence": "illustrative",
+      "visuals": [
+        {
+          "id": "research",
+          "type": "model",
+          "at": 0,
+          "items": [
+            {
+              "id": "quality",
+              "label": "Chất lượng",
+              "at": 0.2
+            },
+            {
+              "id": "price",
+              "label": "Giá",
+              "at": 1.4
+            },
+            {
+              "id": "service",
+              "label": "Dịch vụ",
+              "at": 2.7
+            },
+            {
+              "id": "brand",
+              "label": "Thương hiệu",
+              "at": 4
+            },
+            {
+              "id": "satisfaction",
+              "label": "Hài lòng",
+              "at": 0.2
+            }
+          ],
+          "edges": [
+            {
+              "id": "h1",
+              "from": "quality",
+              "to": "satisfaction",
+              "at": 0.6,
+              "duration": 0.8,
+              "label": "β = 0.35",
+              "labelAt": 1.1
+            },
+            {
+              "id": "h2",
+              "from": "price",
+              "to": "satisfaction",
+              "at": 1.8,
+              "duration": 0.8,
+              "label": "β = −0.20",
+              "labelAt": 2.3
+            },
+            {
+              "id": "h3",
+              "from": "service",
+              "to": "satisfaction",
+              "at": 3.1,
+              "duration": 0.8,
+              "label": "β = 0.42",
+              "labelAt": 3.6
+            },
+            {
+              "id": "h4",
+              "from": "brand",
+              "to": "satisfaction",
+              "at": 4.4,
+              "duration": 0.8,
+              "label": "β = 0.18",
+              "labelAt": 4.9
+            }
+          ]
+        }
+      ],
+      "theory": [
+        {
+          "id": "idea",
+          "text": "Mỗi mũi tên là một quan hệ",
+          "at": 0.6,
+          "end": 6.5
+        }
+      ]
+    },
+    {
+      "id": "alpha",
+      "start": 15,
+      "duration": 7,
+      "title": "Cronbach’s Alpha · So sánh",
+      "evidence": "illustrative",
+      "visuals": [
+        {
+          "id": "alpha-table",
+          "type": "table",
+          "at": 0,
+          "height": 490,
+          "x": 72,
+          "y": 280,
+          "width": 936,
+          "items": [],
+          "columns": [
+            {
+              "id": "name",
+              "label": "Thang đo",
+              "at": 0
+            },
+            {
+              "id": "alpha",
+              "label": "Alpha",
+              "at": 0.5
+            }
+          ],
+          "rows": [
+            {
+              "id": "a",
+              "label": "A",
+              "at": 0.5,
+              "cells": [
+                {
+                  "column": "name",
+                  "text": "Thang A",
+                  "at": 0.5
+                },
+                {
+                  "column": "alpha",
+                  "value": 0.4,
+                  "at": 1,
+                  "decimals": 2,
+                  "keyframes": [
+                    {
+                      "at": 3.5,
+                      "duration": 1,
+                      "value": 0.78
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "at": 2,
+              "cells": [
+                {
+                  "column": "name",
+                  "text": "Thang B",
+                  "at": 2
+                },
+                {
+                  "column": "alpha",
+                  "value": 0.82,
+                  "at": 2.5,
+                  "decimals": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "alpha-kpi",
+          "type": "number",
+          "at": 1,
+          "x": 72,
+          "y": 850,
+          "width": 936,
+          "height": 430,
+          "decimals": 2,
+          "threshold": 0.7,
+          "items": [
+            {
+              "id": "coefficient",
+              "label": "Thang A",
+              "at": 1,
+              "decimals": 2,
+              "keyframes": [
+                {
+                  "at": 3.5,
+                  "duration": 1,
+                  "value": 0.78
+                }
+              ],
+              "value": 0.4
+            }
+          ]
+        }
+      ],
+      "theory": [
+        {
+          "id": "idea",
+          "text": "0.70 là mốc minh họa",
+          "at": 1,
+          "end": 3.4
+        },
+        {
+          "id": "update",
+          "text": "Cùng một giá trị có thể cập nhật",
+          "at": 3.5,
+          "end": 6.9
+        }
+      ]
+    },
+    {
+      "id": "revenue",
+      "start": 22,
+      "duration": 8,
+      "title": "Doanh thu · Cột và đường",
+      "evidence": "illustrative",
+      "visuals": [
+        {
+          "id": "revenue-bars",
+          "type": "bars",
+          "at": 0,
+          "x": 72,
+          "y": 280,
+          "width": 936,
+          "height": 490,
+          "maxValue": 150,
+          "orientation": "vertical",
+          "unit": "triệu",
+          "items": [
+            {
+              "id": "a",
+              "label": "Tháng 1",
+              "at": 0.3,
+              "series": "Doanh thu",
+              "keyframes": [
+                {
+                  "at": 5,
+                  "duration": 1,
+                  "value": 110,
+                  "rank": 1
+                }
+              ],
+              "value": 70
+            },
+            {
+              "id": "b",
+              "label": "Tháng 2",
+              "at": 1.4,
+              "series": "Doanh thu",
+              "keyframes": [
+                {
+                  "at": 5,
+                  "duration": 1,
+                  "value": 80,
+                  "rank": 0
+                }
+              ],
+              "value": 100
+            },
+            {
+              "id": "c",
+              "label": "Tháng 3",
+              "at": 2.5,
+              "series": "Doanh thu",
+              "value": 130
+            }
+          ]
+        },
+        {
+          "id": "trend",
+          "type": "line",
+          "at": 3,
+          "x": 72,
+          "y": 850,
+          "width": 936,
+          "height": 490,
+          "maxValue": 150,
+          "minValue": 0,
+          "unit": "triệu",
+          "items": [
+            {
+              "id": "l1",
+              "label": "T1",
+              "at": 3.1,
+              "series": "Doanh thu",
+              "value": 70
+            },
+            {
+              "id": "l2",
+              "label": "T2",
+              "at": 4.1,
+              "series": "Doanh thu",
+              "value": 100
+            },
+            {
+              "id": "l3",
+              "label": "T3",
+              "at": 5.1,
+              "series": "Doanh thu",
+              "keyframes": [
+                {
+                  "at": 6.2,
+                  "duration": 0.7,
+                  "value": 120
+                }
+              ],
+              "value": 130
+            }
+          ]
+        }
+      ],
+      "theory": [
+        {
+          "id": "idea",
+          "text": "Cột đổi giá trị và thứ tự",
+          "at": 5,
+          "end": 7.9
+        }
+      ]
+    },
+    {
+      "id": "process",
+      "start": 30,
+      "duration": 6,
+      "title": "Quy trình nghiên cứu",
+      "evidence": "illustrative",
+      "visuals": [
+        {
+          "id": "steps",
+          "type": "process",
+          "at": 0,
+          "items": [
+            {
+              "id": "question",
+              "label": "Câu hỏi",
+              "at": 0.3
+            },
+            {
+              "id": "survey",
+              "label": "Khảo sát",
+              "at": 1.4
+            },
+            {
+              "id": "analysis",
+              "label": "Phân tích",
+              "at": 2.6
+            },
+            {
+              "id": "conclusion",
+              "label": "Kết luận",
+              "at": 3.8
+            }
+          ],
+          "edges": [
+            {
+              "id": "s1",
+              "from": "question",
+              "to": "survey",
+              "at": 1.4,
+              "duration": 0.7
+            },
+            {
+              "id": "s2",
+              "from": "survey",
+              "to": "analysis",
+              "at": 2.6,
+              "duration": 0.7
+            },
+            {
+              "id": "s3",
+              "from": "analysis",
+              "to": "conclusion",
+              "at": 3.8,
+              "duration": 0.7
+            }
+          ]
+        }
+      ],
+      "theory": [
+        {
+          "id": "idea",
+          "text": "Từng bước hiện theo lời giải thích",
+          "at": 1.4,
+          "end": 5.9
+        }
+      ]
+    },
+    {
+      "id": "reuse",
+      "start": 36,
+      "duration": 7,
+      "title": "Một hệ · Nhiều ví dụ",
+      "evidence": "illustrative",
+      "visuals": [
+        {
+          "id": "split",
+          "type": "donut",
+          "at": 0,
+          "x": 72,
+          "y": 280,
+          "width": 936,
+          "height": 1050,
+          "items": [
+            {
+              "id": "new",
+              "label": "Mới",
+              "at": 0.3,
+              "value": 60
+            },
+            {
+              "id": "return",
+              "label": "Quay lại",
+              "at": 1.5,
+              "value": 40
+            }
+          ],
+          "end": 2.8
+        },
+        {
+          "id": "classify",
+          "type": "grouping",
+          "at": 2.8,
+          "x": 72,
+          "y": 280,
+          "width": 936,
+          "height": 1050,
+          "groups": [
+            {
+              "id": "fruit",
+              "label": "Trái cây",
+              "at": 2.8
+            },
+            {
+              "id": "grain",
+              "label": "Ngũ cốc",
+              "at": 3.5
+            }
+          ],
+          "items": [
+            {
+              "id": "apple",
+              "label": "Táo",
+              "at": 3,
+              "keyframes": [
+                {
+                  "at": 3.8,
+                  "duration": 0.7,
+                  "group": "fruit"
+                }
+              ]
+            },
+            {
+              "id": "rice",
+              "label": "Gạo",
+              "at": 4,
+              "keyframes": [
+                {
+                  "at": 4.8,
+                  "duration": 0.7,
+                  "group": "grain"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "theory": [
+        {
+          "id": "idea",
+          "text": "Cùng component, dữ liệu hoàn toàn khác",
+          "at": 4.8,
+          "end": 6.9
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "factoryVersion": "1.5.0",
+  "specVersion": "1.0.0",
+  "templateId": "creative/research-model-intro-flow",
+  "lifecycleState": "PENDING_USER_VALIDATION",
+  "createdAt": "2026-11-22T16:00:35.796Z",
+  "guiValidation": "PENDING_USER_VALIDATION",
+  "capabilityReport": {
+    "available": [
+      "motion-behaviors",
+      "static-preflight",
+      "contract-verify",
+      "dom-layout-verify",
+      "scene-asset-cache",
+      "qa-evidence-cache",
+      "cross-stage-qa-handoff",
+      "audio-timeline-sync",
+      "capcut-hybrid-export",
+      "capcut-native-text",
+      "custom-svg",
+      "custom-react"
+    ],
+    "requiresAdapter": [
+      "dom-layout-verify"
+    ],
+    "unsupported": [],
+    "validBehaviors": [
+      "filter-reflow",
+      "compare-transform",
+      "group-classify",
+      "reveal-connect",
+      "object-to-data",
+      "focus-explain"
+    ],
+    "creativePreferences": [
+      "visualDirection",
+      "storytellingStyle",
+      "colorPalette",
+      "typography",
+      "backgroundStyle",
+      "motionCharacteristics"
+    ],
+    "truthful": true
+  },
+  "technicalStatus": "TECHNICALLY_READY",
+  "userAccepted": false,
+  "readyGates": {
+    "specValid": true,
+    "manifestValid": true,
+    "adapterLoaded": true,
+    "sharedCoreConnected": true,
+    "visualImplementationComplete": true,
+    "newContentVerified": true,
+    "staticPreflightPass": true,
+    "visualQaPass": true,
+    "noBlockingErrors": true,
+    "cacheAndInvalidationVerified": true,
+    "audioTimelineValid": true,
+    "capcutDraftValidated": true,
+    "genVideoDiscoverable": true,
+    "regressionTestsPass": true,
+    "subtitleReadabilityPass": true,
+    "subtitleWrappingPass": true,
+    "layoutCollisionPass": true,
+    "capcutSubtitleParityPass": true,
+    "karaokeTimingPass": true,
+    "secondaryMotionQualityPass": true,
+    "boundaryJitterPass": true,
+    "motionHandoffPass": true,
+    "titleMotionPass": true,
+    "adaptiveLayoutPass": true,
+    "negativeMotionTestsPass": true,
+    "motionVisualReviewRecorded": true,
+    "continuousCanvasContinuityPass": true
+  },
+  "failedGates": [],
+  "lastEvidenceSlug": "2026-11-23-gen-z-motion-quality-upgrade",
+  "updatedAt": "2026-11-23T14:08:55.500Z",
+  "titleQualityValidation": {
+    "status": "PASS",
+    "videoSlug": "2026-11-23-gen-z-purchase-intention-model",
+    "titleTypographyPass": true,
+    "titleEmphasisPass": true,
+    "titleMotionStabilityPass": true,
+    "titleActualDomPass": true,
+    "guiValidation": "PENDING_USER_VALIDATION",
+    "evidence": "videos/2026-11-23-gen-z-purchase-intention-model/.work/title-typography/after-dom.json",
+    "scope": "Title hardening acceptance only; earlier broad readiness gates retained as historical results"
+  }
+}

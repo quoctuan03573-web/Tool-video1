@@ -1,0 +1,535 @@
+{
+  "schemaVersion": 1,
+  "packageId": "template-chart",
+  "version": "3.1.2",
+  "templateId": "creative/template-chart",
+  "registryEntryText": "{\r\n    id: \"creative/template-chart\",\r\n    behavior: \"hybrid\",\r\n    name: \"Template Chart — AI Visual Storytelling\",\r\n    category: \"creative\",\r\n    description: \"AI tự thiết kế minh họa từ primitives hoặc component riêng, giữ phong cách giấy và đồng bộ lời đọc, xuất CapCut.\",\r\n    aspectRatio: \"9:16\",\r\n    assetManifestPath: null,\r\n    defaultBgMusic: null,\r\n    specDocPath: \"docs/templates/creative/template-chart.md\",\r\n    voice: {geminiVoice: \"Achird\"},\r\n  }",
+  "files": [
+    {
+      "from": "src/templates/creative/template-chart/Charts.tsx",
+      "to": "src/templates/creative/template-chart/Charts.tsx"
+    },
+    {
+      "from": "src/templates/creative/template-chart/design.ts",
+      "to": "src/templates/creative/template-chart/design.ts"
+    },
+    {
+      "from": "src/templates/creative/template-chart/Diagrams.tsx",
+      "to": "src/templates/creative/template-chart/Diagrams.tsx"
+    },
+    {
+      "from": "src/templates/creative/template-chart/index.ts",
+      "to": "src/templates/creative/template-chart/index.ts"
+    },
+    {
+      "from": "src/templates/creative/template-chart/layout.ts",
+      "to": "src/templates/creative/template-chart/layout.ts"
+    },
+    {
+      "from": "src/templates/creative/template-chart/motion.ts",
+      "to": "src/templates/creative/template-chart/motion.ts"
+    },
+    {
+      "from": "src/templates/creative/template-chart/Scene.tsx",
+      "to": "src/templates/creative/template-chart/Scene.tsx"
+    },
+    {
+      "from": "src/templates/creative/template-chart/timing.d.mts",
+      "to": "src/templates/creative/template-chart/timing.d.mts"
+    },
+    {
+      "from": "src/templates/creative/template-chart/timing.mjs",
+      "to": "src/templates/creative/template-chart/timing.mjs"
+    },
+    {
+      "from": "src/templates/creative/template-chart/types.ts",
+      "to": "src/templates/creative/template-chart/types.ts"
+    },
+    {
+      "from": "docs/templates/creative/template-chart-examples/demo.json",
+      "to": "docs/templates/creative/template-chart-examples/demo.json"
+    },
+    {
+      "from": "docs/templates/creative/template-chart-examples/Root.tsx",
+      "to": "docs/templates/creative/template-chart-examples/Root.tsx"
+    },
+    {
+      "from": "docs/templates/creative/template-chart.md",
+      "to": "docs/templates/creative/template-chart.md"
+    },
+    {
+      "from": "scripts/template-chart.mjs",
+      "to": "scripts/template-chart.mjs"
+    },
+    {
+      "from": "scripts/template-chart-verify.mjs",
+      "to": "scripts/template-chart-verify.mjs"
+    },
+    {
+      "from": "scripts/template-chart-preview.mjs",
+      "to": "scripts/template-chart-preview.mjs"
+    },
+    {
+      "from": "src/templates/creative/template-chart/typography.tsx",
+      "to": "src/templates/creative/template-chart/typography.tsx"
+    },
+    {
+      "from": "src/templates/creative/template-chart/sceneLayout.ts",
+      "to": "src/templates/creative/template-chart/sceneLayout.ts"
+    },
+    {
+      "from": "src/templates/creative/template-chart/validation.tsx",
+      "to": "src/templates/creative/template-chart/validation.tsx"
+    },
+    {
+      "from": "scripts/template-chart-regression.mjs",
+      "to": "scripts/template-chart-regression.mjs"
+    },
+    {
+      "from": "scripts/template-chart-layout-contract.mjs",
+      "to": "scripts/template-chart-layout-contract.mjs"
+    },
+    {
+      "from": "scripts/capcut-render.mjs",
+      "to": "scripts/capcut-render.mjs"
+    },
+    {
+      "from": "scripts/capcut-draft.py",
+      "to": "scripts/capcut-draft.py"
+    },
+    {
+      "from": "src/templates/creative/template-chart/storyTypes.ts",
+      "to": "src/templates/creative/template-chart/storyTypes.ts"
+    },
+    {
+      "from": "src/templates/creative/template-chart/director.mjs",
+      "to": "src/templates/creative/template-chart/director.mjs"
+    },
+    {
+      "from": "src/templates/creative/template-chart/director.d.mts",
+      "to": "src/templates/creative/template-chart/director.d.mts"
+    },
+    {
+      "from": "src/templates/creative/template-chart/primitiveValidation.mjs",
+      "to": "src/templates/creative/template-chart/primitiveValidation.mjs"
+    },
+    {
+      "from": "src/templates/creative/template-chart/primitiveValidation.d.mts",
+      "to": "src/templates/creative/template-chart/primitiveValidation.d.mts"
+    },
+    {
+      "from": "src/templates/creative/template-chart/freeLayout.ts",
+      "to": "src/templates/creative/template-chart/freeLayout.ts"
+    },
+    {
+      "from": "src/templates/creative/template-chart/FreeComposition.tsx",
+      "to": "src/templates/creative/template-chart/FreeComposition.tsx"
+    },
+    {
+      "from": "src/templates/creative/template-chart/visualKit.tsx",
+      "to": "src/templates/creative/template-chart/visualKit.tsx"
+    },
+    {
+      "from": "docs/templates/creative/template-chart-visual-director.md",
+      "to": "docs/templates/creative/template-chart-visual-director.md"
+    },
+    {
+      "from": "docs/templates/creative/template-chart-examples/storytelling-demo.json",
+      "to": "docs/templates/creative/template-chart-examples/storytelling-demo.json"
+    },
+    {
+      "from": "docs/templates/creative/template-chart-examples/CustomVisuals.tsx",
+      "to": "docs/templates/creative/template-chart-examples/CustomVisuals.tsx"
+    },
+    {
+      "from": "scripts/template-chart-direct.mjs",
+      "to": "scripts/template-chart-direct.mjs"
+    },
+    {
+      "from": "scripts/template-chart-source-contract.mjs",
+      "to": "scripts/template-chart-source-contract.mjs"
+    },
+    {
+      "from": "docs/templates/creative/template-chart-examples/legacy-demo.json",
+      "to": "docs/templates/creative/template-chart-examples/legacy-demo.json"
+    },
+    {
+      "to": "src/templates/creative/template-chart/subtitles.mjs",
+      "from": "src/templates/creative/template-chart/subtitles.mjs"
+    },
+    {
+      "to": "src/templates/creative/template-chart/subtitles.d.mts",
+      "from": "src/templates/creative/template-chart/subtitles.d.mts"
+    },
+    {
+      "to": "src/templates/creative/template-chart/ChartSubtitles.tsx",
+      "from": "src/templates/creative/template-chart/ChartSubtitles.tsx"
+    },
+    {
+      "to": "src/templates/creative/template-chart/paper.ts",
+      "from": "src/templates/creative/template-chart/paper.ts"
+    },
+    {
+      "to": "src/templates/creative/template-chart/rhythm.mjs",
+      "from": "src/templates/creative/template-chart/rhythm.mjs"
+    },
+    {
+      "to": "src/templates/creative/template-chart/dataMotion.tsx",
+      "from": "src/templates/creative/template-chart/dataMotion.tsx"
+    },
+    {
+      "from": "scripts/template-chart-frame-motion.py",
+      "to": "scripts/template-chart-frame-motion.py"
+    },
+    {
+      "from": "scripts/requirements-capcut.txt",
+      "to": "scripts/requirements-capcut.txt"
+    },
+    {
+      "from": "scripts/ai-context.mjs",
+      "to": "scripts/ai-context.mjs"
+    },
+    {
+      "from": "scripts/ai-context.test.mjs",
+      "to": "scripts/ai-context.test.mjs"
+    },
+    {
+      "from": "scripts/ai-context-render-check.mjs",
+      "to": "scripts/ai-context-render-check.mjs"
+    },
+    {
+      "from": "docs/gen-video/compact-context.md",
+      "to": "docs/gen-video/compact-context.md"
+    },
+    {
+      "from": "src/motion/filter-reflow.mjs",
+      "to": "src/motion/filter-reflow.mjs"
+    },
+    {
+      "from": "src/motion/filter-reflow.d.mts",
+      "to": "src/motion/filter-reflow.d.mts"
+    },
+    {
+      "from": "scripts/filter-reflow.test.mjs",
+      "to": "scripts/filter-reflow.test.mjs"
+    },
+    {
+      "from": "scripts/filter-reflow-fixtures.mjs",
+      "to": "scripts/filter-reflow-fixtures.mjs"
+    },
+    {
+      "from": "scripts/filter-reflow-demo.mjs",
+      "to": "scripts/filter-reflow-demo.mjs"
+    },
+    {
+      "from": "docs/gen-video/filter-reflow.md",
+      "to": "docs/gen-video/filter-reflow.md"
+    },
+    {
+      "from": "src/motion/filter-reflow.test.tsx",
+      "to": "src/motion/filter-reflow.test.tsx"
+    },
+    {
+      "from": "scripts/filter-reflow-stress.mjs",
+      "to": "scripts/filter-reflow-stress.mjs"
+    },
+    {
+      "from": "scripts/filter-reflow-measure.mjs",
+      "to": "scripts/filter-reflow-measure.mjs"
+    },
+    {
+      "from": "scripts/capcut-native-capture.tsx",
+      "to": "scripts/capcut-native-capture.tsx"
+    },
+    {
+      "from": "scripts/capcut-native-prepare.mjs",
+      "to": "scripts/capcut-native-prepare.mjs"
+    },
+    {
+      "from": "scripts/capcut-native-motion.py",
+      "to": "scripts/capcut-native-motion.py"
+    },
+    {
+      "from": "scripts/capcut-native-demo.mjs",
+      "to": "scripts/capcut-native-demo.mjs"
+    },
+    {
+      "from": "scripts/capcut-native-benchmark.py",
+      "to": "scripts/capcut-native-benchmark.py"
+    },
+    {
+      "from": "scripts/capcut-native-stress.mjs",
+      "to": "scripts/capcut-native-stress.mjs"
+    },
+    {
+      "from": "scripts/capcut-native-reassembly.mjs",
+      "to": "scripts/capcut-native-reassembly.mjs"
+    },
+    {
+      "from": "scripts/capcut-native-reassembly.py",
+      "to": "scripts/capcut-native-reassembly.py"
+    },
+    {
+      "from": "scripts/capcut-native.test.mjs",
+      "to": "scripts/capcut-native.test.mjs"
+    },
+    {
+      "from": "scripts/test_capcut_native_motion.py",
+      "to": "scripts/test_capcut_native_motion.py"
+    },
+    {
+      "from": "docs/gen-video/capcut-native.md",
+      "to": "docs/gen-video/capcut-native.md"
+    },
+    {
+      "from": "scripts/capcut-native-release.py",
+      "to": "scripts/capcut-native-release.py"
+    },
+    {
+      "from": "src/motion/behaviors.mjs",
+      "to": "src/motion/behaviors.mjs"
+    },
+    {
+      "from": "src/motion/behaviors.d.mts",
+      "to": "src/motion/behaviors.d.mts"
+    },
+    {
+      "from": "docs/gen-video/motion-behaviors.md",
+      "to": "docs/gen-video/motion-behaviors.md"
+    },
+    {
+      "from": "scripts/motion-behaviors.test.mjs",
+      "to": "scripts/motion-behaviors.test.mjs"
+    },
+    {
+      "from": "scripts/motion-behaviors-demo.mjs",
+      "to": "scripts/motion-behaviors-demo.mjs"
+    },
+    {
+      "from": "scripts/motion-behaviors-export.py",
+      "to": "scripts/motion-behaviors-export.py"
+    },
+    {
+      "from": "scripts/motion-behaviors-workflow.mjs",
+      "to": "scripts/motion-behaviors-workflow.mjs"
+    },
+    {
+      "from": "scripts/motion-behaviors-complex.mjs",
+      "to": "scripts/motion-behaviors-complex.mjs"
+    },
+    {
+      "from": "scripts/motion-behaviors-catalog.mjs",
+      "to": "scripts/motion-behaviors-catalog.mjs"
+    },
+    {
+      "from": "scripts/scene-asset-cache.mjs",
+      "to": "scripts/scene-asset-cache.mjs"
+    },
+    {
+      "from": "scripts/scene-asset-cache.test.mjs",
+      "to": "scripts/scene-asset-cache.test.mjs"
+    },
+    {
+      "from": "scripts/scene-cache.mjs",
+      "to": "scripts/scene-cache.mjs"
+    },
+    {
+      "from": "scripts/scene-cache-fixtures.mjs",
+      "to": "scripts/scene-cache-fixtures.mjs"
+    },
+    {
+      "from": "scripts/scene-cache-benchmark.py",
+      "to": "scripts/scene-cache-benchmark.py"
+    },
+    {
+      "from": "scripts/capcut-cache-render.mjs",
+      "to": "scripts/capcut-cache-render.mjs"
+    },
+    {
+      "from": "scripts/capcut-clip-validation.mjs",
+      "to": "scripts/capcut-clip-validation.mjs"
+    },
+    {
+      "from": "scripts/capcut-cache-validation.py",
+      "to": "scripts/capcut-cache-validation.py"
+    },
+    {
+      "from": "docs/gen-video/scene-cache.md",
+      "to": "docs/gen-video/scene-cache.md"
+    },
+    {
+      "from": "scripts/scene-cache-frame-compare.py",
+      "to": "scripts/scene-cache-frame-compare.py"
+    },
+    {
+      "from": "scripts/scene-cache-narrated-fixture.py",
+      "to": "scripts/scene-cache-narrated-fixture.py"
+    },
+    {
+      "from": "scripts/scene-cache-native-modes.py",
+      "to": "scripts/scene-cache-native-modes.py"
+    },
+    {
+      "from": "scripts/scene-cache-native-smoke.mjs",
+      "to": "scripts/scene-cache-native-smoke.mjs"
+    },
+    {
+      "from": "scripts/test_capcut_cache_validation.py",
+      "to": "scripts/test_capcut_cache_validation.py"
+    },
+    {
+      "to": "scripts/scene-cache-renderer-actual.py",
+      "from": "scripts/scene-cache-renderer-actual.py"
+    },
+    {
+      "from": "src/motion/continuous-quality.mjs",
+      "to": "src/motion/continuous-quality.mjs"
+    },
+    {
+      "from": "src/motion/continuous-quality.d.mts",
+      "to": "src/motion/continuous-quality.d.mts"
+    },
+    {
+      "from": "scripts/motion-quality-qa.mjs",
+      "to": "scripts/motion-quality-qa.mjs"
+    },
+    {
+      "from": "scripts/capcut-motion-captions.py",
+      "to": "scripts/capcut-motion-captions.py"
+    },
+    {
+      "from": "docs/gen-video/continuous-motion-quality.md",
+      "to": "docs/gen-video/continuous-motion-quality.md"
+    },
+    {
+      "from": "scripts/template-factory.mjs",
+      "to": "scripts/template-factory.mjs"
+    },
+    {
+      "from": "scripts/shared-template-contract.mjs",
+      "to": "scripts/shared-template-contract.mjs"
+    },
+    {
+      "from": "scripts/contract-verify.mjs",
+      "to": "scripts/contract-verify.mjs"
+    },
+    {
+      "from": "scripts/dom-layout-verify.mjs",
+      "to": "scripts/dom-layout-verify.mjs"
+    },
+    {
+      "from": "scripts/video.mjs",
+      "to": "scripts/video.mjs"
+    },
+    {
+      "from": "scripts/title-quality-verify.mjs",
+      "to": "scripts/title-quality-verify.mjs"
+    },
+    {
+      "from": "src/typography/title-quality.mjs",
+      "to": "src/typography/title-quality.mjs"
+    },
+    {
+      "from": "src/typography/title-quality.d.mts",
+      "to": "src/typography/title-quality.d.mts"
+    },
+    {
+      "from": "src/typography/useTitleLayout.ts",
+      "to": "src/typography/useTitleLayout.ts"
+    },
+    {
+      "from": "src/typography/SemanticTitleText.tsx",
+      "to": "src/typography/SemanticTitleText.tsx"
+    },
+    {
+      "from": "docs/SKILL-CREATE-TEMPLATE.md",
+      "to": "docs/SKILL-CREATE-TEMPLATE.md"
+    },
+    {
+      "from": "src/motion/PersistentCanvas.tsx",
+      "to": "src/motion/PersistentCanvas.tsx"
+    },
+    {
+      "from": "src/motion/ContinuousCaptions.tsx",
+      "to": "src/motion/ContinuousCaptions.tsx"
+    },
+    {
+      "from": "scripts/continuous-workspace.mjs",
+      "to": "scripts/continuous-workspace.mjs"
+    },
+    {
+      "from": "scripts/continuous-workspace-qa.mjs",
+      "to": "scripts/continuous-workspace-qa.mjs"
+    },
+    {
+      "from": "scripts/continuous-workspace-preflight.mjs",
+      "to": "scripts/continuous-workspace-preflight.mjs"
+    },
+    {
+      "from": "scripts/continuous-workspace-export.py",
+      "to": "scripts/continuous-workspace-export.py"
+    },
+    {
+      "from": "scripts/continuous-caption-prepare.mjs",
+      "to": "scripts/continuous-caption-prepare.mjs"
+    },
+    {
+      "from": "scripts/continuous-workspace-acceptance.mjs",
+      "to": "scripts/continuous-workspace-acceptance.mjs"
+    },
+    {
+      "from": "scripts/capability-resolver.mjs",
+      "to": "scripts/capability-resolver.mjs"
+    },
+    {
+      "from": "scripts/static-preflight.mjs",
+      "to": "scripts/static-preflight.mjs"
+    },
+    {
+      "from": "docs/gen-video/continuous-workspace.md",
+      "to": "docs/gen-video/continuous-workspace.md"
+    },
+    {
+      "from": "config/template-capabilities/template-chart.json",
+      "to": "config/template-capabilities/template-chart.json"
+    },
+    {
+      "from": "docs/templates/creative/template-chart-examples/ContinuousRoot.tsx",
+      "to": "docs/templates/creative/template-chart-examples/ContinuousRoot.tsx"
+    },
+    {
+      "from": "src/templates/creative/template-chart/ContinuousCanvas.tsx",
+      "to": "src/templates/creative/template-chart/ContinuousCanvas.tsx"
+    },
+    {
+      "from": "scripts/continuous-workspace-evidence.mjs",
+      "to": "scripts/continuous-workspace-evidence.mjs"
+    },
+    {
+      "from": "src/templates/shared/EditorialMotionPrimitives.tsx",
+      "to": "src/templates/shared/EditorialMotionPrimitives.tsx"
+    },
+    {
+      "from": "scripts/production-quality-gates.mjs",
+      "to": "scripts/production-quality-gates.mjs"
+    },
+    {
+      "from": "scripts/engineering-knowledge.mjs",
+      "to": "scripts/engineering-knowledge.mjs"
+    },
+    {
+      "from": "scripts/subtitle-quality-guard.mjs",
+      "to": "scripts/subtitle-quality-guard.mjs"
+    },
+    {
+      "from": "docs/gen-video/verification.md",
+      "to": "docs/gen-video/verification.md"
+    }
+  ],
+  "dependencies": {
+    "npm": {
+      "lucide-react": "^0.511.0"
+    }
+  },
+  "env": []
+}

@@ -1,0 +1,151 @@
+{
+  "assets": [
+    {
+      "id": "water-tank",
+      "name": "Bình chứa nước thô",
+      "description": "Raw intake water vessel with animated water level wave",
+      "viewBox": [0, 0, 180, 180],
+      "tags": ["water tank", "binh chua", "be chua", "nuoc tho"],
+      "semanticRoles": ["source", "container"],
+      "layers": [
+        {
+          "part": "vessel",
+          "shapes": [
+            {"tag": "rect", "x": 42, "y": 32, "width": 96, "height": 116, "rx": 14, "fill": "paper", "stroke": "ink"},
+            {"tag": "rect", "x": 58, "y": 22, "width": 64, "height": 14, "rx": 6, "fill": "soft", "stroke": "ink"}
+          ]
+        },
+        {
+          "part": "water-level",
+          "motion": "level",
+          "shapes": [
+            {"tag": "path", "d": "M 46 84 Q 68 74 90 84 T 134 84 L 134 142 L 46 142 Z", "fill": "blue", "stroke": "#4365B0", "strokeWidth": 2.2}
+          ]
+        },
+        {
+          "part": "valve",
+          "shapes": [
+            {"tag": "path", "d": "M 138 118 L 160 118", "stroke": "ink", "strokeWidth": 4},
+            {"tag": "circle", "cx": 150, "cy": 108, "r": 7, "fill": "coral", "stroke": "ink", "strokeWidth": 2}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pressure-pump",
+      "name": "Bơm tăng áp",
+      "description": "High-pressure RO booster pump with rotating impeller rotor",
+      "viewBox": [0, 0, 180, 180],
+      "tags": ["pressure pump", "bom tang ap", "may bom", "ap suat"],
+      "semanticRoles": ["mechanism", "pump"],
+      "layers": [
+        {
+          "part": "housing",
+          "shapes": [
+            {"tag": "rect", "x": 30, "y": 54, "width": 120, "height": 82, "rx": 18, "fill": "warm", "stroke": "ink"},
+            {"tag": "circle", "cx": 90, "cy": 95, "r": 32, "fill": "paper", "stroke": "ink"}
+          ]
+        },
+        {
+          "part": "impeller",
+          "motion": "spin",
+          "shapes": [
+            {"tag": "line", "x1": 90, "y1": 70, "x2": 90, "y2": 120, "stroke": "#17665D", "strokeWidth": 4},
+            {"tag": "line", "x1": 65, "y1": 95, "x2": 115, "y2": 95, "stroke": "#17665D", "strokeWidth": 4},
+            {"tag": "circle", "cx": 90, "cy": 95, "r": 9, "fill": "#BC623D", "stroke": "ink", "strokeWidth": 2}
+          ]
+        },
+        {
+          "part": "gauge",
+          "shapes": [
+            {"tag": "rect", "x": 72, "y": 32, "width": 36, "height": 22, "rx": 6, "fill": "teal", "stroke": "ink", "strokeWidth": 2}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ro-membrane",
+      "name": "Màng lọc RO siêu nhỏ",
+      "description": "Reverse Osmosis cylindrical membrane with 0.0001 micron filtration pores",
+      "viewBox": [0, 0, 180, 180],
+      "tags": ["ro membrane", "mang loc ro", "loc ro", "sieu mang"],
+      "semanticRoles": ["filter", "device-core"],
+      "layers": [
+        {
+          "part": "cylinder",
+          "shapes": [
+            {"tag": "rect", "x": 42, "y": 34, "width": 96, "height": 116, "rx": 16, "fill": "blue", "stroke": "ink"},
+            {"tag": "rect", "x": 54, "y": 48, "width": 72, "height": 88, "rx": 10, "fill": "paper", "stroke": "ink", "strokeWidth": 2.2}
+          ]
+        },
+        {
+          "part": "membrane-layers",
+          "motion": "pulse",
+          "shapes": [
+            {"tag": "line", "x1": 72, "y1": 54, "x2": 72, "y2": 130, "stroke": "#4365B0", "strokeWidth": 2.5, "dash": "6 5"},
+            {"tag": "line", "x1": 90, "y1": 54, "x2": 90, "y2": 130, "stroke": "#17665D", "strokeWidth": 3, "dash": "4 4"},
+            {"tag": "line", "x1": 108, "y1": 54, "x2": 108, "y2": 130, "stroke": "#4365B0", "strokeWidth": 2.5, "dash": "6 5"}
+          ]
+        },
+        {
+          "part": "top-nozzle",
+          "shapes": [
+            {"tag": "rect", "x": 68, "y": 18, "width": 44, "height": 18, "rx": 6, "fill": "#17665D", "stroke": "ink", "strokeWidth": 2},
+            {"tag": "rect", "x": 82, "y": 10, "width": 16, "height": 10, "rx": 4, "fill": "blue", "stroke": "ink", "strokeWidth": 2}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tds-sensor",
+      "name": "Cảm biến TDS đo độ tinh khiết",
+      "description": "Digital water purity TDS probe sensor",
+      "viewBox": [0, 0, 180, 180],
+      "tags": ["tds sensor", "cam bien", "do tinh khiet", "tds"],
+      "semanticRoles": ["sensor", "metric"],
+      "layers": [
+        {
+          "part": "meter-body",
+          "shapes": [
+            {"tag": "rect", "x": 50, "y": 28, "width": 80, "height": 96, "rx": 14, "fill": "paper", "stroke": "ink"},
+            {"tag": "rect", "x": 62, "y": 42, "width": 56, "height": 34, "rx": 6, "fill": "teal", "stroke": "ink", "strokeWidth": 2},
+            {"tag": "text", "x": 90, "y": 65, "fontSize": 17, "fill": "ink", "text": "TDS"}
+          ]
+        },
+        {
+          "part": "probe",
+          "motion": "bob",
+          "shapes": [
+            {"tag": "line", "x1": 74, "y1": 124, "x2": 74, "y2": 156, "stroke": "ink", "strokeWidth": 4},
+            {"tag": "line", "x1": 106, "y1": 124, "x2": 106, "y2": 156, "stroke": "ink", "strokeWidth": 4}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clean-faucet",
+      "name": "Vòi nước tinh khiết",
+      "description": "Clean drinking water spout with animated pure droplet",
+      "viewBox": [0, 0, 180, 180],
+      "tags": ["clean faucet", "voi nuoc", "nuoc sach"],
+      "semanticRoles": ["output", "result"],
+      "layers": [
+        {
+          "part": "spout",
+          "shapes": [
+            {"tag": "path", "d": "M 36 142 L 36 74 C 36 38 112 38 112 72 L 112 88", "fill": "none", "stroke": "ink", "strokeWidth": 9},
+            {"tag": "path", "d": "M 36 142 L 36 74 C 36 38 112 38 112 72 L 112 88", "fill": "none", "stroke": "soft", "strokeWidth": 4},
+            {"tag": "rect", "x": 20, "y": 142, "width": 44, "height": 14, "rx": 5, "fill": "warm", "stroke": "ink", "strokeWidth": 2.2}
+          ]
+        },
+        {
+          "part": "water-drop",
+          "motion": "bob",
+          "shapes": [
+            {"tag": "path", "d": "M 112 102 C 112 102 132 126 132 140 C 132 152 123 160 112 160 C 101 160 92 152 92 140 C 92 126 112 102 112 102 Z", "fill": "teal", "stroke": "ink", "strokeWidth": 2.5}
+          ]
+        }
+      ]
+    }
+  ]
+}

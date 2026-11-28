@@ -1,0 +1,15 @@
+{
+  "version":"3.7.3",
+  "scope":"shared frontend system for all future videos using this template",
+  "unitTestsPassed":173,
+  "testFiles":39,
+  "targetedFrontendTestsAfterRefinementPassed":2,
+  "typeScriptPassed":true,
+  "repeatSync":"already synced",
+  "validFrontendRenderedAndInspected":true,
+  "deliberateOverflowBlockedInBrowser":true,
+  "existingVideoModified":false,
+  "voiceOrCaptionsRegenerated":false,
+  "antigravityExecutionTested":false,
+  "limits":"Registered geometry checks do not replace source/whole-video aesthetic QA. frontendPlan is a required planning instruction, not a runtime-verified aesthetic score."
+}

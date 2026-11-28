@@ -1,0 +1,199 @@
+[
+  {
+    "name": "Mọi video có ảnh phác mở đầu theo mẫu",
+    "input": {
+      "userChoice": null,
+      "suppliedSuitable": false,
+      "generationAvailable": true,
+      "generatedArtwork": {
+        "subject": "concept",
+        "style": "clean-colored-sketch",
+        "visualConcept": "A contemporary researcher considering the survey context, isolated in natural colors on white",
+        "purpose": "Recognize the research situation in this script from the opening",
+        "whySimplerInsufficient": "The user requires a sketch image in every opening; prose cannot replace this visual requirement"
+      }
+    },
+    "expected": "ai-generated"
+  },
+  {
+    "name": "Đã có ảnh phác đúng mẫu thì dùng lại",
+    "input": {
+      "userChoice": null,
+      "suppliedSuitable": true,
+      "generationAvailable": true,
+      "generatedArtwork": {
+        "subject": "concept",
+        "style": "clean-colored-sketch",
+        "visualConcept": "A contemporary researcher considering the survey context, isolated in natural colors on white",
+        "purpose": "Recognize the research situation in this script from the opening",
+        "whySimplerInsufficient": "The user requires a sketch image in every opening; prose cannot replace this visual requirement"
+      },
+      "suppliedStyle": "clean-colored-sketch"
+    },
+    "expected": "supplied"
+  },
+  {
+    "name": "Ảnh chụp thường không thay ảnh phác",
+    "input": {
+      "userChoice": null,
+      "suppliedSuitable": true,
+      "generationAvailable": true,
+      "generatedArtwork": {
+        "subject": "concept",
+        "style": "clean-colored-sketch",
+        "visualConcept": "A contemporary researcher considering the survey context, isolated in natural colors on white",
+        "purpose": "Recognize the research situation in this script from the opening",
+        "whySimplerInsufficient": "The user requires a sketch image in every opening; prose cannot replace this visual requirement"
+      },
+      "suppliedStyle": "photo"
+    },
+    "expected": "ai-generated"
+  },
+  {
+    "name": "Không có công cụ và chưa có ảnh thì thiếu đầu vào, không chuyển thành chữ",
+    "input": {
+      "userChoice": null,
+      "suppliedSuitable": false,
+      "generationAvailable": false,
+      "generatedArtwork": {
+        "subject": "concept",
+        "style": "clean-colored-sketch",
+        "visualConcept": "A contemporary researcher considering the survey context, isolated in natural colors on white",
+        "purpose": "Recognize the research situation in this script from the opening",
+        "whySimplerInsufficient": "The user requires a sketch image in every opening; prose cannot replace this visual requirement"
+      }
+    },
+    "expected": "ai-generated",
+    "needsInput": true,
+    "createImage": false
+  },
+  {
+    "name": "Không có công cụ nhưng có ảnh phác phù hợp thì dùng ảnh",
+    "input": {
+      "userChoice": null,
+      "suppliedSuitable": true,
+      "generationAvailable": false,
+      "generatedArtwork": {
+        "subject": "concept",
+        "style": "clean-colored-sketch",
+        "visualConcept": "A contemporary researcher considering the survey context, isolated in natural colors on white",
+        "purpose": "Recognize the research situation in this script from the opening",
+        "whySimplerInsufficient": "The user requires a sketch image in every opening; prose cannot replace this visual requirement"
+      },
+      "suppliedStyle": "clean-colored-sketch"
+    },
+    "expected": "supplied"
+  },
+  {
+    "name": "Yêu cầu tạo mới giữ ưu tiên dù có ảnh cũ",
+    "input": {
+      "userChoice": "ai-generated",
+      "suppliedSuitable": true,
+      "generationAvailable": true,
+      "generatedArtwork": {
+        "subject": "concept",
+        "style": "clean-colored-sketch",
+        "visualConcept": "A contemporary researcher considering the survey context, isolated in natural colors on white",
+        "purpose": "Recognize the research situation in this script from the opening",
+        "whySimplerInsufficient": "The user requires a sketch image in every opening; prose cannot replace this visual requirement"
+      },
+      "suppliedStyle": "clean-colored-sketch"
+    },
+    "expected": "ai-generated"
+  },
+  {
+    "name": "Yêu cầu tay phác được triển khai riêng",
+    "input": {
+      "userChoice": null,
+      "suppliedSuitable": false,
+      "generationAvailable": true,
+      "generatedArtwork": {
+        "subject": "concept",
+        "style": "clean-colored-sketch",
+        "visualConcept": "A contemporary researcher considering the survey context, isolated in natural colors on white",
+        "purpose": "Recognize the research situation in this script from the opening",
+        "whySimplerInsufficient": "The user requires a sketch image in every opening; prose cannot replace this visual requirement"
+      },
+      "sketchAddsMeaning": true,
+      "sketchReason": "Reveal the survey participants in spoken order"
+    },
+    "expected": "ai-generated",
+    "expectedMainReveal": "sketch"
+  },
+  {
+    "name": "Không tay vẫn giữ ảnh phác",
+    "input": {
+      "userChoice": null,
+      "suppliedSuitable": false,
+      "generationAvailable": true,
+      "generatedArtwork": {
+        "subject": "concept",
+        "style": "clean-colored-sketch",
+        "visualConcept": "A contemporary researcher considering the survey context, isolated in natural colors on white",
+        "purpose": "Recognize the research situation in this script from the opening",
+        "whySimplerInsufficient": "The user requires a sketch image in every opening; prose cannot replace this visual requirement"
+      },
+      "userSketchChoice": false
+    },
+    "expected": "ai-generated"
+  },
+  {
+    "name": "Yêu cầu supplied nhưng chưa có ảnh không bị thay thầm",
+    "input": {
+      "userChoice": "supplied",
+      "suppliedSuitable": false,
+      "generationAvailable": true,
+      "generatedArtwork": {
+        "subject": "concept",
+        "style": "clean-colored-sketch",
+        "visualConcept": "A contemporary researcher considering the survey context, isolated in natural colors on white",
+        "purpose": "Recognize the research situation in this script from the opening",
+        "whySimplerInsufficient": "The user requires a sketch image in every opening; prose cannot replace this visual requirement"
+      }
+    },
+    "expected": "supplied",
+    "needsInput": true,
+    "createImage": false
+  },
+  {
+    "name": "Tác giả chính có chân dung phác và tay",
+    "input": {
+      "userChoice": null,
+      "suppliedSuitable": false,
+      "generationAvailable": true,
+      "generatedArtwork": {
+        "subject": "portrait",
+        "style": "modern-portrait-sketch",
+        "visualConcept": "Recognizable central author according to correct identity reference, natural-color fine sketch on white",
+        "purpose": "Recognize the research situation in this script from the opening",
+        "whySimplerInsufficient": "The user requires a sketch image in every opening; prose cannot replace this visual requirement"
+      },
+      "portraitFocus": {
+        "name": "Tác giả trong kịch bản",
+        "role": "main-subject"
+      }
+    },
+    "expected": "ai-generated",
+    "expectedMainReveal": "sketch"
+  },
+  {
+    "name": "Chỉ nhắc tên thoáng qua vẫn có ảnh phác ý chính",
+    "input": {
+      "userChoice": null,
+      "suppliedSuitable": false,
+      "generationAvailable": true,
+      "generatedArtwork": {
+        "subject": "concept",
+        "style": "clean-colored-sketch",
+        "visualConcept": "A contemporary researcher considering the survey context, isolated in natural colors on white",
+        "purpose": "Recognize the research situation in this script from the opening",
+        "whySimplerInsufficient": "The user requires a sketch image in every opening; prose cannot replace this visual requirement"
+      },
+      "portraitFocus": {
+        "name": "Người được nhắc",
+        "role": "brief-mention"
+      }
+    },
+    "expected": "ai-generated"
+  }
+]

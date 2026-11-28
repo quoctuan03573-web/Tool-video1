@@ -1,0 +1,6 @@
+---
+description: Create a new video template from natural language using /create-template and Controlled Template Factory
+alwaysApply: false
+---
+Read and follow docs/SKILL-CREATE-TEMPLATE.md.
+

@@ -1,0 +1,15 @@
+{
+  "version": "3.1.0",
+  "installedPayloadFilesMatchPackage": 24,
+  "existingVideoFilesUnchanged": 701,
+  "unitTests": 90,
+  "typeScript": "passed",
+  "browserRuntimeProofs": [
+    "valid render passes",
+    "missing main sketch blocked",
+    "false text-only classification blocked",
+    "actual bands mismatch blocked",
+    "wrong caption text blocked"
+  ],
+  "audioQA": "prompt/reuse tests only; no new audio generated or listened to"
+}

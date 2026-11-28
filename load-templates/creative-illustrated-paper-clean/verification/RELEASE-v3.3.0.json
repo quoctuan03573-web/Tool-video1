@@ -1,0 +1,23 @@
+{
+  "version": "3.3.0",
+  "payloadFilesVerified": 25,
+  "existingVideoFilesUnchanged": 1759,
+  "testsPassed": 106,
+  "typeScript": "passed",
+  "runtimeCases": 7,
+  "runtimeCoverage": [
+    "valid animation",
+    "false omission/unregistered IdeaReveal blocked",
+    "all-book boundaries blocked",
+    "missing secondary blocked",
+    "wrong secondary mode blocked",
+    "transition mismatch blocked",
+    "intrinsic model animation still valid"
+  ],
+  "visualQA": [
+    "card before/start/quarter/mid/end",
+    "mid and complete stagger",
+    "backwards seek"
+  ],
+  "noExistingVideoRegenerated": true
+}

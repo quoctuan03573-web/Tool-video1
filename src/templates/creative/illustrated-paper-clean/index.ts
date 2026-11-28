@@ -1,0 +1,32 @@
+export {IllustratedPaperLayout, PaperScene, InkPath, PaperImage, WrittenText, PaperCaptions, PaperFittedTag} from './Paper';
+export type {PaperWord, PaperCaption, PaperSceneProps} from './Paper';
+export {OpeningHero} from './OpeningHero';
+export {PAPER_UI,PaperContent,PaperStack,PaperGrid,PaperCard,PaperText} from './Frontend';
+export {SurveyTable,DataFigure} from './SurveyTable';
+export type {SurveyTableProps} from './SurveyTable';
+export type {OpeningHeroProps} from './OpeningHero';
+export {PAPER_COLORS, PAPER_SAFE_AREA, PAPER_FONTS, PAPER_TYPE_SCALE} from './tokens';
+export {HandwrittenTitle, WritingHand} from './HandwrittenTitle';
+export type {HandwrittenTitleProps} from './HandwrittenTitle';
+export {PaperTimeline} from './Transitions';
+export type {PaperTimelineScene} from './Transitions';
+export {IdeaReveal, FocusZoom, InkEmphasis, IdeaSwap} from './IdeaMotion';
+export type {RevealMode} from './IdeaMotion';
+export {recommendTreatment, validateSceneBriefs, writingPose} from './motion';
+export type {PageTransition, ContentKind, Relation, SceneBrief, OpeningPlan, PortraitFocus} from './motion';
+export {PAGE_TRANSITIONS,transitionFamily,isPaperOverlay} from './transitionMotion';
+export {ResearchModel, ResultTable, ResearchSteps, PaperComparison, DataBars, TableToBars, MistakeFix, ServiceCTA} from './Research';
+export type {ModelNode, ModelLink, TableFocus, DataBar} from './Research';
+export {TutorialMedia} from './TutorialMedia';
+export {SketchReveal} from './SketchReveal';
+export type {SketchRevealProps} from './SketchReveal';
+export {makeSweep,sweepPosition,makeSketchStrokes,sketchPose,regionStroke,validateSketchStrokes,SKETCH_DIRECTIONS} from './sweep';
+export type {SketchDirection,SweepPoint,SketchStroke} from './sweep';
+export {sketchStrokesForModel} from './modelLabels';
+
+export type {SecondaryPlan,SecondaryRole} from './Choreography';
+export type {GeneratedArtworkPlan} from './artwork-policy.mjs';
+export {PaperTransitionAudio,transitionSfxGain,validateTransitionAudio,PAPER_SFX_DEFAULT_VOLUME,PAPER_SFX_MAX_VOLUME} from './TransitionAudio';
+export type {PaperAudioMode,PaperTransitionCue,PaperAudioPlan} from './TransitionAudio';
+
+export {ChartFigure} from './ChartFigure';

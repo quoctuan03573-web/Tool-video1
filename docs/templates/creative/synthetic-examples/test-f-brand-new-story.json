@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 2,
+  "template": "creative/synthetic",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "publication": {
+    "audience": "demo",
+    "syntheticContext": {
+      "channel": "description",
+      "text": "Test F: Kịch bản mới hoàn toàn — Tối ưu hóa tiêu hao pin ứng dụng chạy ngầm trên điện thoại thông minh."
+    }
+  },
+  "facts": [
+    {"id": "bg_drain", "label": "Mức hao pin do ứng dụng chạy ngầm", "value": 64, "unit": "%", "decimals": 0, "kind": "synthetic", "synthetic": true, "source": "Mô phỏng tỷ lệ hao pin chạy ngầm"},
+    {"id": "saved_hours", "label": "Thời lượng pin tăng thêm sau khi khóa ngầm", "value": 5.5, "unit": " giờ", "decimals": 1, "kind": "synthetic", "synthetic": true, "source": "Mô phỏng số giờ sử dụng tăng thêm"},
+    {"id": "health_score", "label": "Hiệu suất pin tối ưu sau bảo vệ", "value": 94, "unit": "%", "decimals": 0, "kind": "synthetic", "synthetic": true, "source": "Mô phỏng điểm sức khỏe pin"}
+  ],
+  "scenes": [
+    {
+      "id": "phone-drain-detect",
+      "start": 0,
+      "duration": 5.2,
+      "title": "THỦ PHẠM NGẦM HÚT CẠN 64% PIN ĐIỆN THOẠI!",
+      "evidence": "synthetic",
+      "narration": {
+        "text": "Tại sao điện thoại không dùng vẫn tụt pin? Kính lúp kiểm tra phát hiện các tiến trình chạy ngầm đang âm thầm hút tới 64 phần trăm năng lượng.",
+        "kind": "authored-demo"
+      },
+      "director": {
+        "coreMeaning": "Các tiến trình chạy ngầm trên smartphone là nguyên nhân chính gây hao hụt 64% dung lượng pin.",
+        "visualIntent": "Sử dụng Điện thoại thông minh, Kính lúp soi tiến trình ngầm, Pin sụt giảm và Thùng rác loại bỏ.",
+        "rationale": "Tự lập storyboard mới hoàn toàn bằng các vật thể điện thoại, kính lúp, pin và thùng rác.",
+        "beats": [
+          {"at": 0.1, "action": "reveal", "reveal": ["rig-phone-drain"], "why": "Hiện Điện thoại, Kính lúp kiểm tra, Pin hao hụt và Thùng rác."},
+          {"at": 1.5, "action": "scan", "reveal": ["p-phone", "p-magnifier"], "why": "Kính lúp quét phát hiện ứng dụng ngầm trên điện thoại."},
+          {"at": 3.1, "action": "interact", "reveal": ["p-battery", "p-trash"], "why": "Đẩy tiến trình gây hao 64% pin vào thùng rác."}
+        ]
+      },
+      "visuals": [
+        {
+          "id": "rig-phone-drain",
+          "type": "interaction",
+          "title": "PHÁT HIỆN & LOẠI BỎ TIẾN TRÌNH CHẠY NGẦM",
+          "at": 0,
+          "duration": 0.35,
+          "items": [
+            {"id": "p-phone", "label": "Điện thoại chạy ngầm", "objectKind": "phone", "badge": "Nóng máy!", "color": "#BC623D", "at": 0.1, "duration": 0.35},
+            {"id": "p-magnifier", "label": "Soi tiến trình ẩn", "objectKind": "magnifier", "badge": "Đang quét", "color": "#4365B0", "at": 0.45, "duration": 0.35},
+            {"id": "p-battery", "label": "Hao hụt năng lượng", "objectKind": "battery-meter", "value": 64, "decimals": 0, "unit": "%", "factRef": "bg_drain", "numberMotion": "roll", "color": "#BC623D", "at": 0.8, "duration": 0.35},
+            {"id": "p-trash", "label": "Đóng băng & Dọn rác", "objectKind": "trash-bin", "badge": "Đã dọn!", "color": "#17665D", "at": 1.15, "duration": 0.35}
+          ],
+          "interactions": [
+            {"at": 1.5, "duration": 0.8, "kind": "scan-detect", "from": "p-phone", "targets": ["p-phone", "p-battery"], "label": "Hút 64%!", "status": "error"},
+            {"at": 2.5, "duration": 0.7, "kind": "connect-flow", "from": "p-magnifier", "to": "p-phone", "status": "warn"},
+            {"at": 3.3, "duration": 0.8, "kind": "move-into", "from": "p-battery", "to": "p-trash", "label": "Cắt ngầm!", "status": "ok"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phone-shield-saved",
+      "start": 5.2,
+      "duration": 5.0,
+      "title": "KHÓA TIẾN TRÌNH RÁC: TĂNG 5.5 GIỜ SỬ DỤNG!",
+      "transition": {"kind": "page-peel", "duration": 0.65, "direction": "left", "reason": "Bóc trang giấy sang kết quả bảo vệ thời lượng pin"},
+      "evidence": "synthetic",
+      "narration": {
+        "text": "Chỉ cần kích hoạt ổ khóa kiểm soát chạy ngầm, lá chắn tiết kiệm sẽ kéo dài thêm 5.5 giờ hoạt động và nâng hiệu suất pin lên 94 phần trăm.",
+        "kind": "authored-demo"
+      },
+      "director": {
+        "coreMeaning": "Khóa ứng dụng chạy ngầm giúp tăng thêm 5.5 giờ sử dụng và đạt hiệu suất 94%.",
+        "visualIntent": "Kết hợp Ổ khóa kiểm soát, Đồng hồ +5.5 giờ và Lá chắn hiệu suất 94%.",
+        "rationale": "Chuyển hóa sang trạng thái giải pháp tích cực với thanh tổng kết xanh.",
+        "beats": [
+          {"at": 0.1, "action": "reveal", "reveal": ["rig-phone-save"], "why": "Hiện Ổ khóa chạy ngầm, Đồng hồ thời lượng và Lá chắn hiệu suất."},
+          {"at": 1.6, "action": "interact", "reveal": ["s-lock", "s-clock"], "why": "Kích hoạt khóa ngầm giúp tăng 5.5 giờ sử dụng."},
+          {"at": 3.2, "action": "resolve", "reveal": ["s-shield"], "why": "Đạt hiệu suất pin tối ưu 94%."}
+        ]
+      },
+      "visuals": [
+        {
+          "id": "rig-phone-save",
+          "type": "scene-story",
+          "title": "HIỆU QUẢ SAU KHI KHÓA ỨNG DỤNG CHẠY NGẦM",
+          "at": 0,
+          "duration": 0.35,
+          "items": [
+            {"id": "s-lock", "label": "Khóa quyền chạy ngầm", "objectKind": "lock-key", "badge": "Locked", "color": "#B86B14", "at": 0.15, "duration": 0.35},
+            {"id": "s-clock", "label": "Thời lượng tăng thêm", "objectKind": "clock", "value": 5.5, "decimals": 1, "unit": " giờ", "factRef": "saved_hours", "numberMotion": "roll", "color": "#1E7A72", "at": 0.55, "duration": 0.35},
+            {"id": "s-shield", "label": "Hiệu suất Pin tối ưu", "objectKind": "shield", "value": 94, "decimals": 0, "unit": "%", "factRef": "health_score", "numberMotion": "emerge", "color": "#17665D", "at": 0.95, "duration": 0.35}
+          ],
+          "interactions": [
+            {"at": 1.5, "duration": 0.7, "kind": "connect-flow", "from": "s-lock", "to": "s-clock", "status": "ok"},
+            {"at": 2.5, "duration": 0.7, "kind": "connect-flow", "from": "s-clock", "to": "s-shield", "status": "ok"},
+            {"at": 3.5, "duration": 0.8, "kind": "pulse-highlight", "from": "s-shield", "targets": ["s-clock", "s-shield"], "label": "+5.5 giờ!", "status": "ok"}
+          ],
+          "summary": {
+            "at": 3.9,
+            "duration": 0.35,
+            "label": "Hiệu suất năng lượng sau tối ưu:",
+            "value": 94,
+            "decimals": 0,
+            "unit": "%",
+            "factRef": "health_score",
+            "color": "#17665D"
+          }
+        }
+      ]
+    }
+  ]
+}
+

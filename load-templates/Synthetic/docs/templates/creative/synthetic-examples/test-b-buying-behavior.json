@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 2,
+  "template": "creative/synthetic",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "publication": {
+    "audience": "demo",
+    "syntheticContext": {
+      "channel": "description",
+      "text": "Test B: Minh họa hành vi mua hàng với khách hàng, sản phẩm ly trà sữa, giá cả, thương hiệu, giỏ hàng và mô hình quyết định mua."
+    }
+  },
+  "facts": [
+    {"id": "price_score", "label": "Mức độ hợp lý về giá cả", "value": 45, "unit": "k", "decimals": 0, "kind": "synthetic", "synthetic": true, "source": "Mô phỏng giá bán sản phẩm"},
+    {"id": "brand_trust", "label": "Điểm uy tín thương hiệu", "value": 92, "unit": "%", "decimals": 0, "kind": "synthetic", "synthetic": true, "source": "Mô phỏng mức độ yêu thích thương hiệu"},
+    {"id": "purchase_rate", "label": "Tỷ lệ chốt quyết định mua hàng", "value": 78, "unit": "%", "decimals": 0, "kind": "synthetic", "synthetic": true, "source": "Mô phỏng tỷ lệ chuyển đổi giỏ hàng"}
+  ],
+  "scenes": [
+    {
+      "id": "buyer-situation",
+      "start": 0,
+      "duration": 5.2,
+      "title": "TÌNH HUỐNG MUA SẮM: KHÁCH HÀNG & SẢN PHẨM",
+      "evidence": "synthetic",
+      "narration": {
+        "text": "Khi khách hàng đứng trước cửa hàng trà sữa, họ cân nhắc đồng thời giữa sức hút thương hiệu, mức giá 45k và chất lượng sản phẩm.",
+        "kind": "authored-demo"
+      },
+      "director": {
+        "coreMeaning": "Khách hàng tương tác với sản phẩm, mức giá và thương hiệu trong tình huống mua sắm thực tế.",
+        "visualIntent": "Sử dụng nhân vật Khách hàng đang lựa chọn, Ly trà sữa, Túi tiền giá cả và Cửa hàng thương hiệu.",
+        "rationale": "Sử dụng đồ vật cụ thể và tình huống mua sắm thay vì chỉ vẽ biểu đồ.",
+        "beats": [
+          {"at": 0.1, "action": "reveal", "reveal": ["rig-shopping"], "why": "Hiện khách hàng, cửa hàng, ly trà sữa và túi tiền giá cả."},
+          {"at": 1.6, "action": "interact", "reveal": ["obj-customer", "obj-milktea"], "why": "Khách hàng hướng sự chú ý sang sản phẩm ly trà sữa."},
+          {"at": 3.2, "action": "compare", "reveal": ["obj-price", "obj-store"], "why": "Cân nhắc giữa giá 45k và uy tín cửa hàng 92%."}
+        ]
+      },
+      "visuals": [
+        {
+          "id": "rig-shopping",
+          "type": "scene-story",
+          "title": "KHÁCH HÀNG CÂN NHẮC GIÁ CẢ & THƯƠNG HIỆU",
+          "at": 0,
+          "duration": 0.35,
+          "items": [
+            {"id": "obj-customer", "label": "Khách hàng lựa chọn", "objectKind": "customer", "pose": "choosing", "badge": "Đang chọn", "at": 0.1, "duration": 0.35},
+            {"id": "obj-milktea", "label": "Sản phẩm Trà sữa", "objectKind": "milk-tea", "badge": "Best Seller", "color": "#BC623D", "at": 0.45, "duration": 0.35},
+            {"id": "obj-price", "label": "Cảm nhận Giá cả", "objectKind": "money-bag", "value": 45, "decimals": 0, "unit": "k", "factRef": "price_score", "numberMotion": "count", "color": "#B86B14", "at": 0.8, "duration": 0.35},
+            {"id": "obj-store", "label": "Uy tín Thương hiệu", "objectKind": "store", "value": 92, "decimals": 0, "unit": "%", "factRef": "brand_trust", "numberMotion": "roll", "color": "#17665D", "at": 1.15, "duration": 0.35}
+          ],
+          "interactions": [
+            {"at": 1.6, "duration": 0.7, "kind": "connect-flow", "from": "obj-customer", "to": "obj-milktea", "status": "ok"},
+            {"at": 2.6, "duration": 0.8, "kind": "weigh-compare", "from": "obj-price", "to": "obj-store", "status": "ok"},
+            {"at": 3.8, "duration": 0.8, "kind": "pulse-highlight", "from": "obj-store", "targets": ["obj-milktea", "obj-store"], "label": "Chốt đơn!", "status": "ok"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cart-conversion",
+      "start": 5.2,
+      "duration": 5.0,
+      "title": "SẢN PHẨM ĐƯỢC ĐƯA VÀO GIỎ HÀNG",
+      "transition": {"kind": "camera-pan", "duration": 0.62, "direction": "left", "reason": "Lia máy sang hành động thêm sản phẩm vào giỏ hàng"},
+      "evidence": "synthetic",
+      "narration": {
+        "text": "Nhờ thương hiệu uy tín vượt qua rào cản giá cả, sản phẩm được thêm thẳng vào giỏ hàng với tỷ lệ quyết định mua đạt 78 phần trăm.",
+        "kind": "authored-demo"
+      },
+      "director": {
+        "coreMeaning": "Thương hiệu và sản phẩm thúc đẩy hành động thêm vào giỏ hàng.",
+        "visualIntent": "Mô phỏng hộp sản phẩm và ly trà sữa di chuyển vào giỏ hàng, làm tăng tỷ lệ quyết định mua lên 78%.",
+        "rationale": "Thể hiện trực tiếp tương tác vật thể move-into giỏ hàng.",
+        "beats": [
+          {"at": 0.1, "action": "reveal", "reveal": ["rig-cart"], "why": "Hiện sản phẩm, hộp quà thương hiệu và giỏ hàng."},
+          {"at": 1.5, "action": "interact", "reveal": ["cart-item-tea", "cart-target"], "why": "Ly trà sữa bay vào giỏ hàng."},
+          {"at": 3.0, "action": "resolve", "reveal": ["cart-target"], "why": "Giỏ hàng sáng lên với tỷ lệ chốt mua 78%."}
+        ]
+      },
+      "visuals": [
+        {
+          "id": "rig-cart",
+          "type": "interaction",
+          "title": "TƯƠNG TÁC THÊM SẢN PHẨM VÀO GIỎ HÀNG",
+          "at": 0,
+          "duration": 0.35,
+          "items": [
+            {"id": "cart-item-tea", "label": "Trà sữa Signature", "objectKind": "milk-tea", "value": 45, "decimals": 0, "unit": "k", "factRef": "price_score", "at": 0.15, "duration": 0.35},
+            {"id": "cart-item-box", "label": "Gói Thương hiệu", "objectKind": "product-box", "value": 92, "decimals": 0, "unit": "%", "factRef": "brand_trust", "at": 0.55, "duration": 0.35},
+            {"id": "cart-target", "label": "Giỏ hàng Quyết định mua", "objectKind": "shopping-cart", "value": 78, "decimals": 0, "unit": "%", "factRef": "purchase_rate", "numberMotion": "roll", "color": "#17665D", "at": 0.95, "duration": 0.35}
+          ],
+          "interactions": [
+            {"at": 1.5, "duration": 0.85, "kind": "move-into", "from": "cart-item-tea", "to": "cart-target", "label": "+1 Giỏ hàng", "status": "ok"},
+            {"at": 2.6, "duration": 0.85, "kind": "move-into", "from": "cart-item-box", "to": "cart-target", "label": "Chốt 78%!", "status": "ok"}
+          ],
+          "summary": {
+            "at": 3.6,
+            "duration": 0.35,
+            "label": "Tỷ lệ chuyển đổi Quyết định mua hàng:",
+            "value": 78,
+            "decimals": 0,
+            "unit": "%",
+            "factRef": "purchase_rate",
+            "color": "#17665D"
+          }
+        }
+      ]
+    },
+    {
+      "id": "buying-research-model",
+      "start": 10.2,
+      "duration": 5.0,
+      "title": "MÔ HÌNH QUAN HỆ HÀNH VI MUA HÀNG",
+      "transition": {"kind": "object-to-chart", "duration": 0.62, "reason": "Biến tình huống giỏ hàng thành mô hình đường dẫn nhân tố"},
+      "evidence": "synthetic",
+      "narration": {
+        "text": "Từ tình huống thực tế đó, mô hình nghiên cứu được hình thành với các mũi tên tác động từ Sản phẩm, Giá cả và Thương hiệu đến Quyết định mua.",
+        "kind": "authored-demo"
+      },
+      "director": {
+        "coreMeaning": "Tổng hợp tình huống mua sắm thành mô hình quan hệ giữa Sản phẩm, Giá cả, Thương hiệu và Quyết định mua hàng.",
+        "visualIntent": "Sơ đồ đường dẫn (model) với 4 nút và 3 mũi tên tác động xuất hiện tuần tự.",
+        "rationale": "Kết nối mượt mà từ ví dụ đời thực sang mô hình nghiên cứu học thuật.",
+        "beats": [
+          {"at": 0.1, "action": "reveal", "reveal": ["mdl-buying"], "why": "Hiện các nút Sản phẩm, Giá cả, Thương hiệu."},
+          {"at": 1.6, "action": "transform", "reveal": ["m-decide"], "why": "Vẽ các mũi tên tác động hội tụ về Quyết định mua hàng."},
+          {"at": 3.2, "action": "highlight", "reveal": ["m-brand", "m-decide"], "focus": {"visual": "mdl-buying", "targets": ["m-brand", "m-decide"], "duration": 1.4}, "why": "Nhấn mạnh nhánh tác động mạnh nhất từ Thương hiệu đến Quyết định mua."}
+        ]
+      },
+      "visuals": [
+        {
+          "id": "mdl-buying",
+          "type": "model",
+          "title": "MÔ HÌNH NGHIÊN CỨU QUYẾT ĐỊNH MUA HÀNG",
+          "at": 0,
+          "duration": 0.35,
+          "items": [
+            {"id": "m-prod", "label": "Chất lượng Sản phẩm", "color": "#1E7A72", "at": 0.15, "duration": 0.35},
+            {"id": "m-price", "label": "Cảm nhận Giá cả", "color": "#B86B14", "at": 0.45, "duration": 0.35},
+            {"id": "m-brand", "label": "Uy tín Thương hiệu", "color": "#BC623D", "at": 0.75, "duration": 0.35, "keyframes": [{"at": 2.4, "duration": 0.4, "highlight": 1}, {"at": 4.2, "duration": 0.4, "highlight": 0}]},
+            {"id": "m-decide", "label": "Quyết định Mua hàng", "color": "#17665D", "at": 1.1, "duration": 0.35, "keyframes": [{"at": 2.6, "duration": 0.4, "highlight": 1}, {"at": 4.4, "duration": 0.4, "highlight": 0}]}
+          ],
+          "edges": [
+            {"id": "e-1", "from": "m-prod", "to": "m-decide", "at": 1.35, "duration": 0.4, "color": "#1E7A72"},
+            {"id": "e-2", "from": "m-price", "to": "m-decide", "at": 1.7, "duration": 0.4, "color": "#B86B14"},
+            {"id": "e-3", "from": "m-brand", "to": "m-decide", "at": 2.05, "duration": 0.4, "color": "#BC623D"}
+          ],
+          "focus": [
+            {"at": 3.2, "duration": 1.4, "targets": ["m-brand", "m-decide", "e-3"]}
+          ]
+        }
+      ]
+    }
+  ]
+}
+

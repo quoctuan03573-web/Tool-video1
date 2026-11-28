@@ -1,0 +1,340 @@
+{
+  "schemaVersion": "1.0.0",
+  "lastUpdated": "2026-11-25",
+  "groups": [
+    {
+      "group": "subtitle-contrast",
+      "issueIds": [
+        "KI-001"
+      ],
+      "testCoverage": "scripts/creative-identity-restoration.test.mjs#T06; scripts/production-hardening.test.mjs#BC12",
+      "runtimeGate": "subtitle-qa",
+      "factoryInherited": true,
+      "modes": [
+        "scene-based",
+        "continuous-canvas"
+      ],
+      "remainingGaps": "None"
+    },
+    {
+      "group": "subtitle-wrapping",
+      "issueIds": [
+        "KI-002"
+      ],
+      "testCoverage": "scripts/creative-identity-restoration.test.mjs#T06,T10",
+      "runtimeGate": "subtitle-qa",
+      "factoryInherited": true,
+      "modes": [
+        "scene-based",
+        "continuous-canvas"
+      ],
+      "remainingGaps": "None"
+    },
+    {
+      "group": "title-wrapping",
+      "issueIds": [
+        "KI-003"
+      ],
+      "testCoverage": "scripts/production-hardening.test.mjs#CQ07,CQ08,WE02",
+      "runtimeGate": "title-qa",
+      "factoryInherited": true,
+      "modes": [
+        "scene-based",
+        "continuous-canvas"
+      ],
+      "remainingGaps": "None"
+    },
+    {
+      "group": "unwanted-title-highlight",
+      "issueIds": [
+        "KI-004"
+      ],
+      "testCoverage": "scripts/creative-identity-restoration.test.mjs#T08; scripts/production-hardening.test.mjs#CQ05,CQ06",
+      "runtimeGate": "title-qa",
+      "factoryInherited": true,
+      "modes": [
+        "scene-based",
+        "continuous-canvas"
+      ],
+      "remainingGaps": "None"
+    },
+    {
+      "group": "node-collision",
+      "issueIds": [
+        "KI-005"
+      ],
+      "testCoverage": "scripts/creative-identity-restoration.test.mjs#M05; scripts/production-hardening.test.mjs#WE03",
+      "runtimeGate": "geometry-qa",
+      "factoryInherited": true,
+      "modes": [
+        "scene-based",
+        "continuous-canvas"
+      ],
+      "remainingGaps": "None"
+    },
+    {
+      "group": "connector-collision",
+      "issueIds": [
+        "KI-006"
+      ],
+      "testCoverage": "scripts/creative-identity-restoration.test.mjs#M10; scripts/production-hardening.test.mjs#WE03",
+      "runtimeGate": "geometry-qa",
+      "factoryInherited": true,
+      "modes": [
+        "scene-based",
+        "continuous-canvas"
+      ],
+      "remainingGaps": "None"
+    },
+    {
+      "group": "svg-trajectory-overflow",
+      "issueIds": [
+        "KI-007"
+      ],
+      "testCoverage": "scripts/creative-identity-restoration.test.mjs#R09; scripts/production-hardening.test.mjs#WE03",
+      "runtimeGate": "geometry-qa",
+      "factoryInherited": true,
+      "modes": [
+        "scene-based",
+        "continuous-canvas"
+      ],
+      "remainingGaps": "None"
+    },
+    {
+      "group": "sentence-boundary-jitter",
+      "issueIds": [
+        "KI-008"
+      ],
+      "testCoverage": "scripts/creative-identity-restoration.test.mjs#C09,C10",
+      "runtimeGate": "continuous-canvas-bypass-guard",
+      "factoryInherited": true,
+      "modes": [
+        "continuous-canvas"
+      ],
+      "remainingGaps": "None"
+    },
+    {
+      "group": "object-reset",
+      "issueIds": [
+        "KI-008",
+        "KI-009"
+      ],
+      "testCoverage": "scripts/creative-identity-restoration.test.mjs#C02,C03,C10; scripts/production-hardening.test.mjs#WE07",
+      "runtimeGate": "continuous-canvas-bypass-guard",
+      "factoryInherited": true,
+      "modes": [
+        "continuous-canvas"
+      ],
+      "remainingGaps": "None"
+    },
+    {
+      "group": "repeated-animation",
+      "issueIds": [
+        "KI-010"
+      ],
+      "testCoverage": "scripts/creative-identity-restoration.test.mjs#R14; scripts/production-hardening.test.mjs#WE05,CQ11",
+      "runtimeGate": "visual-diversity-guard",
+      "factoryInherited": true,
+      "modes": [
+        "scene-based",
+        "continuous-canvas"
+      ],
+      "remainingGaps": "Visual aesthetics still verified via Chromium stills"
+    },
+    {
+      "group": "incorrect-semantic-illustration",
+      "issueIds": [
+        "KI-011"
+      ],
+      "testCoverage": "scripts/creative-identity-restoration.test.mjs#R13",
+      "runtimeGate": "visual-diversity-guard",
+      "factoryInherited": true,
+      "modes": [
+        "scene-based",
+        "continuous-canvas"
+      ],
+      "remainingGaps": "Novel domain mechanisms require visual review"
+    },
+    {
+      "group": "primary-visual-stall",
+      "issueIds": [
+        "KI-012"
+      ],
+      "testCoverage": "scripts/creative-identity-restoration.test.mjs#M01,M03; scripts/production-hardening.test.mjs#WE04,WE08",
+      "runtimeGate": "motion-qa",
+      "factoryInherited": true,
+      "modes": [
+        "scene-based",
+        "continuous-canvas"
+      ],
+      "remainingGaps": "None"
+    },
+    {
+      "group": "graphic-contract",
+      "issueIds": [
+        "KI-007"
+      ],
+      "testCoverage": "scripts/creative-identity-restoration.test.mjs#R09; scripts/production-hardening.test.mjs#WE03",
+      "runtimeGate": "geometry-qa",
+      "factoryInherited": true,
+      "modes": [
+        "scene-based",
+        "continuous-canvas"
+      ],
+      "remainingGaps": "None"
+    },
+    {
+      "group": "typescript-root",
+      "issueIds": [
+        "KI-015"
+      ],
+      "testCoverage": "scripts/production-hardening.test.mjs#WE01",
+      "runtimeGate": "preflight-gate",
+      "factoryInherited": true,
+      "modes": [
+        "scene-based",
+        "continuous-canvas"
+      ],
+      "remainingGaps": "None"
+    },
+    {
+      "group": "duration-mismatch",
+      "issueIds": [
+        "KI-016"
+      ],
+      "testCoverage": "scripts/production-hardening.test.mjs#WE11",
+      "runtimeGate": "final-mp4-acceptance",
+      "factoryInherited": true,
+      "modes": [
+        "scene-based",
+        "continuous-canvas"
+      ],
+      "remainingGaps": "None"
+    },
+    {
+      "group": "missing-evidence",
+      "issueIds": [
+        "KI-017"
+      ],
+      "testCoverage": "scripts/production-hardening.test.mjs#WE09",
+      "runtimeGate": "preflight-gate",
+      "factoryInherited": true,
+      "modes": [
+        "scene-based",
+        "continuous-canvas"
+      ],
+      "remainingGaps": "None"
+    },
+    {
+      "group": "cache-invalidation",
+      "issueIds": [
+        "KI-018"
+      ],
+      "testCoverage": "scripts/production-hardening.test.mjs#CP05,CP06",
+      "runtimeGate": "cache-policy-resolver",
+      "factoryInherited": true,
+      "modes": [
+        "scene-based",
+        "continuous-canvas"
+      ],
+      "remainingGaps": "None"
+    },
+    {
+      "group": "duplicate-qa",
+      "issueIds": [
+        "KI-019"
+      ],
+      "testCoverage": "scripts/production-hardening.test.mjs#CP04,WE10",
+      "runtimeGate": "preflight-gate",
+      "factoryInherited": true,
+      "modes": [
+        "scene-based",
+        "continuous-canvas"
+      ],
+      "remainingGaps": "None"
+    },
+    {
+      "group": "test-runner-mismatch",
+      "issueIds": [
+        "KI-020"
+      ],
+      "testCoverage": "npm run test:vitest",
+      "runtimeGate": "ci-regression",
+      "factoryInherited": false,
+      "modes": [
+        "scene-based",
+        "continuous-canvas"
+      ],
+      "remainingGaps": "None"
+    },
+    {
+      "group": "render-progress",
+      "issueIds": [
+        "KI-021"
+      ],
+      "testCoverage": "scripts/production-hardening.test.mjs#WE11",
+      "runtimeGate": "final-mp4-acceptance",
+      "factoryInherited": true,
+      "modes": [
+        "scene-based",
+        "continuous-canvas"
+      ],
+      "remainingGaps": "None"
+    },
+    {
+      "group": "template-identity-loss",
+      "issueIds": [
+        "KI-013"
+      ],
+      "testCoverage": "scripts/creative-identity-restoration.test.mjs#T01-T03; scripts/production-hardening.test.mjs#WE06",
+      "runtimeGate": "template-identity-guard",
+      "factoryInherited": true,
+      "modes": [
+        "scene-based",
+        "continuous-canvas"
+      ],
+      "remainingGaps": "None"
+    },
+    {
+      "group": "continuous-canvas-bypass",
+      "issueIds": [
+        "KI-009"
+      ],
+      "testCoverage": "scripts/creative-identity-restoration.test.mjs#C02; scripts/production-hardening.test.mjs#WE07",
+      "runtimeGate": "continuous-canvas-bypass-guard",
+      "factoryInherited": true,
+      "modes": [
+        "continuous-canvas"
+      ],
+      "remainingGaps": "None"
+    },
+    {
+      "group": "incomplete-capability-integration",
+      "issueIds": [
+        "KI-014"
+      ],
+      "testCoverage": "scripts/creative-identity-restoration.test.mjs#CI01-CI11; scripts/production-hardening.test.mjs#BC04,BC05",
+      "runtimeGate": "preflight-gate",
+      "factoryInherited": true,
+      "modes": [
+        "continuous-canvas"
+      ],
+      "remainingGaps": "None"
+    },
+    {
+      "group": "rendered-typography",
+      "issueIds": [
+        "KI-038",
+        "KI-039"
+      ],
+      "testCoverage": "scripts/text-rendering-quality.test.mjs",
+      "runtimeGate": "text-rendering-qa",
+      "factoryInherited": true,
+      "modes": [
+        "scene-based",
+        "continuous-canvas"
+      ],
+      "remainingGaps": "Sampled DOM; encoded frame quality remains a separate review."
+    }
+  ]
+}

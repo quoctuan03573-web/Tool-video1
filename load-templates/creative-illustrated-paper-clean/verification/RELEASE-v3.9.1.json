@@ -1,0 +1,113 @@
+{
+  "version": "3.9.1",
+  "testsPassed": 293,
+  "testFiles": 46,
+  "typeScriptPassed": true,
+  "semanticGroups": 7,
+  "variantsPerGroup": 5,
+  "contrast": ">7:1",
+  "frames": [
+    {
+      "frame": 90,
+      "status": "passed"
+    },
+    {
+      "frame": 91,
+      "status": "passed"
+    },
+    {
+      "frame": 96,
+      "status": "passed"
+    },
+    {
+      "frame": 105,
+      "status": "passed"
+    },
+    {
+      "frame": 119,
+      "status": "passed"
+    },
+    {
+      "frame": 120,
+      "status": "passed"
+    },
+    {
+      "frame": 240,
+      "status": "passed"
+    },
+    {
+      "frame": 574,
+      "status": "passed"
+    },
+    {
+      "frame": 1368,
+      "status": "passed"
+    },
+    {
+      "frame": 1704,
+      "status": "passed"
+    },
+    {
+      "frame": 2656,
+      "status": "passed"
+    },
+    {
+      "frame": 3085,
+      "status": "passed"
+    },
+    {
+      "frame": 4039,
+      "status": "passed"
+    },
+    {
+      "frame": 4987,
+      "status": "passed"
+    }
+  ],
+  "browser": [
+    {
+      "name": "integer translation",
+      "rejected": false,
+      "passed": true
+    },
+    {
+      "name": "scale center",
+      "rejected": true,
+      "passed": true
+    },
+    {
+      "name": "3d unfold",
+      "rejected": true,
+      "passed": true
+    },
+    {
+      "name": "rotation",
+      "rejected": true,
+      "passed": true
+    },
+    {
+      "name": "skew",
+      "rejected": true,
+      "passed": true
+    },
+    {
+      "name": "fractional motion",
+      "rejected": true,
+      "passed": true
+    },
+    {
+      "name": "entrance mask",
+      "rejected": true,
+      "passed": true
+    },
+    {
+      "name": "stationary",
+      "rejected": false,
+      "passed": true
+    }
+  ],
+  "identicalInstalledPayloadFiles": 62,
+  "qaSource": "recovered from original render bundle; isolated QA copy",
+  "productionSourceOrMp4Overwritten": false,
+  "voiceRegenerated": false
+}

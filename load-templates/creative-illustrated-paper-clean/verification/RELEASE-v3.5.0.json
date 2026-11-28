@@ -1,0 +1,20 @@
+{
+  "version": "3.5.0",
+  "unitTestsPassed": 152,
+  "testFiles": 34,
+  "typeScriptPassed": true,
+  "installedPayloadIdenticalFiles": 39,
+  "repeatSync": "already synced",
+  "largeImageAboveInformation": true,
+  "OpeningHeroComponentAdded": true,
+  "actualDOMGeometryChecked": true,
+  "imageLoadingWaitsForNaturalDimensions": true,
+  "realBrowserHeroRenderPassed": true,
+  "thumbnailRenderBlocked": true,
+  "scaledHeroRenderBlocked": true,
+  "qaPreview": "videos/2026-10-15-bat-hoa-nhan-thuc-1957-festinger/.work/qa/hero-layout/large-image-above-info.png",
+  "newImageGenerated": false,
+  "originalVideoSourceChanged": false,
+  "originalMP4Rerendered": false,
+  "antigravityExecutionTested": false
+}

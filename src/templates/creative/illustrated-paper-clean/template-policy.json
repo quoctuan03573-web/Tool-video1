@@ -1,0 +1,500 @@
+{
+  "templateId": "creative/illustrated-paper-clean",
+  "version": "3.11.0",
+  "canonicalDocument": "docs/templates/creative/illustrated-paper-clean.md",
+  "mainVisual": {
+    "explicitPlanEveryScene": true,
+    "actualComponentChecked": true,
+    "onePrincipalBlockPerScene": true,
+    "minimumGeneratedEligibleSketchScenes": 2,
+    "eligibleKinds": [
+      "story",
+      "model",
+      "results",
+      "process",
+      "comparison",
+      "tutorial",
+      "service"
+    ],
+    "exemptAssetKinds": [
+      "real-capture",
+      "text-only"
+    ],
+    "titleHandDoesNotCount": true,
+    "chooseDirectionByMeaning": true,
+    "textOnlyTarget": "text",
+    "textOnlyKinds": [
+      "story",
+      "service"
+    ],
+    "maxTextOnlyScenesWhenAtLeastThreeScenes": 2,
+    "minimumGeneratedSketchFraction": 0.6,
+    "actualGeometryChecked": true,
+    "repeatedTrajectoryReasonRequired": true,
+    "coverageScope": "body-scenes-only-excluding-first-scene-from-numerator-and-denominator"
+  },
+  "hand": {
+    "asset": "assets/illustrated-paper-clean/writing-hand-reference.png",
+    "sha256": "C9F4CB8482595A345DB77F5444038D3832BD0D657A0660F391CA66F327DCD1CD",
+    "liftBetweenStrokes": true,
+    "exitFrames": 12,
+    "separateTitleAndMainBeats": true
+  },
+  "readability": {
+    "revealedContentOpacity": 1,
+    "noBlur": true,
+    "noDimmingInactiveContent": true,
+    "checkLabelsAndSafeAreas": true
+  },
+  "emphasis": {
+    "defaultEnabled": false,
+    "maxPerScene": 1,
+    "maxWords": 8,
+    "reasonRequired": true,
+    "actualPlanChecked": true,
+    "noAutomaticComparisonHighlight": true,
+    "spokenWordCaptionHighlightIsSeparate": true,
+    "maximumSceneFractionFromFourScenes": 0.4,
+    "maximumConsecutiveEmphasizedScenes": 2
+  },
+  "captions": {
+    "textSource": "approved-script",
+    "timestampsSource": "STT",
+    "verbatimRenderCheck": true,
+    "portableAligner": "src/templates/creative/illustrated-paper-clean/caption-align.mjs",
+    "stopOnMissingExtraCriticalWords": true,
+    "retainRawTranscriptAndDiagnostics": true,
+    "correctTextDoesNotProvePronunciation": true,
+    "criticalNumericSignsComparisonsAndPercentagesChecked": true,
+    "captionCheckIsNotPronunciationVerification": true,
+    "listenToCorrectedTermsNamesAndNumbers": true,
+    "alignerVersion": 2,
+    "portableTranscriber": "src/templates/creative/illustrated-paper-clean/transcribe.mjs",
+    "boundedIndependentRecognitionRetries": true,
+    "exactTechnicalAndNumericEquivalences": true,
+    "noArbitraryWordAliases": true,
+    "noReferencePromptOrTranscriptSplicing": true,
+    "privateToolsRequireSelectedTemplate": true,
+    "doesNotChangeCommonCaptionOrProviderBehavior": true,
+    "sharedCoreApiVersion": 1,
+    "sharedCoreModule": "scripts/transcription-core.mjs",
+    "templateOwnsAlignmentAndRetryPolicy": true,
+    "commonDefaultsDoNotLoadTemplateProfiles": true
+  },
+  "creative": {
+    "varyLayoutAndReadingOrder": true,
+    "varySubjectsAndMetaphors": true,
+    "maxFontFamilies": 2,
+    "preserveVietnameseDiacritics": true,
+    "noFixedThreeImageLimit": true,
+    "doNotInventStatistics": true,
+    "realSoftwareCapturesForTutorials": true,
+    "noBundledImageGenerationProvider": true,
+    "repeatedLayoutOrIllustrationRequiresContinuation": true
+  },
+  "release": {
+    "updateInstalledAndStagingPackage": true,
+    "preserveOtherTemplates": true,
+    "checkTypeScriptAndTests": true,
+    "inspectMidDrawAndFinalFrames": true
+  },
+  "voice": {
+    "ttsTool": "src/templates/creative/illustrated-paper-clean/tts.mjs",
+    "profile": "src/templates/creative/illustrated-paper-clean/voice-profile.json",
+    "styleId": "research-advisor-v1",
+    "usesConfiguredProviders": true,
+    "recordsActualProviderVoiceModel": true,
+    "noBitIdenticalGuarantee": true,
+    "spellSmartPLSLettersSeparately": true
+  },
+  "choreography": {
+    "sceneTransitionActualChecked": true,
+    "minimumTransitionFamiliesForFourScenes": 2,
+    "maxPageTurnFraction": 0.5,
+    "pageCountRoundsUp": true,
+    "maxConsecutivePageTurns": 2,
+    "pageRelations": [
+      "new-chapter",
+      "previous-step"
+    ],
+    "secondaryPlansRequired": true,
+    "emptySecondaryPlanRequiresReason": true,
+    "actualSecondaryModeRoleTimingCountChecked": true,
+    "minimumAnimatedSecondaryFamiliesWhenAtLeastThreeBlocks": 2,
+    "unregisteredIdeaRevealBlocked": true,
+    "emptyPlanCannotHideActualSupportingEntrances": true,
+    "minimumAnimatedSecondaryFrames": 12,
+    "releaseClipAfterCompletion": true,
+    "intrinsicLibraryAnimationsExcluded": true,
+    "allowedTransitions": [
+      "fade",
+      "slide-up",
+      "slide-down",
+      "slide-left",
+      "slide-right",
+      "wipe-left",
+      "wipe-right",
+      "page-left",
+      "page-right",
+      "wipe-up",
+      "wipe-down",
+      "page-up",
+      "page-down",
+      "roll-up",
+      "roll-down",
+      "peel-top-right",
+      "peel-bottom-left"
+    ],
+    "allowedSecondaryModes": [
+      "instant",
+      "fade",
+      "rise",
+      "slide-up",
+      "slide-down",
+      "slide-left",
+      "slide-right",
+      "wipe-left",
+      "wipe-right",
+      "wipe-up",
+      "wipe-down",
+      "scale",
+      "corner-reveal",
+      "line-reveal",
+      "stagger",
+      "reveal-center",
+      "reveal-diagonal",
+      "iris-reveal",
+      "pop-up",
+      "unfold-down",
+      "unfold-right",
+      "bracket-in",
+      "rail-in",
+      "cascade",
+      "alternating-in",
+      "label-first"
+    ],
+    "paperBudgetScope": "page+roll+peel combined",
+    "transitionFamilies": [
+      "page",
+      "roll",
+      "peel",
+      "slide",
+      "wipe"
+    ],
+    "secondaryFamilies": [
+      "slide",
+      "outline",
+      "edge",
+      "stagger",
+      "rail",
+      "hierarchy"
+    ],
+    "motionCatalog": "src/templates/creative/illustrated-paper-clean/motion-catalog.md",
+    "motionCatalogReadBeforePlannerSpecCoder": true,
+    "outgoingFrozenReplayNotRevalidatedAsLiveGeometry": true,
+    "liveSceneGuardsAlwaysRequired": true,
+    "rollRelations": [
+      "new-chapter",
+      "contrast"
+    ],
+    "peelRelations": [
+      "new-chapter",
+      "contrast",
+      "previous-step"
+    ],
+    "secondaryDiversity": {
+      "scopes": [
+        "whole-video",
+        "body-only-excluding-opening"
+      ],
+      "minimumFamiliesForThreeToFiveAnimatedBlocks": 2,
+      "minimumFamiliesForSixOrMoreAnimatedBlocks": 3,
+      "maximumFamilyFractionFromFiveAnimatedBlocks": 0.6,
+      "maximumConsecutiveSameFamily": 3,
+      "instantCannotDiluteAnimatedCounts": true,
+      "preflightTool": "src/templates/creative/illustrated-paper-clean/audit-secondary.mjs",
+      "samePolicyInRuntimeAndCli": true,
+      "minimumFamiliesForEightOrMoreAnimatedBlocks": 4,
+      "minimumFamiliesForTwelveOrMoreAnimatedBlocks": 5,
+      "maximumFamilyFractionFromEightAnimatedBlocks": 0.4,
+      "maximumConsecutiveSameFamilyFromEightBlocks": 2,
+      "minimumAnimatedSecondaryFramesMultiBeat": 36
+    },
+    "entranceOnlyOpacity": true,
+    "fullyOpaqueAfterEntrance": true,
+    "supportingTextNeverMaskedOrScaled": true,
+    "actualRecipeDiversity": true,
+    "unwrappedSupportingCardsBlocked": true,
+    "readableMotion": {
+      "travelPixels": {
+        "horizontal": 64,
+        "vertical": 72,
+        "edge": 64
+      },
+      "opacityReachesOneAtProgress": 0.55,
+      "decorativeTraceSeparateFromText": true,
+      "metadataAndRenderedStyleChecked": true,
+      "unfoldDownTextArrivesFromBelow": true,
+      "visibilityCheckedDuringEntrance": true
+    },
+    "groupItemTimingAndPoseChecked": true,
+    "recipes": {
+      "rail-in": {
+        "family": "rail",
+        "children": "whole block",
+        "detail": "vertical rail with traveling dot +40px content travel"
+      },
+      "bracket-in": {
+        "family": "outline",
+        "children": "whole block",
+        "detail": "four corner brackets dock to card corners"
+      },
+      "cascade": {
+        "family": "stagger",
+        "children": "at least2",
+        "detail": "successive full items from left"
+      },
+      "alternating-in": {
+        "family": "stagger",
+        "children": "at least2",
+        "detail": "successive full items from opposing horizontal sides"
+      },
+      "label-first": {
+        "family": "hierarchy",
+        "children": "exactly2: label then explanation",
+        "detail": "label settles, explanation begins38% into duration"
+      }
+    }
+  },
+  "hookIllustration": {
+    "selection": "every-video-first-scene-reference-style-sketch-image-required",
+    "preserveSuppliedImages": "keep suitable sketch at opening; retain other supplied media in relevant body scenes",
+    "generationTool": "agent-integrated-or-authorized-provider",
+    "noBundledImageModel": true,
+    "fallback": "needs-input-stop-before-render",
+    "newPaidProviderRequiresAuthorization": true,
+    "assetFolder": "videos/<slug>/public/illustrations",
+    "provenance": "videos/<slug>/asset-provenance.json",
+    "actualToolPromptAndHashRequired": true,
+    "generatedAssetKind": "generated",
+    "notRealCapture": true,
+    "separateTitleAndImageHandBeats": true,
+    "varySubjectCompositionByScript": true,
+    "visibleSourceCredits": false,
+    "visibleAILabelOverlay": false,
+    "provenanceStorage": "internal-video-files-only",
+    "decisionTool": "src/templates/creative/illustrated-paper-clean/hook-choice.mjs",
+    "testedCases": "src/templates/creative/illustrated-paper-clean/hook-choice-cases.json",
+    "openingPlanRequiredInFirstScene": true,
+    "mainRevealDefault": "ordinary-except-central-author-portrait-prefers-sketch",
+    "noAutomaticCodeSketchSubstitution": true,
+    "noMandatoryDrawingBoard": true,
+    "openingSketchRequiresSeparateReason": true,
+    "openingArtworkDoesNotCountTowardBodyCoverage": true,
+    "preserveOpeningChoiceOnSameScriptRerun": "only-if-current-contract-satisfied",
+    "artStyleDoesNotDetermineHandMotion": true,
+    "aiGeneratedArtworkPlanRequired": true,
+    "defaultArtworkStyle": "clean-colored-sketch",
+    "noAISoftwareScreenshotsOrDataOutputs": true,
+    "scope": "all-scenes",
+    "imageVideoSvgImageAndCssBackgroundChecked": true,
+    "observeDelayedMediaInsertions": true,
+    "handAssetExemptByExactPathOnly": true,
+    "modernSketchArtDirection": {
+      "allowedWithoutPerVideoUserStyleRequest": true,
+      "requiresSpecificVisualConcept": true,
+      "notATextOnlyTemplate": true,
+      "cleanBrightBackground": true,
+      "fineCrispLines": true,
+      "accentPalette": "natural-subject-colors; blue/teal optional only for contextual data/future variants",
+      "avoid": [
+        "yellowed-paper",
+        "sepia",
+        "stains",
+        "retro-hardware",
+        "fake-software-UI",
+        "red-stamps",
+        "irrelevant-sci-fi"
+      ],
+      "abstractDataMetaphorsAllowed": true,
+      "exactDataAndChartsRemainNative": true,
+      "imageStyleSeparateFromHandReveal": true,
+      "applyToOpeningAndBody": true,
+      "defaultSketchProfile": "clean-colored-sketch",
+      "background": "neutral-white-without-global-yellow-brown-tint",
+      "coloring": "localized-natural-colored-pencil-or-light-watercolor",
+      "noMandatoryFutureOrTechnologyMotifs": true,
+      "localWarmMaterialColorsAllowed": true,
+      "referenceSubjectsNotFixedVideoSubjects": true,
+      "bodyImageCreationOptional": true,
+      "openingSketchImageRequired": true,
+      "reuseMatchingOpeningSketchAllowed": true,
+      "bodyStyles": [
+        "clean-colored-sketch",
+        "modern-portrait-sketch",
+        "modern-data-sketch",
+        "future-data-sketch"
+      ]
+    },
+    "centralAuthorPortrait": {
+      "style": "modern-portrait-sketch",
+      "preferPortraitForMainSubject": true,
+      "preferExistingSuitableMedia": "matching-reference-style-sketch",
+      "mainRevealDefault": "sketch",
+      "requiresNamedPortraitFocus": true,
+      "personSpecificSketchReason": true,
+      "doNotForceForBriefMention": true,
+      "preserveReferenceIdentityAndAge": true,
+      "doNotForceDataOrScifiStylingOntoPortrait": true,
+      "explicitNoHandChoiceRespected": true
+    },
+    "sketchArtGuide": "src/templates/creative/illustrated-paper-clean/sketch-art-guide.md",
+    "sketchPromptTool": "src/templates/creative/illustrated-paper-clean/artwork-prompt.mjs",
+    "styleReferenceFolder": "public/assets/illustrated-paper-clean/style-references",
+    "mustInspectStyleReferenceAndGeneratedResult": true,
+    "requiredOpeningImage": true,
+    "openingImageStyles": [
+      "clean-colored-sketch",
+      "modern-portrait-sketch"
+    ],
+    "requiredOpeningAssetPath": true,
+    "actualOpeningImageCheckedByMidpoint": true,
+    "noSilentTextCodeOrPhotoFallback": true,
+    "bodyImageCreationRemainsOptional": true,
+    "generationRequiredWhenNoSuitableOpeningSketch": true,
+    "sketchImageRequirementIndependentOfHandReveal": true,
+    "reuseMatchingOpeningSketchAllowed": true,
+    "openingBypassMetadataRejected": true,
+    "onlyOpeningImageModesAllowed": true,
+    "openingLayout": {
+      "component": "OpeningHero",
+      "arrangement": "large-image-above-information",
+      "image": {
+        "left": 72,
+        "top": 400,
+        "width": 936,
+        "height": 640
+      },
+      "information": {
+        "left": 72,
+        "top": 1080,
+        "width": 936,
+        "maxHeight": 400
+      },
+      "thumbnailSideCardForbidden": true,
+      "actualDOMGeometryChecked": true,
+      "minimumImageArea": {
+        "width": 864,
+        "height": 500
+      },
+      "minimumContainedImage": {
+        "width": 600,
+        "height": 320
+      },
+      "preferredAssetAspectRatio": "3:2 landscape",
+      "subjectWidthFraction": "0.75-0.90; inspect actual pixels",
+      "generationFraming": "tight subject with modest white margins",
+      "order": [
+        "centered-video-title",
+        "large-centered-illustration",
+        "other-information-normal-alignment"
+      ],
+      "title": {
+        "left": 72,
+        "top": 244,
+        "width": 936,
+        "maxHeight": 132,
+        "maxLines": 2,
+        "alignment": "center-each-line"
+      },
+      "imageAlignment": "center",
+      "informationAlignment": "normal-role-based; left by default",
+      "titleOwnedByOpeningHero": true,
+      "noExternalDuplicateOpeningTitle": true
+    }
+  },
+  "transitionAudio": {
+    "nativeComponent": "PaperTransitionAudio",
+    "defaultVolume": 0.12,
+    "maxVolume": 0.18,
+    "smoothAttackRelease": true,
+    "noMandatoryCueEveryScene": true,
+    "legacyToneAssetBlocked": true,
+    "audioModeRespected": true,
+    "voiceUnaffected": true,
+    "checkActualMixedAudio": true,
+    "noStandaloneStockLibraryRedistribution": true,
+    "audioPlanRequiredInPaperTimeline": true,
+    "rendersNativeLayerAutomatically": true,
+    "stockSourcesFrozenPerVideo": true,
+    "legacyUIPingClickAssetsBlocked": true
+  },
+  "dataLayout": {
+    "guide": "src/templates/creative/illustrated-paper-clean/data-layout-guide.md",
+    "mandatoryGuide": true,
+    "nativeSurveyComponent": "SurveyTable",
+    "customFigure": "DataFigure",
+    "sharedColumnGeometry": true,
+    "minimumCellFontSize": 32,
+    "geometricRoundMarkers": true,
+    "noEmojiSelectionControls": true,
+    "noNonUniformScale": true,
+    "liveDOMChecksAfterSettled": true,
+    "tableAndChartRequireMeasuredFigure": true,
+    "preserveApprovedData": true,
+    "customCssAndBitmapNeedVisualQA": true,
+    "visibility": {
+      "allRowsColumnsAndNotesRequired": true,
+      "ancestorClipsChecked": true,
+      "foregroundOcclusionChecked": true,
+      "primaryCheckedBeforeLateSecondary": true,
+      "measureAfterFontReady": true,
+      "lastRowAndFinalNoteVisualQA": true,
+      "customMasksStillRequirePixelQA": true
+    },
+    "svgLabelsVsStrokesAndMarkersChecked": true,
+    "plotAndLegendSeparate": true
+  },
+  "frontend": {
+    "mandatoryGuide": "src/templates/creative/illustrated-paper-clean/frontend-guide.md",
+    "allFutureVideos": true,
+    "sharedTokens": "PAPER_UI",
+    "components": [
+      "PaperContent",
+      "PaperStack",
+      "PaperGrid",
+      "PaperCard",
+      "PaperText"
+    ],
+    "sceneSpecPlan": [
+      "layout",
+      "hierarchy",
+      "textRoles",
+      "groups",
+      "spaceBudget",
+      "overflowStrategy"
+    ],
+    "runtimeChecksRegisteredContainers": true,
+    "wholeVideoVisualQARequired": true,
+    "openingAndMainSketchUnchanged": true,
+    "currentRulebook": "generation-contract.md",
+    "semanticPaletteVariants": 8,
+    "vividLightSurfacesWithDarkInk": true
+  },
+  "comprehensiveQA": {
+    "tool": "src/templates/creative/illustrated-paper-clean/audit-video.mjs",
+    "allScenesAndRiskFrames": true,
+    "runtimeIntegrityRequired": true,
+    "manualVisualReviewRequired": true,
+    "customMaskAlwaysRemovedAtCompletion": true,
+    "autoSketchHeightDefault": true,
+    "autoHeightWaitsForFontsAndImages": true,
+    "autoHeightBudgetStopsInsteadOfCropping": true,
+    "allDataTextMinimum32": true,
+    "noUnprovidedServiceThresholds": true,
+    "supportingTextVisibility": true,
+    "readableSecondaryEntrances": true,
+    "semanticCardSurfaces": true,
+    "allGroupedItemRiskFrames": true
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "templateId": "creative/illustrated-paper-clean",
+  "version": "3.11.0",
+  "sample": {
+    "folder": "videos/2026-10-22-tai-sao-chon-smartpls-thay-amos",
+    "durationSeconds": 102.5,
+    "width": 1080,
+    "height": 1920,
+    "fps": "30/1",
+    "frames": 3075,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "bytes": 9488062,
+    "sha256": "b14814da041db50e1d8dec6bf39d8e41829a9d262460ab14840e34d6f26ffced",
+    "fullDecode": "passed",
+    "narrationSourceCorrelation": 0.9947469124372261,
+    "codecOffsetSeconds": 0.0426875,
+    "framesExtracted": [
+      310,
+      800,
+      1180,
+      1620,
+      2100,
+      2500,
+      3000,
+      132,
+      632,
+      756,
+      1015,
+      1393,
+      2641
+    ],
+    "outputDirectory": [
+      "video.mp4"
+    ]
+  },
+  "scope": "Selected reusable template only; installed and package payload identical. Other template files and common transcription core untouched.",
+  "improvements": {
+    "newRecipes": [
+      "bracket-in",
+      "rail-in",
+      "cascade",
+      "alternating-in",
+      "label-first"
+    ],
+    "actualFamilies": {
+      "rail": 2,
+      "outline": 2,
+      "hierarchy": 2,
+      "slide": 2,
+      "stagger": 2,
+      "edge": 2
+    },
+    "semanticBanks": 7,
+    "variantsPerBank": 8,
+    "contrast": "all palette/ink pairs >7:1 in tests",
+    "longVideoDiversity": "8–11 blocks >=4 families;12+ >=5, max40% per family and no3 consecutive from8",
+    "groupChecks": "actual item counts, start times and rendered poses"
+  },
+  "tests": {
+    "passed": 303,
+    "files": 49,
+    "typeScript": "passed",
+    "perVideoTypeScript": "passed",
+    "backwardSeek": "byte-identical repeated frames in same browser"
+  },
+  "visual": {
+    "scenes": 7,
+    "riskFrames": 209,
+    "failed": 0,
+    "manualReview": {
+      "completed": true,
+      "scope": "Sampled whole frames, motion phases and crops; not every pixel in every frame",
+      "sourceFrames": "Recorded in manual-motion-frames.json plus all scene final states",
+      "finalFileFrames": [
+        310,
+        800,
+        1180,
+        1620,
+        2100,
+        2500,
+        3000,
+        132,
+        632,
+        756,
+        1015,
+        1393,
+        2641
+      ],
+      "additionalTitleFrames": "Nine consecutive frames around25.1s confirm stable two-line title",
+      "findings": "Complete rows/labels/notes; opening order/size correct; distinct supporting reading beats; no observed collisions in reviewed frames"
+    },
+    "mainBodySketches": 5,
+    "handAssetSha256": "c9f4cb8482595a345db77f5444038d3832bd0d657a0660f391ca66f327dcd1cd"
+  },
+  "audio": {
+    "captionStatus": "passed",
+    "verbatim": true,
+    "missing": 0,
+    "extra": 0,
+    "uncertain": 0,
+    "pronunciationVerified": false,
+    "independentAudioReview": ".work/audio-review/independent.json",
+    "sourceWaveformCorrelation": 0.9947469124372261,
+    "codecOffsetSeconds": 0.0426875,
+    "notes": "Independent full-audio model review without reference script; acronym direction repaired after initial Smart POS ambiguity. One documented Groq đồ/đầu error corrected using independent audio evidence. No transition SFX/BGM introduced."
+  },
+  "iteration": [
+    {
+      "issue": "Old aliases reduced to four visible readable recipes",
+      "fix": "Five new modes; honest family grouping and stronger length-dependent quotas"
+    },
+    {
+      "issue": "Single supporting wrapper could hide simultaneous children",
+      "fix": "Separate child windows/poses and DOM checks; child-specific risk frames"
+    },
+    {
+      "issue": "Weak saturation in prior color banks",
+      "fix": "Seven semantic banks × eight vivid light variants, all tested for contrast"
+    },
+    {
+      "issue": "First audio pronounced/recognized ambiguous Smart POS",
+      "fix": "Private template direction spells P/L/S separately; regenerated only this new sample"
+    },
+    {
+      "issue": "Verification waveform initially compared without codec priming offset",
+      "fix": "Measured bounded42.7ms offset, correlation0.9947; no media change needed"
+    }
+  ],
+  "integrity": {
+    "runtimeManifestSha256": "88c5a5026cdac783a1675fe46d546a277bd5b0a17b26e033db679016229b7ee2",
+    "installedEqualsPackage": true
+  },
+  "outputPolicy": {
+    "files": [
+      "video.mp4"
+    ],
+    "allVideoSourceAssetsReviewsUnderVideoFolder": true
+  }
+}

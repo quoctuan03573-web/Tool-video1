@@ -1,0 +1,20 @@
+{
+  "version": "3.3.6",
+  "unitTestsPassed": 134,
+  "unitTestFiles": 31,
+  "typescript": "passed",
+  "choreographyRuntimeCases": 9,
+  "nativeAudioRuntimeCases": 2,
+  "nativeAudioRenderPeak": 0.13459408283233643,
+  "silentBeforeAndAfterCue": true,
+  "installedPayloadMatchingFiles": 30,
+  "existingVideoFilesUnchanged": 27,
+  "sharedLegacySfxUnchanged": true,
+  "packageIntegrationAssertions": "passed; cleanup failed with EPERM",
+  "packageCleanupRetryPatch": "not rerun after cleanup rejection",
+  "automaticDeletionReview": "blocked by policy; no alternative deletion attempted",
+  "retainedTestDirectory": "package-check-AEt49V",
+  "antigravityExecutionTested": false,
+  "humanListeningPerformed": false,
+  "noStockAudioRedistributed": true
+}
